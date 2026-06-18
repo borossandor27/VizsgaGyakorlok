@@ -12,11 +12,11 @@ A gyakorlati vizsga **240 perc** időtartamú, amely során egy teljes körű we
 
 | **Szempont** | **Pontszám** | **Idő** |
 |---|---|---|
-| Konzolos asztali alkalmazásfejlesztés (Java vagy C#) | 15 pont | 55 perc |
-| Grafikus asztali alkalmazásfejlesztés (Java vagy C#) | 10 pont | 37 perc |
-| Reszponzív weboldal készítés és formázás | 10 pont | 37 perc |
-| Backend programozás *(REST API + adatbázis)* | 15 pont | 55 perc |
-| Frontend programozás *(HTML / CSS / JavaScript / REST API kliens)* | 15 pont | 55 perc |
+| Konzolos asztali alkalmazásfejlesztés (Java vagy C#) | 15 pont | ~55 perc |
+| Grafikus asztali alkalmazásfejlesztés (Java vagy C#) | 10 pont | ~37 perc |
+| Reszponzív weboldal készítés és formázás | 10 pont | ~37 perc |
+| Backend programozás *(REST API + adatbázis)* | 15 pont | ~55 perc |
+| Frontend programozás *(HTML / CSS / JavaScript / REST API kliens)* | 15 pont | ~55 perc |
 | **Összesen** | **65 pont** | **240 perc** |
 
 > A vizsga sikeres teljesítéséhez legalább **26 pontot** kell elérni (40%).
@@ -25,9 +25,9 @@ A gyakorlati vizsga **240 perc** időtartamú, amely során egy teljes körű we
 
 ## Technológiai útmutató
 
-### Könyvtárstruktúra
+### Ajánlott könyvtárstruktúra
 
-```
+```bash
 vizsga/
 ├── forras/        ← adatfájlok (csv, json, sql)
 ├── asztali/       ← C# vagy Java konzol + GUI projekt

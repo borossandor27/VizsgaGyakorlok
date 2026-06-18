@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Szobrok – Vizsga feladatlap áttekintő</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; color: #1a1a1a; background: #f0f2f5; }
+
+  header {
+    background: #1e3a5f;
+    color: white;
+    padding: 24px 32px;
+    border-bottom: 4px solid #c0392b;
+  }
+  header h1 { font-size: 22px; font-weight: 700; }
+  header .meta { margin-top: 8px; font-size: 13px; opacity: 0.85; display: flex; gap: 24px; flex-wrap: wrap; }
+  header .meta span { background: rgba(255,255,255,0.12); padding: 3px 10px; border-radius: 12px; }
+
+  nav {
+    background: #2c4f7c;
+    padding: 10px 32px;
+    display: flex; gap: 8px; flex-wrap: wrap;
+  }
+  nav a {
+    color: #d6e8ff;
+    text-decoration: none;
+    padding: 5px 14px;
+    border-radius: 4px;
+    font-size: 13px;
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: background 0.2s;
+  }
+  nav a:hover { background: rgba(255,255,255,0.15); }
+
+  .container { max-width: 1100px; margin: 0 auto; padding: 24px 20px; }
+
+  .info-box {
+    background: #fff8e1;
+    border-left: 4px solid #f59e0b;
+    border-radius: 4px;
+    padding: 14px 18px;
+    margin-bottom: 24px;
+    font-size: 13.5px;
+    line-height: 1.7;
+  }
+  .info-box strong { color: #92400e; }
+
+  section { margin-bottom: 28px; }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    border-radius: 6px 6px 0 0;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+  }
+  .section-header .badge {
+    background: rgba(255,255,255,0.25);
+    padding: 3px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-left: auto;
+  }
+  .section-body {
+    background: white;
+    border: 1px solid #dde3ea;
+    border-top: none;
+    border-radius: 0 0 6px 6px;
+    padding: 18px 20px;
+  }
+
+  /* Section colors */
+  .col-konzol  { background: #2563eb; }
+  .col-grafikus { background: #7c3aed; }
+  .col-reszponziv { background: #0891b2; }
+  .col-backend { background: #059669; }
+  .col-frontend { background: #d97706; }
+
+  .task-list { list-style: none; }
+  .task-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 9px 0;
+    border-bottom: 1px solid #f0f2f5;
+    line-height: 1.55;
+  }
+  .task-list li:last-child { border-bottom: none; }
+  .task-num {
+    min-width: 26px; height: 26px;
+    background: #e8f0fe;
+    color: #1d4ed8;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 700;
+    flex-shrink: 0;
+  }
+  .task-text { flex: 1; }
+  .task-pts {
+    background: #fef3c7;
+    color: #92400e;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 10px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  code {
+    background: #f1f5f9;
+    color: #c0392b;
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-family: 'Consolas', monospace;
+  }
+
+  .sub-section {
+    margin: 14px 0 8px 0;
+    font-weight: 700;
+    font-size: 14px;
+    color: #374151;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 4px;
+  }
+
+  .minta-box {
+    background: #1e1e2e;
+    color: #cdd6f4;
+    font-family: 'Consolas', monospace;
+    font-size: 12.5px;
+    padding: 14px 18px;
+    border-radius: 6px;
+    margin: 12px 0;
+    white-space: pre;
+    overflow-x: auto;
+    line-height: 1.6;
+  }
+
+  .note {
+    background: #eff6ff;
+    border-left: 3px solid #3b82f6;
+    padding: 8px 12px;
+    border-radius: 0 4px 4px 0;
+    font-size: 13px;
+    margin: 8px 0;
+    color: #1e40af;
+  }
+
+  .warning {
+    background: #fff1f0;
+    border-left: 3px solid #ef4444;
+    padding: 8px 12px;
+    border-radius: 0 4px 4px 0;
+    font-size: 13px;
+    margin: 8px 0;
+    color: #991b1b;
+  }
+
+  .data-diagram {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 12px 0;
+  }
+  .data-card {
+    border: 1px solid #dde3ea;
+    border-radius: 6px;
+    overflow: hidden;
+    min-width: 160px;
+  }
+  .data-card-header {
+    background: #1e3a5f;
+    color: white;
+    padding: 6px 12px;
+    font-weight: 700;
+    font-size: 13px;
+  }
+  .data-card-body {
+    padding: 8px 12px;
+    font-size: 12.5px;
+    line-height: 1.8;
+  }
+  .data-card-body span { color: #6b7280; }
+
+  .endpoint-table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin: 10px 0; }
+  .endpoint-table th {
+    background: #f1f5f9;
+    padding: 7px 12px;
+    text-align: left;
+    border: 1px solid #dde3ea;
+    font-weight: 600;
+  }
+  .endpoint-table td { padding: 7px 12px; border: 1px solid #e5e7eb; }
+  .method { font-weight: 700; padding: 2px 8px; border-radius: 3px; font-size: 12px; }
+  .get { background: #d1fae5; color: #065f46; }
+  .delete { background: #fee2e2; color: #991b1b; }
+  .put { background: #fef3c7; color: #92400e; }
+  .post { background: #ede9fe; color: #5b21b6; }
+
+  .points-summary {
+    display: flex; gap: 12px; flex-wrap: wrap; margin: 20px 0;
+  }
+  .pts-card {
+    flex: 1; min-width: 140px;
+    border-radius: 8px;
+    padding: 14px 16px;
+    text-align: center;
+    color: white;
+  }
+  .pts-card .pts-num { font-size: 32px; font-weight: 800; line-height: 1; }
+  .pts-card .pts-label { font-size: 12px; margin-top: 4px; opacity: 0.9; }
+  .pts-total { background: #1e3a5f; border: 3px solid #c0392b; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>5 0613 12 03 Szoftverfejlesztő és -tesztelő szakma – Szakmai vizsga</h1>
+  <div class="meta">
+    <span>📋 B) Asztali- és webes szoftverfejlesztés, adatbázis-kezelés</span>
+    <span>⏱ 240 perc</span>
+    <span>📅 2026. május 22. · 10:15–14:15</span>
+    <span>🔢 Összesen: 65 pont</span>
+  </div>
+</header>
+
+<nav>
+  <a href="#konzol">1. Konzolos alkalmazás (15 pt)</a>
+  <a href="#grafikus">2. Grafikus alkalmazás (10 pt)</a>
+  <a href="#reszponziv">3. Reszponzív weboldal (10 pt)</a>
+  <a href="#backend">4. Backend (15 pt)</a>
+  <a href="#frontend">5. Frontend (15 pt)</a>
+</nav>
+
+<div class="container">
+
+  <div class="info-box">
+    <strong>Fontos tudnivalók:</strong> Az első és utolsó oldalon írja be a nevét és születési idejét! · A feladatokat tetszőleges sorrendben oldhatja meg, de előbb olvassa végig! · Mentsen minden feladat megoldása előtt! · A vizsgadolgozatot a vizsgakönyvtárba mentse! · Csak a vizsgakönyvtárban lévő megoldások értékelhetők! · Az internetkapcsolat kizárólag általános keresésre használható.
+  </div>
+
+  <!-- Adatforrások -->
+  <section id="adatok">
+    <div class="section-header" style="background:#4b5563; border-radius:6px; margin-bottom:12px;">
+      📁 Adatforrások (mindkét feladathoz)
+    </div>
+    <div class="data-diagram">
+      <div class="data-card">
+        <div class="data-card-header">szobor.csv</div>
+        <div class="data-card-body">
+          <b>id</b> <span>: int</span><br>
+          <b>szemely</b> <span>: string</span><br>
+          <b>hely</b> <span>: string</span><br>
+          <b>avatas</b> <span>: int</span><br>
+          <b>rogzites</b> <span>: date</span><br>
+          <b>kep_url</b> <span>: string</span>
+        </div>
+      </div>
+      <div class="data-card">
+        <div class="data-card-header">alkoto.csv</div>
+        <div class="data-card-body">
+          <b>id</b> <span>: int</span><br>
+          <b>nev</b> <span>: string</span><br>
+          <b>nem</b> <span>: string</span><br>
+          <b>szulev</b> <span>: int</span><br>
+          <b>szulhely</b> <span>: string</span>
+        </div>
+      </div>
+      <div class="data-card">
+        <div class="data-card-header">kapcsolat.csv</div>
+        <div class="data-card-body">
+          <b>szoborid</b> <span>: int</span><br>
+          <b>alkotoid</b> <span>: int</span>
+        </div>
+      </div>
+    </div>
+    <div class="note">Az állomány első sora mezőneveket tartalmaz, az adatok vesszővel elválasztva, UTF-8 kódolás. Az adatok elnevezései nem minden esetben egyeznek pontosan a fentivel – értelmezze értelemszerűen.</div>
+  </section>
+
+  <!-- ===== 1. FELADAT: KONZOLOS ===== -->
+  <section id="konzol">
+    <div class="section-header col-konzol">
+      💻 1. feladat – Konzolos asztali alkalmazás
+      <span class="badge">15 pont</span>
+    </div>
+    <div class="section-body">
+      <div class="note">Projekt neve: <code>Szobrok</code> · Általános szabályok: feladatnál sorszám a képernyőre, ékezetes azonosítók is elfogadottak, program tetszőleges bemeneti adatokra is működjön.</div>
+
+      <ul class="task-list">
+        <li>
+          <div class="task-num">1</div>
+          <div class="task-text">Készítsen <b>konzolos alkalmazást</b>, melynek projektjét <code>Szobrok</code> néven mentse el!</div>
+        </li>
+        <li>
+          <div class="task-num">2</div>
+          <div class="task-text">Készítsen saját osztályt <b><code>Szobor</code></b> azonosítóval, melynek tulajdonságainak azonosítói és láthatósági szintjei a fenti osztálydiagram szerintiek. Ékezetes azonosítók is megengedettek.</div>
+        </li>
+        <li>
+          <div class="task-num">3</div>
+          <div class="task-text">Készítsen <b>statikus metódust</b> az adatforráshoz (szöveges állomány) történő kapcsolódásra és betöltésre (pl. neve: <code>Beolvas</code>).<br>
+            • Visszatérési érték: <code>Szobor</code> osztályból képzett lista<br>
+            • Paramétere: a betöltendő fájl neve<br>
+            <i>A következő feladatokban ezt a metódust használja!</i></div>
+        </li>
+        <li>
+          <div class="task-num">4</div>
+          <div class="task-text">A <code>Szobor</code> osztály adattagjainak beállítását <b>konstruktor</b> segítségével oldja meg!</div>
+        </li>
+        <li>
+          <div class="task-num">5</div>
+          <div class="task-text">Olvassa be a <code>szobor.csv</code> adatokat a <code>Szobor</code> osztály segítségével összetett adatszerkezetbe. Írja ki a képernyőre a minta alapján, hogy a beolvasás sikeres volt!</div>
+        </li>
+        <li>
+          <div class="task-num">6</div>
+          <div class="task-text">Olvassa be az <code>alkoto.csv</code> és a <code>kapcsolat.csv</code> tartalmát olyan adatszerkezetbe, amely segítségével meg tudja határozni az egyes szobrok alkotóját és annak adatait. A beolvasott adatok felhasználhatók más osztály tulajdonságának meghatározására is.<br>Sikeres beolvasásról küldjön értesítést a képernyőre!</div>
+        </li>
+        <li>
+          <div class="task-num">7</div>
+          <div class="task-text">Határozza meg, <b>melyik alkotó készítette a listából a legtöbb szobrot</b>. Ha több azonos mennyiségű, mindegyiket jelenítse meg, és listázza ki az általa/általuk készített szobrokat az avatás helyével és évével!</div>
+        </li>
+        <li>
+          <div class="task-num">8</div>
+          <div class="task-text">Írja ki a képernyőre azt az <b>alkotót, aki a legfiatalabb volt</b>, amikor az általa készített szobrot avatták, és az avatáskori <b>életkorát</b>.</div>
+        </li>
+        <li>
+          <div class="task-num">9</div>
+          <div class="task-text">Kérdezze meg a felhasználót, hogy a <b>nők vagy a férfi alkotók</b> által készített szobrokat szeretné kigyűjteni, majd írja ki a bekért információ alapján <code>nok.csv</code> vagy <code>ferfiak.csv</code> állományba az adott nemű alkotók szobrainak adatait: <i>alkotó neve, szobor neve, szobor helye, avatás éve</i>.</div>
+        </li>
+      </ul>
+
+      <div class="sub-section">Mintakimenet</div>
+      <div class="minta-box">5. feladat
+A kapcsolat.csv fájl tartalmának beolvasása megtörtént
+
+6. feladat
+A kapcsolat.csv fájl tartalmának beolvasása megtörtént
+A kapcsolat.csv fájl tartalmának beolvasása megtörtént
+
+7. feladat
+A legtöbb szobrot kiállító alkotó: Kocsís András Sándor, szobrok száma: 5
+Szobrok:
+- Rodolfo (Budapest, 2011)
+- Horn Gyula (Marcali, 2013)
+- Benyovszky Móric (Rigyác, 2009)
+- Ördögh Szilveszter (Budapest, 2017)
+- Fejtő Ferenc (Budapest, 2008)
+A legtöbb szobrot kiállító alkotó: Lakatos Pál Sándor, szobrok száma: 5
+Szobrok:
+- Michelberger Pál (Kecskemét, 2014)
+- Hardy Gyula (Kecskemét, 2004)
+- ...
+
+8. feladat
+A legfiatalabb alkotó: Fáskerti Zsófia, életkor az avatáskor: 23
+
+9. feladat
+Kérem adja meg a nemet (férfi/nő): nők
+A nők nemű alkotók és szobraik kiírása megtörtént a nemek.txt fájlba.</div>
+
+      <div class="warning">⚠️ Megjegyzés: A 9. feladat szövegében <code>nok.csv</code> vagy <code>ferfiak.csv</code> szerepel, de a mintakimenetben <code>nemek.txt</code> látható. Pontosítást igényel!</div>
+    </div>
+  </section>
+
+  <!-- ===== 2. FELADAT: GRAFIKUS ===== -->
+  <section id="grafikus">
+    <div class="section-header col-grafikus">
+      🖼 2. feladat – Grafikus alkalmazásfejlesztés
+      <span class="badge">10 pont</span>
+    </div>
+    <div class="section-body">
+      <div class="note">Projekt neve: <code>SzobrokGUI</code> · Előfeltétel: ellenőrizze, hogy a <code>szobrok</code> nevű helyi adatbázisban a <code>szobor</code> tábla mezőnevei megegyeznek a <code>szobor.csv</code> állomány mezőneveivel. Ha nem, futtassa le a <code>szobrok.sql</code> szkriptet!</div>
+
+      <ul class="task-list">
+        <li>
+          <div class="task-num">1</div>
+          <div class="task-text">Készítsen <b>grafikus alkalmazást</b>, projektjét <code>SzobrokGUI</code> néven mentse el!</div>
+        </li>
+        <li>
+          <div class="task-num">2</div>
+          <div class="task-text">A betöltéskor megjelenő ablak legyen <b>reszponzív</b> a minta alapján. Nagyobb ablak esetén a képek és a gomb mérete változzon az ablakhoz képest. Az ablakban lévő vezérlők típusai és feliratok feleljenek meg a mintának. Az oldal háttérképe a <code>kukac.jpg</code> kép legyen. <i>(Minta 1. és Minta 1k)</i></div>
+        </li>
+        <li>
+          <div class="task-num">3</div>
+          <div class="task-text">Ha szükséges, a <code>Szobor</code> osztályt a <code>Szobrok</code> projekt segítségével hivatkozza be, vagy hozza létre újra!</div>
+        </li>
+        <li>
+          <div class="task-num">4</div>
+          <div class="task-text">A <code>Szobrok</code> projektet segítségével hivatkozza be, vagy hozza létre újra!</div>
+        </li>
+        <li>
+          <div class="task-num">5</div>
+          <div class="task-text">Csatlakozzon a <code>szobrok</code> adatbázishoz! (Ha nem tud csatlakozni, használhatja a CSV állományokat, de az adatbázis-használatért járó pont így nem szerezhető meg.)</div>
+        </li>
+        <li>
+          <div class="task-num">6</div>
+          <div class="task-text">Az <b>„Adatok betöltése"</b> gombra kattintva a mintán szereplő <b>jobb oldali listába</b> töltse be a <code>szobor</code> tábla összes rekordját: az ábrázolt személy, a település neve, és minden rekordhoz az alkotó neve is látható legyen! A listában csak a mintában szereplő adatok jelenjenek meg látható formában. A betöltés után a gomb ne legyen elérhető. <i>(Minta 2., Minta 2k)</i></div>
+        </li>
+        <li>
+          <div class="task-num">7</div>
+          <div class="task-text">A listában megjelent rekordok kiválasztása esetén a <b>„Szobor helye:"</b> címke mellett jelenjen meg a kiválasztott szobor települései neve, baloldalon az adatbázisban található linkek segítségével jelenjen meg a szobor képe. <i>(Minta 3., Minta 3k)</i></div>
+        </li>
+        <li>
+          <div class="task-num">8</div>
+          <div class="task-text">A kijelölés módosítása esetén változzon a <b>település neve</b> (amennyiben ez nem egyezik meg az előző kijelölt szobor településével).</div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== WEBES RÉSZ BEVEZETŐ ===== -->
+  <section>
+    <div class="section-header" style="background:#374151; border-radius:6px; margin-bottom:12px;">
+      🌐 2. Projekt feladat – Webes szoftverfejlesztés (frontend + backend + reszponzív + adatbázis)
+    </div>
+    <div style="background:white; border:1px solid #dde3ea; border-radius:6px; padding:18px 20px;">
+      <p><b>Téma:</b> Szobrok Nyilvántartó Rendszer (<code>szobrok</code> adatbázis) – szobrok adatainak megjelenítése, tárolása, törlése, képlinkek kezelése.</p>
+      <p style="margin-top:10px;"><b>A megoldás három részből áll:</b></p>
+      <ol style="margin: 8px 0 8px 24px; line-height:2;">
+        <li>Reszponzív weboldal (Bootstrap + saját CSS)</li>
+        <li>Backend (Node.js + Express + MySQL REST API)</li>
+        <li>Frontend (REST API-t használva: listázás, felvitel, törlés, képlink-módosítás)</li>
+      </ol>
+      <div class="note">A táblákat NEM Önnek kell létrehoznia – a meglévő adatbázist importálja (<code>szobrok.sql</code>) és azzal dolgozzon.</div>
+      <div class="note">Kötelező kiindulási anyagok: <code>kepek/</code> mappa, <code>bootstrap/</code> mappa, <code>adatbazisok/</code> mappa (.sql, .json, .csv)</div>
+    </div>
+  </section>
+
+  <!-- ===== 3. RESZPONZÍV ===== -->
+  <section id="reszponziv">
+    <div class="section-header col-reszponziv">
+      📱 1. rész – Reszponzív weboldal készítése és formázása
+      <span class="badge">10 pont</span>
+    </div>
+    <div class="section-body">
+      <p style="margin-bottom:12px;">Készítsen legalább 3 darab HTML oldalt: <b>kezdőlap</b>, <b>szobor lista</b>, <b>kép módosítás vagy kép felvétele</b></p>
+
+      <div class="sub-section">1.1 Kötelező reszponzív beállítások (minden oldalon)</div>
+      <ul style="margin-left:24px; line-height:2; margin-bottom:10px;">
+        <li>Magyar nyelv (<code>lang="hu"</code>) és megfelelő karakterkódolás (<code>charset="UTF-8"</code>)</li>
+        <li>Reszponzív megjelenítést biztosító <b>viewport meta tag</b></li>
+        <li>Bootstrap CSS állomány csatolva</li>
+        <li>Bootstrap JS bundle állomány csatolva</li>
+        <li>Saját CSS állomány csatolva</li>
+      </ul>
+
+      <div class="sub-section">1.2 Navigáció és aktív menüpont</div>
+      <ul style="margin-left:24px; line-height:2; margin-bottom:10px;">
+        <li>Minden oldalon felső navigációs sáv</li>
+        <li>Az aktuális menüpont kiemelten jelenjen meg: szín: <code>RGB(150, 200, 255)</code>, félkövér betűstílus</li>
+        <li>A belső oldalak közötti navigáció ne új böngészőablakban vagy új fülön történjen</li>
+      </ul>
+
+      <div class="sub-section">1.3 Háttérkép a kezdőlapon</div>
+      <ul style="margin-left:24px; line-height:2; margin-bottom:10px;">
+        <li>Látványos kezdő szakasz, pl. <code>start</code> osztállyal</li>
+        <li>A háttérkép ne ismétlődjön, és töltse ki a rendelkezésre álló területet</li>
+        <li>Forrás: <code>kepek/0szoborpark.jpg</code></li>
+      </ul>
+
+      <div class="sub-section">1.4 Elrendezés</div>
+      <ul style="margin-left:24px; line-height:2;">
+        <li>Minden oldalon Bootstrap Grid rendszer vagy más reszponzív elrendezés</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 4. BACKEND ===== -->
+  <section id="backend">
+    <div class="section-header col-backend">
+      ⚙️ 2. rész – Backend programozás (Node.js + Express)
+      <span class="badge">15 pont</span>
+    </div>
+    <div class="section-body">
+
+      <div class="sub-section">2.1 Server alapok</div>
+      <ul style="margin-left:24px; line-height:2; margin-bottom:12px;">
+        <li>A backend server a <b>3333-as port</b>on fusson</li>
+        <li>Kezeljen <b>.env fájlt</b> konfigurációhoz (legalább 1 adat beolvasása)</li>
+        <li>Ellenőrizze az adatbázis kapcsolódását, és adjon visszajelzést: <code>"Adatbázis kapcsolat rendben van"</code></li>
+        <li>Képek mappa ellenőrzése és létrehozása, ha nem létezik</li>
+      </ul>
+
+      <div class="sub-section">2.2 Kötelező végpontok</div>
+      <table class="endpoint-table">
+        <tr>
+          <th>Metódus</th>
+          <th>Útvonal</th>
+          <th>Leírás</th>
+        </tr>
+        <tr>
+          <td><span class="method get">GET</span></td>
+          <td><code>/api/szobrok</code></td>
+          <td>JSON tömb – szobor adatok + alkotó neve (JOIN-nal). Kötelező mezők: <code>id, szemely, hely, avatas, kep_url</code> + alkotó neve</td>
+        </tr>
+        <tr>
+          <td><span class="method get">GET</span></td>
+          <td><code>/api/alkotok</code> (és más GET végpontok szükség szerint)</td>
+          <td>Alkotók listája – a frontend lenyíló listájához</td>
+        </tr>
+        <tr>
+          <td><span class="method delete">DELETE</span></td>
+          <td><code>/api/szobrok/:id</code></td>
+          <td>Létező azonosítónál törölje a rekordot; nem létező azonosítónál hibát jelezzen</td>
+        </tr>
+        <tr>
+          <td><span class="method put">PUT</span></td>
+          <td><code>/api/szobrok/:id/kep</code></td>
+          <td>A kérésben érkező új link alapján módosítsa a <code>kep_url</code> mezőt. UPDATE használatával, sikeres és sikertelen esetben is visszajelzés státuszkóddal</td>
+        </tr>
+      </table>
+
+      <div class="sub-section">2.3 API tesztelés és leadandó</div>
+      <ul style="margin-left:24px; line-height:2;">
+        <li>Mentsen el Thunder Client / Postman kollekciót vagy Curl tesztállományt (json formátumban, képernyőképes dokumentációval kiegészítve)</li>
+        <li>Legalább két végpontot teszteljen le</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 5. FRONTEND ===== -->
+  <section id="frontend">
+    <div class="section-header col-frontend">
+      🖥 3. rész – Frontend programozás (REST API használatával)
+      <span class="badge">15 pont</span>
+    </div>
+    <div class="section-body">
+
+      <div class="sub-section">3.1 Kezdőlap – főoldal</div>
+      <ul style="margin-left:24px; line-height:2; margin-bottom:12px;">
+        <li>Felső navbar az aloldalakra</li>
+        <li>A felső harmadban háttérkép (<code>0szoborpark.jpg</code>), nem ismétlődve, lekerekített szélű, .css állományban beállítva
+          <ul style="margin-left:24px;">
+            <li>Felirat: <i>„Szobrok nyilvántartása"</i></li>
+            <li>Szöveg: <i>„Komplex minta a reszponzív frontend és az adatbázis-kezelés együttes ellenőrzésére."</i></li>
+          </ul>
+        </li>
+        <li>3 önálló kártya a grid rendszerben, mindegyik tartalmaz szöveget és „Megnyitás" gombot:
+          <ul style="margin-left:24px;">
+            <li><b>Szobrok listája</b> – Adatok lekérése API-ból, táblázatos megjelenítés törlési lehetőséggel</li>
+            <li><b>Kép hozzárendelése meglévő szoborhoz</b> – Új rekord rögzítése, alkotó kiválasztása dinamikus listából</li>
+            <li><b>Alkotó és művei</b> – REST API eléréssel az alkotók megjelenítése legördülő menüben</li>
+          </ul>
+        </li>
+      </ul>
+
+      <div class="sub-section">3.2 Listaoldal – szobrok megjelenítése (<code>szobrok.html</code>)</div>
+      <ul style="margin-left:24px; line-height:2; margin-bottom:12px;">
+        <li>Lekéri a szobrok adatait a backendről, „lista újratöltése" funkcióval</li>
+        <li>Lekérdezés visszajelzése (státuszkód megjelenítése)</li>
+        <li>Táblázatos megjelenítés a következő adatokkal: azonosító, személy neve, hely, avatás éve, alkotó neve</li>
+        <li>Képkezelés: ha van <code>kep_url</code> – linkként vagy képként jelenik meg; ha nincs – „Nincs kép" felirat</li>
+        <li>A <code>/kepek</code> mappából kezeli a képeket, útvonal-eléréssel</li>
+        <li>Törlés gomb minden sorban, API-n keresztül; törlési visszajelzés szöveggel és státuszkóddal</li>
+      </ul>
+
+      <div class="sub-section">3.3 Kép hozzáadása, kép módosítása (<code>kepek.html</code>)</div>
+      <p style="margin: 8px 0 8px 0; font-size:13.5px;">Készítsen űrlapot, amely:</p>
+      <ul style="margin-left:24px; line-height:2; margin-bottom:12px;">
+        <li>Bekéri a szobor adatait</li>
+        <li><b>1. Alkotó kiválasztása</b> – lenyíló listából, REST API-ból feltöltve</li>
+        <li><b>2. Város kiválasztása</b> – lenyíló listából, REST API-ból feltöltve</li>
+        <li><b>3. Konkrét szobor kiválasztása</b> – lenyíló listából, REST API-ból feltöltve</li>
+        <li>Külön mező a képlink számára (<code>kep_url</code>)</li>
+        <li>A <code>/kepek</code> mappa kezelése, képfájl kiválasztási lehetőség</li>
+        <li>Mentés gomb → adatok elküldése backendnek</li>
+        <li>Sikeres és sikertelen esetben is visszajelzés, státuszkóddal</li>
+      </ul>
+
+      <div class="sub-section">3.5 Visszajelzés a műveletekről (minden oldalon)</div>
+      <ul style="margin-left:24px; line-height:2;">
+        <li>A művelet eredménye</li>
+        <li>A backend válasza vagy hibaüzenete</li>
+        <li>A HTTP státuszkód</li>
+        <li>Ez vonatkozik: listázás, törlés, képlink módosítása műveleteire</li>
+      </ul>
+
+      <div class="sub-section" style="margin-top:16px;">A beadás tartalmazza</div>
+      <ul style="margin-left:24px; line-height:2;">
+        <li>Frontend fájlok (HTML/CSS/JS + <code>kepek/</code> mappa, vagy keretrendszer szerint .jsx/.tsx/.js)</li>
+        <li>Backend projekt (Node+Express)</li>
+        <li>Kapott SQL állományok (és futtatásuk igazolása, ha a feladat kéri)</li>
+        <li>Thunder/Postman kollekció vagy Curl .json (+képernyőmentés)</li>
+        <li><b>Felesleges, nem használt forrás- vagy járulékos fájl a leadandók közé ne kerüljön!</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ÖSSZEFOGLALÁS -->
+  <div class="points-summary">
+    <div class="pts-card" style="background:#2563eb;">
+      <div class="pts-num">15</div>
+      <div class="pts-label">Konzolos alkalmazás</div>
+    </div>
+    <div class="pts-card" style="background:#7c3aed;">
+      <div class="pts-num">10</div>
+      <div class="pts-label">Grafikus alkalmazás</div>
+    </div>
+    <div class="pts-card" style="background:#0891b2;">
+      <div class="pts-num">10</div>
+      <div class="pts-label">Reszponzív weboldal</div>
+    </div>
+    <div class="pts-card" style="background:#059669;">
+      <div class="pts-num">15</div>
+      <div class="pts-label">Backend</div>
+    </div>
+    <div class="pts-card" style="background:#d97706;">
+      <div class="pts-num">15</div>
+      <div class="pts-label">Frontend</div>
+    </div>
+    <div class="pts-card pts-total">
+      <div class="pts-num">65</div>
+      <div class="pts-label">Összesen</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
