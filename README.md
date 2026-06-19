@@ -357,38 +357,49 @@ npm run dev
 
 ## Gyakorlófeladatok
 
+A táblázatban jelölve van, melyik feladathoz milyen megoldás érhető el:
+**🖥️ Asztali** · **📱 Reszponzív** · **⚙️ Backend** · **🌐 Frontend**
+
 ### Alapszintű feladatok
 
-| # | Feladat | Leírás |
-|---|---|---|
-| 1 | [Gyümölcsök](./Gyumolcsok/) | Egyszerű nyilvántartó – jó első feladat a CRUD alapok gyakorlásához |
-| 2 | [Felhasználó nyilvántartás](./UserRegister/) | Egyszerű felhasználókezelő alkalmazás |
-| 3 | [Feladat ütemezés](./TodoAlkalmazas/) | Esemény létrehozása, megtekintése, módosítása és törlése webes felületen |
-| 4 | [Diák nyilvántartás](./DiakNyilvantartas/) | Tanulói adatok kezelése |
-| 5 | [Mozijegyek](./Mozijegyek/) | Mozijegy-foglalási rendszer alapjai |
-| 6 | [Zenelejátszó](./Zenelejatszo/) | Zeneszámok listázása és kezelése |
+| # | Feladat | Leírás | 🖥️ | 📱 | ⚙️ | 🌐 |
+|---|---------|--------|:---:|:---:|:---:|:---:|
+| 1 | [Gyümölcsök](./Gyumolcsok/) | Egyszerű nyilvántartó – jó első feladat a CRUD alapok gyakorlásához | ✅ | ✅ | ✅ | ✅ |
+| 2 | [Felhasználó nyilvántartás](./UserRegister/) | Egyszerű felhasználókezelő alkalmazás | ✅ | | ✅ | ✅ |
+| 3 | [Todo alkalmazás](./TodoAlkalmazas/) | Feladatok létrehozása, megtekintése, módosítása és törlése | ✅ | | ✅ | ✅ |
+| 4 | [Diák nyilvántartás](./DiakNyilvantartas/) | Tanulói adatok kezelése | ✅ | ✅ | ✅ | |
+| 5 | [Mozijegyek](./Mozijegyek/) | Mozijegy-foglalási rendszer alapjai | | ✅ | | |
+| 6 | [Zenelejátszó](./Zenelejatszo/) | Zeneszámok listázása és kezelése | | ✅ | | |
+| 7 | [Heti étlap](./HetiEtlap/) | Heti menü megjelenítése reszponzív weboldalon | | ✅ | | |
+| 8 | [Kép galéria](./KepGaleria/) | Képek megjelenítése és kategorizálása | | ✅ | | |
+| 9 | [Sportesemények](./Sportesemenyek/) | Sportrendezvények listája reszponzív weboldalon | | ✅ | | |
+| 10 | [Utazási ajánlatok](./UtazasiAjanlatok/) | Utazási csomagok bemutatása | | ✅ | | |
+| 11 | [Pincészet](./Pinceszet/) | Borvidékek és borok bemutatása | | ✅ | | |
 
 ### Közepes nehézségű feladatok
 
-| # | Feladat | Leírás |
-|---|---|---|
-| 7 | [Éttermi rendelések](./EttermiRendeles/) | Rendelések felvétele, kezelése és státuszkövetése |
-| 8 | [Autó kölcsönzés](./AutoKolcsonzes/) | Járművek nyilvántartása, foglalások kezelése |
-| 9 | [Ingatlan hirdetések](./Ingatlanhirdetesek/) | [ITMP](https://www.itmp.hu/) által 2022-ben készített vizsga feladatminta |
-| 10 | [Sportesemények](./Sportesemenyek/) | Eseménynaptár, csapatok és eredmények kezelése |
-| 11 | [Utazási ajánlatok](./UtazasiAjanlatok/) | Utazási csomagok listázása és szűrése |
-| 12 | [Kép galéria](./KepGaleria/) | Képek feltöltése, kategorizálása és megjelenítése |
+| # | Feladat | Leírás | 🖥️ | 📱 | ⚙️ | 🌐 |
+|---|---------|--------|:---:|:---:|:---:|:---:|
+| 12 | [Öreg fák](./OregFak/) | Természetvédelmi adatbázis, asztali és reszponzív nézettel | ✅ | ✅ | | |
+| 13 | [Gyógynövények](./Gyogynovenyek/) | Gyógynövény-nyilvántartó asztali alkalmazással és backenddel | ✅ | ✅ | ✅ | |
+| 14 | [Filmek](./Filmek/) | Filmadatbázis webes felülettel | | ✅ | ✅ | ✅ |
+| 15 | [Építmények](./Epitmenyek/) | Épületek és műtárgyak nyilvántartása | | ✅ | ✅ | ✅ |
+| 16 | [Rock zenekarok](./RockZenekarok/) | Zenekarok adatainak kezelése teljes stackkel | ✅ | | ✅ | ✅ |
+| 17 | [Éttermi rendelések](./EttermiRendeles/) | Rendelések felvétele, kezelése és státuszkövetése | ✅ | ✅ | ✅ | ✅ |
+| 18 | [Autó kölcsönzés](./AutoKolcsonzes/) | Járművek nyilvántartása, foglalások kezelése | | ✅ | ✅ | ✅ |
+| 19 | [Ingatlan hirdetések](./Ingatlanhirdetesek/) | [ITMP](https://www.itmp.hu/) által 2022-ben összeállított teljes vizsgafeladatsor | ✅ | ✅ | ✅ | ✅ |
+| 20 | [Hidak](./Hidak/) | Hidak adatbázisa *(csak feladatlap és forrásfájlok, megoldás nincs)* | | | | |
 
 ### Haladó feladatok
 
-| # | Feladat | Leírás |
-|---|---|---|
-| 13 | [Könyv áruház](./KonyvAruhaz/) | Teljes webáruház authentikációval és jogosultságkezeléssel |
-| 14 | [Borászat](./Boraszat/) | Borkészletek, rendelések és ügyfelek komplex kezelése |
-| 15 | [Fürdőhelyek](./Furdo/) | Turisztikai adatbázis komplex lekérdezésekkel |
+| # | Feladat | Leírás | 🖥️ | 📱 | ⚙️ | 🌐 |
+|---|---------|--------|:---:|:---:|:---:|:---:|
+| 21 | [Könyv áruház](./KonyvAruhaz/) | Teljes webáruház authentikációval és jogosultságkezeléssel | ✅ | | ✅ | ✅ |
+| 22 | [Fürdőhelyek](./Furdo/) | Turisztikai adatbázis komplex lekérdezésekkel | ✅ | ✅ | ✅ | ✅ |
+| 23 | [Szobrok](./Szobrok/) | Szobrok és köztéri alkotások nyilvántartása | ✅ | ✅ | ✅ | ✅ |
 
 ### Hivatalos mintafeladatok
 
-| # | Feladat | Forrás |
-|---|---|---|
-| 16 | [Névnap kereső](./Nevnapkereso/) | Fodor Péter és Kovács László Bálint (2022) – közzétéve az [infojegyzeten](https://infojegyzet.hu/vizsgafeladatok/szoftverfejleszto-projektfeladat/) |
+| # | Feladat | Forrás | 🖥️ | 📱 | ⚙️ | 🌐 |
+|---|---------|--------|:---:|:---:|:---:|:---:|
+| 24 | [Névnap kereső](./Nevnapkereso/) | Fodor Péter és Kovács László Bálint (2022) – közzétéve az [infojegyzeten](https://infojegyzet.hu/vizsgafeladatok/szoftverfejleszto-projektfeladat/) | ✅ | | ✅ | ✅ |
