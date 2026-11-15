@@ -5,7 +5,6 @@ import { Router } from 'express';
 import pool from '../db/pool.js';
 
 const router = Router();
-console.log('✅  Epitmenyek router betöltve. Végpontok:');
 // ---------------------------------------------------------------
 // GET /api/epitmenyek
 // Opcionális query paraméterek: ?tipus=vár  ?nev=egri
@@ -81,7 +80,7 @@ router.get('/:azon', async (req, res) => {
 // ---------------------------------------------------------------
 router.post('/', async (req, res) => {
   try {
-    const { azon, nev, tipus, magassag, telepules_id, epites_eve } = req.body;
+    const { azon, nev, tipus, magassag, telepules_id, epites_eve } = req.body ?? {};
 
     // --- Validáció ---
     const hibak = [];
@@ -97,8 +96,9 @@ router.post('/', async (req, res) => {
       hibak.push('A magasság pozitív egész szám kell legyen.');
     if (!telepules_id || isNaN(Number(telepules_id)))
       hibak.push('A település megadása kötelező.');
-    if (!epites_eve || isNaN(Number(epites_eve)) || Number(epites_eve) < 500 || Number(epites_eve) > 2025)
-      hibak.push('Az építés éve 500 és 2025 közé kell essen.');
+    const aktualisEv = new Date().getFullYear();
+    if (!epites_eve || isNaN(Number(epites_eve)) || Number(epites_eve) < 500 || Number(epites_eve) > aktualisEv)
+      hibak.push(`Az építés éve 500 és ${aktualisEv} közé kell essen.`);
 
     if (hibak.length > 0) {
       return res.status(422).json({ hiba: 'Érvénytelen adatok.', hibak });

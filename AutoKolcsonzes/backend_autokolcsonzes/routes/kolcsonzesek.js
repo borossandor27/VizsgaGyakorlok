@@ -72,7 +72,7 @@ router.get("/ugyfel/:nev", async (req, res) => {
 
 /* Új kölcsönzés */
 router.post("/", async (req, res) => {
-  const { auto_id, kolcsonzo_id, ugyfel_id, mettol, meddig } = req.body;
+  const { auto_id, kolcsonzo_id, ugyfel_id, mettol, meddig } = req.body ?? {};
 
   if (!auto_id || !kolcsonzo_id || !ugyfel_id || !mettol || !meddig) {
     return res.status(400).json({ hiba: "Hiányzó adatok" });

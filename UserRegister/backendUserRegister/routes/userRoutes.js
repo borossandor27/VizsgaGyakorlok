@@ -17,11 +17,13 @@ router.get('/', async (req, res) => {
 
 // POST /user - Új felhasználó létrehozása
 router.post('/', async (req, res) => {
-    console.log(req.body);
-    const { name, email, birthday } = req.body;
+    const { name, email, birthday } = req.body ?? {};
+    if (!name || !email || !birthday) {
+        return res.status(400).json({ error: 'A név, az email és a születésnap megadása kötelező.' });
+    }
     try {
-        const [result] = await db.query('INSERT INTO `users` (`id`, `name`, `email`, `birthday`) VALUES (NULL,?, ?,?)', [name, email, birthday]);
-        res.status(200).json({ id: result.insertId, name, email, birthday });
+        const [result] = await db.query('INSERT INTO `users` (`name`, `email`, `birthday`) VALUES (?, ?, ?)', [name, email, birthday]);
+        res.status(201).json({ id: result.insertId, name, email, birthday });
     } catch (error) {
         console.error(error);
         res.status(500).json({ error: 'Hiba történt a felhasználó létrehozásakor.' });
@@ -43,7 +45,7 @@ router.get('/:id', async (req, res) => {
 });
 router.put('/:id', async (req, res) => {
     const { id } = req.params;
-    const { name, email, birthday } = req.body;
+    const { name, email, birthday } = req.body ?? {};
     try {
         const [result] = await db.query('UPDATE users SET name = ?, email = ?, birthday = ? WHERE id = ?', [name, email, birthday, id]);
         if (result.affectedRows) {

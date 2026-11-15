@@ -1,8 +1,5 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import axios from 'axios';
-import '../../node_modules/bootstrap/dist/css/bootstrap.min.css';
-import '../../node_modules/bootstrap/dist/js/bootstrap.bundle.min';
-import '../../node_modules/bootstrap-icons/font/bootstrap-icons.css';
 import '../style.css';
 
 const Zenekarok = () => {
@@ -78,7 +75,10 @@ const Zenekarok = () => {
                     src={band.kep_url} 
                     alt={band.nev}
                     onError={(e) => {
-                      e.target.src = 'https://via.placeholder.com/300x200?text=Kép+nem+elérhető';
+                      // A via.placeholder.com megszűnt, ezért a placehold.co szolgáltatást használjuk.
+                      // Az onerror törlése megakadályozza a végtelen ciklust, ha a tartalék kép sem tölt be.
+                      e.target.onerror = null;
+                      e.target.src = 'https://placehold.co/300x200?text=K%C3%A9p+nem+el%C3%A9rhet%C5%91';
                       e.target.className = 'img-fluid rounded border';
                     }}
                   />

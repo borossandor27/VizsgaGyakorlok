@@ -2,8 +2,12 @@ import { useState, useEffect } from "react";
 import axios from "axios";
 import "bootstrap/dist/css/bootstrap.min.css";
 
+// A mai dátum ÉÉÉÉ-HH-NN formában (a dátum mező ezt várja)
+const maiDatum = () => new Date().toISOString().split("T")[0];
+
 export function NewAdForm() {
-  const [hirdetesDatuma, setHirdetesDatuma] = useState("");
+  // A kezdőértéket közvetlenül adjuk meg, nem effektben állítjuk be
+  const [hirdetesDatuma, setHirdetesDatuma] = useState(maiDatum);
   const [ar, setAr] = useState(1000000);
   const [categories, setCategories] = useState([]);
   const [selectedCategory, setSelectedCategory] = useState("");
@@ -13,8 +17,6 @@ export function NewAdForm() {
   const [hibaUzenet, setHibaUzenet] = useState(""); // 🔥 Hibaüzenet tárolása
 
   useEffect(() => {
-    setHirdetesDatuma(new Date().toISOString().split("T")[0]);
-
     axios.get("http://localhost:3000/api/kategoriak")
       .then((response) => {
         setCategories(response.data);
@@ -47,7 +49,7 @@ export function NewAdForm() {
 
       // Mezők törlése sikeres beküldés után
       setSelectedCategory("");
-      setHirdetesDatuma(new Date().toISOString().split("T")[0]);
+      setHirdetesDatuma(maiDatum());
       setLeiras("");
       setTehermentes(false);
       setAr(1000000);

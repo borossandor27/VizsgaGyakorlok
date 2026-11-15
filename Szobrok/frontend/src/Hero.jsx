@@ -1,5 +1,3 @@
-import React from 'react';
-
 function Hero({ cim, alcim, magassag = '320px', hatterKep = '/kepek/0szoborpark.jpg' }) {
   return (
     <div

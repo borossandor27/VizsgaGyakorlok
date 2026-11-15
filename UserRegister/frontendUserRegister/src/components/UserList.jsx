@@ -103,11 +103,11 @@ const UserList = () => {
                     </tr>
                 </thead>
                 <tbody>
-                    {users.map((user, index) => (
-                        <tr key={index}>
+                    {users.map((user) => (
+                        <tr key={user.id}>
                             <td>{user.name}</td>
                             <td>{user.email}</td>
-                            <td>{user.birthday}</td>
+                            <td>{new Date(user.birthday).toLocaleDateString('hu-HU')}</td>
                             <td><ButtonDelete
                                 id={user.id}
                                 onDeleteSuccess={() => {

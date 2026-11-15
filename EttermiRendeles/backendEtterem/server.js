@@ -31,12 +31,15 @@ app.get('/menu', async (req, res) => {
 
 // **POST /order** – Új rendelés rögzítése
 app.post('/order', async (req, res) => {
-    const { table_id, items, user_id } = req.body;
+    const { table_id, items, user_id } = req.body ?? {};
     if (!table_id || !items || !items.length) {
         return res.status(400).json({ error: 'Table ID and items are required' });
     }
     try {
-        const [result] = await pool.query('INSERT INTO `orders` (`id`, `table_id`, `user_id`, `status`, `total_price`) VALUES (NULL, ?, ?, ?, ?)', [table_id, user_id, 'folyamatban', items.price]);
+        // A végösszeg a tételek egységárának és mennyiségének szorzatösszege
+        // (az items egy tömb, ezért items.price undefined lenne).
+        const totalPrice = items.reduce((sum, item) => sum + Number(item.price) * Number(item.quantity), 0);
+        const [result] = await pool.query('INSERT INTO `orders` (`table_id`, `user_id`, `status`, `total_price`) VALUES (?, ?, ?, ?)', [table_id, user_id, 'folyamatban', totalPrice]);
         const orderId = result.insertId;
         for (const item of items) {
             await pool.query('INSERT INTO OrderItems (order_id, menu_item_id, quantity, price) VALUES (?, ?, ?, ?)',
@@ -62,7 +65,7 @@ FROM categories JOIN menuitems ON categories.id=menuitems.category_id
 */
 app.get('/orders', async (req, res) => {
     try {
-        const [rows] = await pool.query('SELECT * FROM rendelesek WHERE status != "fizetve"');
+        const [rows] = await pool.query("SELECT * FROM orders WHERE status != 'fizetve'");
         res.json(rows);
     } catch (error) {
         res.status(500).json({ error: error.message });
@@ -72,9 +75,11 @@ app.get('/orders', async (req, res) => {
 // **PUT /order/:id** – Rendelés státuszának frissítése
 app.put('/order/:id', async (req, res) => {
     const { id } = req.params;
-    const { status } = req.body;
-    if (!status || status !== 'folyamatban' || status !== 'elkeszult' || status !== 'fizetve') {
-        return res.status(400).json({ error: 'Status is required' });
+    const { status } = req.body ?? {};
+    // A korábbi feltétel (a !== x || a !== y) mindig igaz volt, így minden kérést elutasított.
+    const allowedStatuses = ['folyamatban', 'elkészült', 'fizetve'];
+    if (!allowedStatuses.includes(status)) {
+        return res.status(400).json({ error: `Status must be one of: ${allowedStatuses.join(', ')}` });
     }
     try {
         const [result] = await pool.query('UPDATE Orders SET status = ? WHERE id = ?', [status, id]);
@@ -149,7 +154,8 @@ app.get('/menuitems', async (req, res) => {
 app.get('/orderitems/:tables_id', async (req, res) => {
     const { tables_id } = req.params;
     try {
-        const [rows] = await pool.query('SELECT * FROM orderitems WHERE tables_id = ?', [tables_id]);
+        // Az orderitems táblában nincs asztal oszlop, az asztalt a rendelésen keresztül érjük el
+        const [rows] = await pool.query('SELECT orderitems.* FROM orderitems JOIN orders ON orderitems.order_id = orders.id WHERE orders.table_id = ?', [tables_id]);
         res.json(rows);
     } catch (error) {
         res.status(500).json({ error: error.message });

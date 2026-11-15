@@ -38,7 +38,7 @@ megoldasok/
     │       ├── UjFurdo.jsx
     │       └── KepekKezeles.jsx
     └── public/
-        └── (bootstrap/ és kepek/ ide másolandó)
+        └── (kepek/ ide másolandó)
 ```
 
 ## Gyors indítás
@@ -61,7 +61,7 @@ node server.js
 ```bash
 cd megoldasok/frontend
 npm install
-# Másolja a bootstrap/ mappát a public/ alá
+# Másolja a forras/kepek/ mappát a public/ alá (a Bootstrap npm csomagból töltődik)
 npm run dev
 # → http://localhost:5173
 ```

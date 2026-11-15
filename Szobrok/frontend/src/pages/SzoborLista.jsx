@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect } from 'react';
 import Hero from '../Hero';
 import StatuszSav from '../StatuszSav';
 import api from '../api';
@@ -9,27 +9,36 @@ function SzoborLista() {
   const [szobrok, setSzobrok] = useState([]);
   const [lekStatusz, setLekStatusz] = useState(null);
   const [muvelStatusz, setMuvelStatusz] = useState(null);
-  const [betolt, setBetolt] = useState(false);
+  const [betolt, setBetolt] = useState(true);
   const [torolAlapjan, setTorolAlapjan] = useState(null); // töröltetett id
 
-  const listatBetolt = useCallback(async () => {
+  // A lekérdezés eredményének feldolgozása. Az állapotot csak a válasz
+  // megérkezése után (a then/catch ágakban) módosítja.
+  const feldolgoz = (keres) =>
+    keres
+      .then((res) => {
+        setLekStatusz({ uzenet: `Státuszkód: ${res.status} | ${res.data.uzenet}`, tipus: 'siker' });
+        setSzobrok(res.data.adatok || []);
+      })
+      .catch((err) => {
+        const kod = err.response?.status || 503;
+        const uzenet = err.response?.data?.uzenet || 'Hiba a lista lekérésekor!';
+        setLekStatusz({ uzenet: `Státuszkód: ${kod} | ${uzenet}`, tipus: 'hiba' });
+        setSzobrok([]);
+      })
+      .finally(() => setBetolt(false));
+
+  // Az "Újratöltés" gomb: előbb jelzi a betöltést, majd lekérdez
+  const listatBetolt = () => {
     setBetolt(true);
     setMuvelStatusz(null);
-    try {
-      const res = await api.get('/szobrok');
-      setLekStatusz({ uzenet: `Státuszkód: ${res.status} | ${res.data.uzenet}`, tipus: 'siker' });
-      setSzobrok(res.data.adatok || []);
-    } catch (err) {
-      const kod = err.response?.status || 503;
-      const uzenet = err.response?.data?.uzenet || 'Hiba a lista lekérésekor!';
-      setLekStatusz({ uzenet: `Státuszkód: ${kod} | ${uzenet}`, tipus: 'hiba' });
-      setSzobrok([]);
-    } finally {
-      setBetolt(false);
-    }
-  }, []);
+    feldolgoz(api.get('/szobrok'));
+  };
 
-  useEffect(() => { listatBetolt(); }, [listatBetolt]);
+  // Első betöltés (a betolt kezdőértéke már true)
+  useEffect(() => {
+    feldolgoz(api.get('/szobrok'));
+  }, []);
 
   const torol = async (id) => {
     if (!window.confirm(`Biztosan törli a(z) ${id} azonosítójú szobrot?`)) return;

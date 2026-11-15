@@ -64,11 +64,15 @@ app.get('/api/nevnap/', (req, res) => {
     }
     
     if (napszam !== null) {
-        const honap = napszam.split('-')[0];
-        const honapNev = honapszamToNev(parseInt( honap));
-        const nap = napszam.split('-')[1];
-        const sql = `SELECT nev1, nev2 FROM nevnap WHERE ho=${honap} AND nap=${nap};`;
-        db.query(sql, (err, results) => {
+        const [honap, nap] = napszam.split('-').map(Number);
+        if (!Number.isInteger(honap) || !Number.isInteger(nap)) {
+            return res.status(400).json({ error: 'The date must be in month-day format, e.g. 3-15' });
+        }
+        const honapNev = honapszamToNev(honap);
+        // A felhasználótól kapott értékeket nem fűzzük az SQL szövegébe (SQL injection),
+        // hanem ? helyőrzővel adjuk át.
+        const sql = 'SELECT nev1, nev2 FROM nevnap WHERE ho = ? AND nap = ?;';
+        db.query(sql, [honap, nap], (err, results) => {
             if (err) {
                 console.error('Error executing query:', err);
                 return res.status(500).json({ error: 'Internal server error' });
@@ -85,8 +89,8 @@ app.get('/api/nevnap/', (req, res) => {
         });
     }
     else if (nevnap !== null) {
-        const sql = `SELECT ho, nap, nev1, nev2 FROM nevnap WHERE nev1='${nevnap}' OR nev2='${nevnap}';`;
-        db.query(sql, (err, results) => {
+        const sql = 'SELECT ho, nap, nev1, nev2 FROM nevnap WHERE nev1 = ? OR nev2 = ?;';
+        db.query(sql, [nevnap, nevnap], (err, results) => {
             if (err) {
                 console.error('Error executing query:', err);
                 return res.status(500).json({ error: 'Internal server error' });

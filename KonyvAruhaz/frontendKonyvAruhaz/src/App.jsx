@@ -18,18 +18,16 @@ function App() {
           <li><Link to="/">Főoldal</Link></li>
           <li><Link to="/konyvek">Könyvek</Link></li>
           <li><Link to="/konyvek/uj">Új könyv hozzáadása</Link></li>
-          <li><Link to="/konyvek/:id">Könyv részletei</Link></li>
         </ul>
       </nav>
       <Routes>
-        <Route path="/" element={<Home />} /> //Főoldal
+        {/* Főoldal */}
+        <Route path="/" element={<Home />} />
         <Route path="/konyvek" element={<Books />} />
-        <Route path="/konyvek/:id" element={<Book />} />
         <Route path="/konyvek/uj" element={<NewBook />} />
+        <Route path="/konyvek/:id" element={<Book />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
-
-
     </BrowserRouter>
   )
 }

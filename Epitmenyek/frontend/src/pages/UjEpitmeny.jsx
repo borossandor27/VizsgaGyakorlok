@@ -5,6 +5,8 @@ import { getTelepulesek, postEpitmeny } from '../api/epitmenyApi';
 
 const TIPUSOK = ['vár','templom','kolostor','torony','kapu','kápolna','romkert','emlékmű','egyéb'];
 
+const AKTUALIS_EV = new Date().getFullYear();
+
 const URES = { azon: '', nev: '', tipus: '', magassag: '', telepules_id: '', epites_eve: '' };
 
 function validateMezok(m) {
@@ -22,15 +24,14 @@ function validateMezok(m) {
   if (!m.telepules_id)
     h.telepules_id = 'Válasszon települést.';
   if (!m.epites_eve || isNaN(Number(m.epites_eve)) ||
-      Number(m.epites_eve) < 500 || Number(m.epites_eve) > 2025)
-    h.epites_eve = 'Érvényes évszám: 500–2025.';
+      Number(m.epites_eve) < 500 || Number(m.epites_eve) > AKTUALIS_EV)
+    h.epites_eve = `Érvényes évszám: 500–${AKTUALIS_EV}.`;
   return h;
 }
 
 export default function UjEpitmeny() {
   const navigate = useNavigate();
   const [mezok, setMezok]               = useState(URES);
-  const [hibak, setHibak]               = useState({});
   const [erintett, setErintett]         = useState({});  // melyik mezőt érintette a user
   const [telepulesek, setTelepulesek]   = useState([]);
   const [kuldes, setKuldes]             = useState(false);
@@ -43,13 +44,13 @@ export default function UjEpitmeny() {
       .catch(() => {});
   }, []);
 
-  // Valós idejű validáció (csak érintett mezőkre)
-  useEffect(() => {
-    const h = validateMezok(mezok);
-    const lathatoHibak = {};
-    Object.keys(h).forEach(k => { if (erintett[k]) lathatoHibak[k] = h[k]; });
-    setHibak(lathatoHibak);
-  }, [mezok, erintett]);
+  // Valós idejű validáció (csak érintett mezőkre).
+  // A hibák a mezőkből és az érintettségből kiszámíthatók, ezért nem tároljuk őket
+  // külön állapotban, és nem kell effekt sem a frissítésükhöz.
+  const osszesHiba = validateMezok(mezok);
+  const hibak = Object.fromEntries(
+    Object.entries(osszesHiba).filter(([k]) => erintett[k])
+  );
 
   function onChange(e) {
     setMezok(prev => ({ ...prev, [e.target.name]: e.target.value }));
@@ -78,9 +79,7 @@ export default function UjEpitmeny() {
     const mindErintett = Object.fromEntries(Object.keys(URES).map(k => [k, true]));
     setErintett(mindErintett);
 
-    const h = validateMezok(mezok);
-    setHibak(h);
-    if (Object.keys(h).length > 0) return;
+    if (Object.keys(osszesHiba).length > 0) return;
 
     setKuldes(true);
     setSzerver_hiba(null);
@@ -257,9 +256,9 @@ export default function UjEpitmeny() {
                           type="number" id="epites_eve" name="epites_eve"
                           className={mezoCls('epites_eve')}
                           value={mezok.epites_eve} onChange={onChange} onBlur={onBlur}
-                          placeholder="pl. 1310" min="500" max="2025"
+                          placeholder="pl. 1310" min="500" max={AKTUALIS_EV}
                         />
-                        <div className="urlap-seged">500–2025 közötti évszám</div>
+                        <div className="urlap-seged">500–{AKTUALIS_EV} közötti évszám</div>
                         {hibak.epites_eve && <div className="hiba-szoveg">{hibak.epites_eve}</div>}
                       </div>
 

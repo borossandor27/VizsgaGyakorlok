@@ -35,7 +35,12 @@ const storage = multer.diskStorage({
     cb(null, `szobor_${Date.now()}${ext}`);
   },
 });
-const upload = multer({ storage });
+// Csak képfájlt fogadunk el, legfeljebb 5 MB méretben
+const upload = multer({
+  storage,
+  limits: { fileSize: 5 * 1024 * 1024 },
+  fileFilter: (req, file, cb) => cb(null, file.mimetype.startsWith("image/")),
+});
 
 // Adatbázis kapcsolat
 const db = mysql.createConnection({
@@ -174,7 +179,7 @@ app.delete("/api/szobrok/:id", (req, res) => {
 // PATCH /api/szobrok/:id/kep – képlink módosítása (URL-ből)
 app.patch("/api/szobrok/:id/kep", (req, res) => {
   const id = req.params.id;
-  const { kep_url } = req.body;
+  const { kep_url } = req.body ?? {};
   if (!kep_url)
     return res.status(400).json({ uzenet: "A kep_url mező kötelező." });
 

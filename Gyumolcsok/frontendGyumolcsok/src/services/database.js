@@ -16,7 +16,8 @@ axios.interceptors.request.use(
 axios.interceptors.response.use(
     response => response,
     error => {
-        if (error.response.status === 404) {
+        // Ha a szerver nem érhető el, nincs válasz (error.response undefined)
+        if (error.response?.status === 404) {
             throw new Error('Nem található a keresett elem!');
         } else {
             throw new Error('Hiba a szerver elérésekor!');

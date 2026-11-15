@@ -4,18 +4,18 @@ import CardFruit from '../components/CardFruit'
 
 const Home = () => {
   const [gyumolcsok, setGyumolcsok] = useState([])
+  const [hiba, setHiba] = useState('')
 
   useEffect(() => {
-    readGyumolcsok()
+    db.getAllGyumolcs()
+      .then(setGyumolcsok)
+      .catch((error) => setHiba(error.message))
   }, [])
 
-  const readGyumolcsok = async () => {
-    const data = await db.getAllGyumolcs()
-    setGyumolcsok(data)
-  }
   return (
     <>
       <h1>Gyümölcsök</h1>
+      {hiba && <p>{hiba}</p>}
       <p>Üdvözöljük a gyümölcsök világában!</p>
       <div style={{ display: 'flex', flexWrap: 'wrap', alignContent: 'space-between' }}>
         {gyumolcsok.map(gyumolcs => (

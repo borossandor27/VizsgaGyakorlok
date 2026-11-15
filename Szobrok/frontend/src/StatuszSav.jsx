@@ -1,5 +1,3 @@
-import React from 'react';
-
 /**
  * Státusz sáv komponens
  * tipus: 'siker' | 'hiba' | 'info'

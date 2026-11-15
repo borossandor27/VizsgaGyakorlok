@@ -15,7 +15,7 @@ const ButtonUpdate = ({ id, updatedData, onUpdateSuccess }) => {
     };
 
     return (
-        <StyledButton variant="update" onClick={handleUpdate}>
+        <StyledButton $variant="update" onClick={handleUpdate}>
             &#x270e; Update
         </StyledButton>
     );

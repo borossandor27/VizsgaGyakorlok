@@ -1,6 +1,5 @@
 import express from 'express';
 import cors from 'cors';
-import { Router } from 'express';
 import gyumolcsRouter from './routes/gyumolcs.js';
 import keszletRouter from './routes/keszlet.js';
 const app = express();

@@ -1,7 +1,13 @@
 import { db } from '../db.js';
 
 export const createOrder = async (req, res) => {
-  const { felhaszalo_id, konyv_id, mennyiseg } = req.body;
+  // A rendelő azonosítóját a tokenből vesszük, nem a kérés törzséből,
+  // különben bárki más nevében is leadhatna rendelést.
+  const felhaszalo_id = req.user.id;
+  const { konyv_id, mennyiseg } = req.body ?? {};
+  if (!konyv_id || !mennyiseg) {
+    return res.status(400).json({ error: 'Hiányzó adatok' });
+  }
   const datum = new Date().toISOString().split('T')[0]; // csak év-hónap-nap
 
   try {
@@ -17,6 +23,11 @@ export const createOrder = async (req, res) => {
 
 export const getOrdersByUser = async (req, res) => {
   const userId = req.params.userId;
+
+  // Csak a saját rendeléseit kérdezheti le a felhasználó
+  if (String(req.user.id) !== String(userId)) {
+    return res.status(403).json({ error: 'Nincs jogosultság' });
+  }
 
   try {
     const [rows] = await db.query(

@@ -11,8 +11,8 @@ const OfferCardDiv = styled.div`
   box-shadow: 2px 2px 5px #888888;
 `;
 
-const IngatlanKepKontener = styled.p`
-  textalign: center;
+const IngatlanKepKontener = styled.div`
+  text-align: center;
   width: 100%;
 `;
 const IngatlanKep = styled.img`
@@ -23,7 +23,6 @@ const IngatlanKep = styled.img`
   min-height: 350px;
 `;
 export function OfferCard({ title, description, date, img }) {
-  //console.log("OfferCard", title, description, date, img);
   return (
     <OfferCardDiv>
       <CardTitle title={title} date={date}/>

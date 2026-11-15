@@ -1,32 +1,40 @@
-// Offers.js
 import { useEffect, useState } from "react";
 import axios from "axios";
 import OfferCard from "../components/OfferCard";
 
-
 const baseUrl = "http://localhost:3000/api/ingatlan";
+
 export function Offers() {
-const [ingatlanok, setIngatlanok] = useState([]);
-useEffect(() => {
-  getAllIngatlan();
-}),[];
-const getAllIngatlan = async () => {
-  const response = await axios.get(baseUrl);
-  setIngatlanok(response.data);
-}
+  const [ingatlanok, setIngatlanok] = useState([]);
+  const [hiba, setHiba] = useState("");
+
+  // Az üres függőségi tömb a useEffect második paramétere.
+  // (Korábban a zárójelen kívül állt – useEffect(() => {...}),[]; –, így az effekt
+  // minden renderelés után lefutott, és végtelen lekérés-ciklust okozott.)
+  useEffect(() => {
+    axios
+      .get(baseUrl)
+      .then((response) => setIngatlanok(response.data))
+      .catch((error) => {
+        console.error("Hiba az ajánlatok betöltésekor:", error);
+        setHiba("Nem sikerült betölteni az ajánlatokat.");
+      });
+  }, []);
+
   return (
     <div>
       <h2>Aktuális ajánlataink</h2>
+      {hiba && <p>{hiba}</p>}
       <div id="cards">
-      {ingatlanok.map((ingatlan) => {
-        let title = ingatlan.kategoia;
-        let description = ingatlan.leiras;
-        let date = ingatlan.hirdetesDatuma;
-        let img = ingatlan.kepUrl;
-        return (
-          <OfferCard key={ingatlan.id} title={title} description={description} date={date} img={img} />
-        );
-      })}
+        {ingatlanok.map((ingatlan) => (
+          <OfferCard
+            key={ingatlan.id}
+            title={ingatlan.kategoria}
+            description={ingatlan.leiras}
+            date={ingatlan.hirdetesDatuma}
+            img={ingatlan.kepUrl}
+          />
+        ))}
       </div>
     </div>
   );

@@ -292,7 +292,7 @@ export default function Lista() {
                   style={{ display: "flex", flexDirection: "column", gap: 0 }}
                 >
                   {[
-                    ["Típus", <TipusBadge tipus={kivalasztott.tipus} />],
+                    ["Típus", <TipusBadge key="tipus" tipus={kivalasztott.tipus} />],
                     ["Helyszín", kivalasztott.telepules_nev],
                     ["Magasság (tszf.)", `${kivalasztott.magassag} m`],
                     ["Építés éve", kivalasztott.epites_eve],

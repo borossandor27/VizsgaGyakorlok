@@ -54,7 +54,7 @@ app.post('/api/ujzenekar', (req, res) => {
         tagok,
         legsikeresebb_album,
         kep_url
-    } = req.body; // Az 'id' eltávolítva innen
+    } = req.body ?? {}; // Az 'id' eltávolítva innen
 
     // Ellenőrzés, hogy minden *szükséges* adat megvan-e (az 'id' már nem kötelező)
     if (!nev || !stilus_id || !orszag || !varos || !aktiv_evek || !tagok || !legsikeresebb_album || !kep_url) {

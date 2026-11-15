@@ -2,10 +2,10 @@ import { db } from '../db.js';
 import bcrypt from 'bcrypt';
 import jwt from 'jsonwebtoken';
 
-const SECRET = 'titkos_jelszo'; // Tedd környezeti változóba éles környezetben
+import { SECRET } from '../config.js';
 
 export const registerUser = async (req, res) => {
-  const { felhasznalonev, email, jelszo, cim, telefonszam } = req.body;
+  const { felhasznalonev, email, jelszo, cim, telefonszam } = req.body ?? {};
 
   try {
     const [existing] = await db.query(
@@ -29,7 +29,7 @@ export const registerUser = async (req, res) => {
 };
 
 export const loginUser = async (req, res) => {
-  const { felhasznalonev, jelszo } = req.body;
+  const { felhasznalonev, jelszo } = req.body ?? {};
 
   try {
     const [users] = await db.query(

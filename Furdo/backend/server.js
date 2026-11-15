@@ -68,7 +68,7 @@ app.get('/api/varosok', (req, res) => {
 
 // ── B) POST /api/furdok – új fürdő rögzítése ────────────────
 app.post('/api/furdok', (req, res) => {
-  const { nev, tipus, medencek, belepodij, varos_id, nyitas_eve, URL } = req.body;
+  const { nev, tipus, medencek, belepodij, varos_id, nyitas_eve, URL } = req.body ?? {};
 
   // Kötelező mezők ellenőrzése
   if (!nev || !tipus || !belepodij || !varos_id) {
@@ -115,7 +115,7 @@ app.delete('/api/furdok/:azon', (req, res) => {
 // ── D) PUT /api/furdok/:azon/kep – képlink módosítása ────────
 app.put('/api/furdok/:azon/kep', (req, res) => {
   const azon = parseInt(req.params.azon);
-  const { URL } = req.body;
+  const { URL } = req.body ?? {};
 
   if (URL === undefined) {
     return res.status(400).json({ uzenet: 'Hiányzó URL mező.' });

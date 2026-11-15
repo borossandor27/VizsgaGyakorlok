@@ -87,7 +87,7 @@ app.get("/api/gyogynovenyek", async (req, res) => {
 // Body: { nev, fajta, lelohely_id, gyujtes_eve, hasznositas, URL }
 // ============================================================
 app.post("/api/gyogynovenyek", async (req, res) => {
-  const { nev, fajta, lelohely_id, gyujtes_eve, hasznositas, URL } = req.body;
+  const { nev, fajta, lelohely_id, gyujtes_eve, hasznositas, URL } = req.body ?? {};
 
   // Kötelező mezők ellenőrzése
   if (!nev || !lelohely_id || !gyujtes_eve || !hasznositas) {
@@ -148,7 +148,7 @@ app.delete("/api/gyogynovenyek/:azon", async (req, res) => {
 // ============================================================
 app.put("/api/gyogynovenyek/:azon/kep", async (req, res) => {
   const { azon } = req.params;
-  const { URL } = req.body;
+  const { URL } = req.body ?? {};
 
   try {
     const [result] = await pool.query(

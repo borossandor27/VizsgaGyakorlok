@@ -75,7 +75,7 @@ app.post('/api/ujfilm', (req, res) => {
   const {
     cim, mufaj_id, rendezo, gyartasi_ev,
     szarmazasi_orszag, szereplok, legsikeresebb_dijak, kep_url
-  } = req.body;
+  } = req.body ?? {};
 
   // Kötelező mezők ellenőrzése
   if (!cim || !mufaj_id || !rendezo || !gyartasi_ev || !szarmazasi_orszag) {

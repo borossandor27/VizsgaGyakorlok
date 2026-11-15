@@ -1,5 +1,5 @@
 // src/App.jsx
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, Link } from 'react-router-dom';
 import Navbar     from './components/Navbar';
 import Footer     from './components/Footer';
 import Fooldal    from './pages/Fooldal';
@@ -18,7 +18,7 @@ export default function App() {
           <Route path="*"      element={
             <div style={{textAlign:'center', padding:'5rem 1rem'}}>
               <h2 style={{fontFamily:'var(--betu-cim)', color:'var(--szin-ko)'}}>404 – Az oldal nem található</h2>
-              <a href="/" style={{color:'var(--szin-arany)'}}>Vissza a főoldalra</a>
+              <Link to="/" style={{color:'var(--szin-arany)'}}>Vissza a főoldalra</Link>
             </div>
           } />
         </Routes>

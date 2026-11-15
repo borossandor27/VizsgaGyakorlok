@@ -1,4 +1,4 @@
-import express, { Router } from "express";
+import express from "express";
 import connection from "./database.js";
 const gyumolcsRouter = express.Router();
 gyumolcsRouter.use(express.json());
@@ -14,7 +14,6 @@ async function getFruits() {
   }
 }
 async function getFruit(id) {
-  console.log(id);
   try {
     const [rows] = await connection.query('SELECT * FROM gyumolcs where gyumolcsid = ?', [id]);
     return rows; // A sorokat visszaadja
@@ -25,64 +24,60 @@ async function getFruit(id) {
 }
 
 gyumolcsRouter.get('/', (req, res) =>
-  getFruits(req.params.gyumolcsid)
+  getFruits()
     .then(data => res.status(200).send(data))
-    .catch(err => res.status(403).send({ 'Hiba': err }))
+    .catch(err => res.status(500).send({ 'Hiba': err.message }))
 );
 
 gyumolcsRouter.get('/:gyumolcsid', (req, res) => {
-  console.log(`id: ${req.params.gyumolcsid} gyümölcs lekérdezése`);
   getFruit(req.params.gyumolcsid)
-    .then(data => res.status(200).send(data))
-    .catch(err => res.status(403).send({ 'Hiba': err }))
+    .then(data => {
+      if (data.length === 0) return res.status(404).send({ 'Hiba': 'Nincs ilyen gyümölcs' });
+      res.status(200).send(data);
+    })
+    .catch(err => res.status(500).send({ 'Hiba': err.message }))
 });
 
 gyumolcsRouter.post('/', async (req, res) => {
   // kapott adatok ellenőrzése
   try {
-    const { nev, megjegyzes, nev_eng, alt_szoveg, src } = req.body;
+    const { nev, megjegyzes, nev_eng, alt_szoveg, src } = req.body ?? {};
     if (!nev || !megjegyzes || !nev_eng || !alt_szoveg || !src) {
-      throw new Error('Hiányzó adat(ok)');
+      return res.status(400).send({ error: 'Hiányzó adat(ok)' });
     }
-    const sql = "INSERT INTO `gyumolcs` (`gyumolcsid`, `nev`, `megjegyzes`, `nev_eng`, `alt_szoveg`, `src`) VALUES (NULL, ?, ?, ?, ?, ?);";
+    const sql = "INSERT INTO `gyumolcs` (`nev`, `megjegyzes`, `nev_eng`, `alt_szoveg`, `src`) VALUES (?, ?, ?, ?, ?);";
     const [result] = await connection.query(sql, [nev, megjegyzes, nev_eng, alt_szoveg, src]);
-    console.log(result);
-    res.status(200).send({ message: "Gyümölcs hozzáadva", id: result.insertId });
+    res.status(201).send({ message: "Gyümölcs hozzáadva", id: result.insertId });
   } catch (error) {
-    res.status(400).send({ error: error.message });
+    res.status(500).send({ error: error.message });
   }
 });
 
-
-gyumolcsRouter.put('/:gyumolcsid', (req, res) => {
+// A lekérdezést meg kell várni (await), különben a választ a mentés előtt küldjük el,
+// és az adatbázis hibája észrevétlen marad.
+gyumolcsRouter.put('/:gyumolcsid', async (req, res) => {
   const sql = "UPDATE `gyumolcs` SET `nev`= ?,`megjegyzes`= ?,`nev_eng`= ?,`alt_szoveg`= ?,`src`= ? WHERE `gyumolcsid`= ?";
+  const { nev, megjegyzes, nev_eng, alt_szoveg, src } = req.body ?? {};
+  if (!nev || !megjegyzes || !nev_eng || !alt_szoveg || !src) {
+    return res.status(400).send({ error: 'Hiányzó adat(ok)' });
+  }
   try {
-    if (!req.params.gyumolcsid) {
-      throw new Error('Hiányzó adat(ok)');
-    }
-    // kapott adatok ellenőrzése
-    const { nev, megjegyzes, nev_eng, alt_szoveg, src } = req.body;
-    if (!nev || !megjegyzes || !nev_eng || !alt_szoveg || !src) {
-      throw new Error('Hiányzó adat(ok)');
-    }
-    connection.query(sql, [nev, megjegyzes, nev_eng, alt_szoveg, src, req.params.gyumolcsid]);
+    const [result] = await connection.query(sql, [nev, megjegyzes, nev_eng, alt_szoveg, src, req.params.gyumolcsid]);
+    if (result.affectedRows === 0) return res.status(404).send({ error: 'Nincs ilyen gyümölcs' });
     res.status(200).send({ message: "Gyümölcs módosítva", id: req.params.gyumolcsid });
-
   } catch (error) {
-    res.status(400).send({ error: error.message });
+    res.status(500).send({ error: error.message });
   }
-  res.send('Gyumolcsok PUT!');
 });
-gyumolcsRouter.delete('/:gyumolcsid', (req, res) => {
-  if (!req.params.gyumolcsid) {
-    throw new Error('Hiányzó adat(ok)');
-  }
+
+gyumolcsRouter.delete('/:gyumolcsid', async (req, res) => {
   try {
     const sql = "DELETE FROM gyumolcs WHERE gyumolcsid = ?";
-    connection.query(sql, [req.params.gyumolcsid]);
+    const [result] = await connection.query(sql, [req.params.gyumolcsid]);
+    if (result.affectedRows === 0) return res.status(404).send({ error: 'Nincs ilyen gyümölcs' });
     res.status(200).send({ message: "Gyümölcs törölve", id: req.params.gyumolcsid });
   } catch (error) {
-    res.status(400).send({ error: error.message });
+    res.status(500).send({ error: error.message });
   }
 });
 

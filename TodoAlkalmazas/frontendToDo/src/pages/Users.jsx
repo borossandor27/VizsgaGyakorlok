@@ -1,11 +1,11 @@
-import React from 'react';
+import { useEffect, useState } from 'react';
 import axios from 'axios';
 
 export default function Users() {
-    const [data, setData] = React.useState([]);
-    const [loading, setLoading] = React.useState(true);
+    const [data, setData] = useState([]);
+    const [loading, setLoading] = useState(true);
 
-    React.useEffect(() => {
+    useEffect(() => {
         const axiosData = async () => {
             try {
                 const response = await axios.get('http://localhost:3000/users'); // API endpoint
@@ -22,8 +22,12 @@ export default function Users() {
 
     return (
         <div>
-            <h1>Főoldal</h1>
-            {data.length > 0 && !loading ? (
+            <h1>Felhasználók</h1>
+            {loading ? (
+                <p>Betöltés...</p>
+            ) : data.length === 0 ? (
+                <p>Nincs megjeleníthető felhasználó.</p>
+            ) : (
                 data.map(user => (
                     <div key={user.user_id}>
                         <h2>{user.name}</h2>
@@ -31,8 +35,6 @@ export default function Users() {
                         <p>Születésnap: {new Date(user.birthday).toLocaleDateString()}</p>
                     </div>
                 ))
-            ) : (
-                <p>Betöltés...</p>
             )}
         </div>
     );

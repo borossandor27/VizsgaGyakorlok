@@ -14,39 +14,32 @@ erkezesRouter.get('/', async (req, res) => {
 });
 
 erkezesRouter.post('/', async (req, res) => {
-    console.log(`${req.body} adatok rögzítése`);
     try {
-        const { gyumolcsid, mennyiseg, egysegar } = req.body;
+        const { gyumolcsid, mennyiseg, egysegar } = req.body ?? {};
         if (!gyumolcsid || !mennyiseg || !egysegar) {
-            throw new Error('Hiányzó adat(ok)');
+            return res.status(400).send({ error: 'Hiányzó adat(ok)' });
         }
         const sql = "INSERT INTO `erkezes` (`gyumolcsid`, `mennyiseg`, `egysegar`) VALUES (?, ?, ?);";
         const [result] = await connection.query(sql, [gyumolcsid, mennyiseg, egysegar]);
-        console.log(result);
-        res.status(200).send({ message: "Készlet hozzáadva", id: result.insertId });
+        res.status(201).send({ message: "Készlet hozzáadva", affectedRows: result.affectedRows });
     } catch (error) {
-        res.status(401).send({ error: error.message });
+        res.status(500).send({ error: error.message });
     }
 });
-erkezesRouter.put('/:id', (req, res) => {
-    const sql = "UPDATE `erkezes` SET `nev`= ?,`mennyiseg`= ?,`ar`= ? WHERE `id`= ?";
+// Az erkezes táblának nincs egyedi azonosító oszlopa (csak gyumolcsid, mennyiseg, egysegar,
+// erkezett), ezért egy érkezés módosításához a gyümölcsöt és az érkezés időpontját is meg kell adni.
+erkezesRouter.put('/', async (req, res) => {
+    const { gyumolcsid, erkezett, mennyiseg, egysegar } = req.body ?? {};
+    if (!gyumolcsid || !erkezett || !mennyiseg || !egysegar) {
+        return res.status(400).send({ error: 'Hiányzó adat(ok)' });
+    }
     try {
-        if (!req.params.id) {
-            throw new Error('Hiányzó ID');
-        }
-        const { nev, mennyiseg, ar } = req.body;
-        if (!nev || !mennyiseg || !ar) {
-            throw new Error('Hiányzó adat(ok)');
-        }
-        connection.query(sql, [nev, mennyiseg, ar, req.params.id], (err, result) => {
-            if (err) {
-                res.sendStatus(500);
-                return;
-            }
-            res.status(200).send({ message: "Készlet módosítva", id: req.params.id });
-        });
+        const sql = "UPDATE `erkezes` SET `mennyiseg` = ?, `egysegar` = ? WHERE `gyumolcsid` = ? AND `erkezett` = ?";
+        const [result] = await connection.query(sql, [mennyiseg, egysegar, gyumolcsid, erkezett]);
+        if (result.affectedRows === 0) return res.status(404).send({ error: 'Nincs ilyen érkezés' });
+        res.status(200).send({ message: "Készlet módosítva" });
     } catch (error) {
-        res.status(400).send({ error: error.message });
+        res.status(500).send({ error: error.message });
     }
 });
 export default erkezesRouter;

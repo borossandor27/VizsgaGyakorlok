@@ -28,7 +28,7 @@ const ButtonDelete = ({ id, onDeleteSuccess }) => {
     };
 
     return (
-        <StyledButton variant="delete" onClick={handleDelete}>
+        <StyledButton $variant="delete" onClick={handleDelete}>
             &#x1F5D1; Delete
         </StyledButton>
     );

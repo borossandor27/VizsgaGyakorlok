@@ -12,14 +12,14 @@ export const getBookById = async (req, res) => {
 };
 
 export const createBook = async (req, res) => {
-  const { cim, szerzo, kiado, kiadas_ev, isbn, leiras, boritokep, ar, keszleten } = req.body;
+  const { cim, szerzo, kiado, kiadas_ev, isbn, leiras, boritokep, ar, keszleten } = req.body ?? {};
   await db.query('INSERT INTO konyvek (cim, szerzo, kiado, kiadas_ev, isbn, leiras, boritokep, ar, keszleten) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', 
     [cim, szerzo, kiado, kiadas_ev, isbn, leiras, boritokep, ar, keszleten]);
   res.status(201).json({ message: 'Könyv hozzáadva' });
 };
 
 export const updateBook = async (req, res) => {
-  const { cim, szerzo, kiado, kiadas_ev, isbn, leiras, boritokep, ar, keszleten } = req.body;
+  const { cim, szerzo, kiado, kiadas_ev, isbn, leiras, boritokep, ar, keszleten } = req.body ?? {};
   await db.query('UPDATE konyvek SET cim=?, szerzo=?, kiado=?, kiadas_ev=?, isbn=?, leiras=?, boritokep=?, ar=?, keszleten=? WHERE konyv_id=?',
     [cim, szerzo, kiado, kiadas_ev, isbn, leiras, boritokep, ar, keszleten, req.params.id]);
   res.json({ message: 'Könyv módosítva' });

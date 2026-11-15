@@ -1,11 +1,10 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import Hero from '../Hero';
 import StatuszSav from '../StatuszSav';
 import api from '../api';
 
 function KepHozzaadas() {
   const [alkotok, setAlkotok] = useState([]);
-  const [helyek, setHelyek] = useState([]);
   const [szobrokAlkotonak, setSzobrokAlkotonak] = useState([]);
   const [szurtSzobrok, setSzurtSzobrok] = useState([]);
 
@@ -23,17 +22,14 @@ function KepHozzaadas() {
   useEffect(() => {
     const betoltes = async () => {
       try {
-        const [alkotRes, helyRes] = await Promise.all([
-          api.get('/alkotok'),
-          api.get('/helyek'),
-        ]);
+        // A városok listáját a kiválasztott alkotó szobraiból állítjuk elő (alkotoHelyek)
+        const alkotRes = await api.get('/alkotok');
         setAlkotok(alkotRes.data.adatok || []);
-        setHelyek(helyRes.data.adatok || []);
         setLekStatusz({
           uzenet: `Státuszkód: ${alkotRes.status} | ${alkotRes.data.uzenet} Rekordok száma: ${alkotRes.data.adatok.length}`,
           tipus: 'info'
         });
-      } catch (err) {
+      } catch {
         setLekStatusz({ uzenet: 'Státuszkód: 503 | Szerver nem elérhető.', tipus: 'hiba' });
       }
     };

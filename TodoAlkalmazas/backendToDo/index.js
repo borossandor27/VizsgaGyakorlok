@@ -12,6 +12,12 @@ const db = mysql.createConnection({ //-- Létrehozzuk a kapcsolatot az adatbázi
     database: 'esemenyek', //-- Az adatbázis neve
     port: 3306 //-- Az adatbázis portja
 }); 
+db.connect((err) => { //-- Ha nem sikerül kapcsolódni, érthető üzenettel lépünk ki
+    if (err) {
+        console.error('Nem sikerült kapcsolódni az adatbázishoz:', err.message);
+        process.exit(1);
+    }
+});
 
 app.get('/users', (req,res)=>{
     let sql = 'SELECT * FROM users'; //-- SQL lekérdezés, ami az összes felhasználót lekéri
@@ -30,8 +36,10 @@ app.get('/users/:id', (req,res)=>{ //-- Lekérdezzük a felhasználót az ID ala
         if (err) { //-- Ha hiba történt
             console.log(err); //-- Kiírjuk a hibát a konzolra
             res.status(500).send({'error': 'Internal Server Error'}); //-- Visszaküldjük a hibát a kliensnek
+        } else if (result.length === 0) { //-- Ha nincs ilyen felhasználó
+            res.status(404).send({'error': 'User not found'});
         } else { //-- Ha minden rendben van
-            res.status(200).json(result); //-- Visszaküldjük az eredményt a kliensnek
+            res.status(200).json(result[0]); //-- Egyetlen felhasználót küldünk vissza, nem tömböt
         }
     });
 })

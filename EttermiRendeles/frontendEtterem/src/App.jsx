@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import axios from "axios";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./etterem.css";
@@ -30,16 +30,19 @@ const CategoryFilter = ({ categories, onSelectCategory }) => (
 
 const Menu = ({ selectedCategory, addToCart }) => {
   const [menu, setMenu] = useState([]);
-  
+  const [hiba, setHiba] = useState("");
 
   useEffect(() => {
-    axios.get(`${baseUrl}/menuitems`).then((response) => {
-      setMenu(response.data);
-    });
+    axios
+      .get(`${baseUrl}/menuitems`)
+      .then((response) => setMenu(response.data))
+      // A hibát kezelni kell, különben kezeletlen Promise-elutasítás keletkezik
+      .catch(() => setHiba("Az étlap nem tölthető be, a szerver nem érhető el."));
   }, []);
 
   return (
     <main className="col-md-6 row">
+      {hiba && <p>{hiba}</p>}
       {
       menu
         .filter((item) => !selectedCategory || item.category_name === selectedCategory)

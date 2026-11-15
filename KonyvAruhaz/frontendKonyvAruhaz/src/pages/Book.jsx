@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
 import axios from 'axios';
 
@@ -26,7 +26,7 @@ const Book = () => {
     return (
         <div>
             <img 
-                src={`./../boritokepek/${book.boritokep}`} 
+                src={`/boritokepek/${book.boritokep}`} 
                 alt={book.cim} 
                 style={{ width: '200px', height: '300px' }} 
             />

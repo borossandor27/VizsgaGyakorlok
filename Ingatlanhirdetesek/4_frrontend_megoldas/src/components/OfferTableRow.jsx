@@ -1,11 +1,5 @@
 import styled from "styled-components";
 
-const MyTableRow = styled.tr`
-  background-color: #f8f9fa;
-    border: 1px solid #dee2e6;
-    text-align: center;
-    min-height: 200px;
-`;
 const MyTableData = styled.td`
     padding: 10px;
     border: 1px solid #dee2e6;
@@ -22,7 +16,7 @@ const MyImage = styled.img`
 const OfferTableRow = ({ offer }) => {
     return (
       <tr>
-        <MyTableData>{offer.kategoia}</MyTableData>
+        <MyTableData>{offer.kategoria}</MyTableData>
         <MyTableData>{offer.leiras}</MyTableData>
         <MyTableData>{new Date(offer.hirdetesDatuma).toLocaleDateString()}</MyTableData>
         <MyTableData>{offer.tehermentes === "true" ? "✔️" : "❌"}</MyTableData>

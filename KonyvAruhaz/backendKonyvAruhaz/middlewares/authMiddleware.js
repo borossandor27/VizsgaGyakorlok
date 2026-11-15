@@ -1,6 +1,6 @@
 import jwt from 'jsonwebtoken';
 
-const SECRET = 'titkos_jelszo'; // Éles környezetben .env fájlba
+import { SECRET } from '../config.js';
 
 export const verifyToken = (req, res, next) => {
   const authHeader = req.headers['authorization'];

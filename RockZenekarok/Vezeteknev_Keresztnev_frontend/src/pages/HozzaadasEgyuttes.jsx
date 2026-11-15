@@ -46,7 +46,6 @@ const HozzaadasEgyuttes = () => {
       legsikeresebb_album: legsikeresebbAlbum,
       kep_url: kepUrl, // Hozzáadva a kép URL
     };
-console.log('Új zenekar adatai:', ujZenekar);
     try {
       const response = await axios.post('http://localhost:3000/api/ujzenekar', ujZenekar);
       alert('Sikeresen hozzáadva az új zenekar!');

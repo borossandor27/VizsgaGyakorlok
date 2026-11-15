@@ -16,15 +16,6 @@ const dbConfig = {
 
 const pool = mysql.createPool(dbConfig);
 
-app.get("/riport", async (req, res) => {
-  try {
-    const [rows] = await pool.query("SELECT * FROM teljesiskolairiport");
-    res.json(rows);
-  } catch (err) {
-    res.status(500).json({ error: "Szerver hiba" });
-  }
-});
-
 app.get("/students", async (req, res) => {
   try {
     const [rows] = await pool.query("SELECT * FROM diakok");
@@ -63,7 +54,9 @@ app.get("/diak/:id/jegyek", async (req, res) => {
   }
 });
 
-// Diákok szűrése osztály és név alapján 
+// Teljes iskolai riport, opcionális szűréssel osztály és név alapján.
+// (Korábban egy szűrés nélküli /riport útvonal is szerepelt előtte; az Express az
+// elsőként illeszkedő útvonalat futtatja, így a szűrés soha nem működött.)
 //  pl:
 //  /riport?osztaly=10.A
 //  /riport?nev=Balogh
@@ -93,7 +86,7 @@ app.get("/riport", async (req, res) => {
 // új jegy felvitel
 app.post("/jegyek", async (req, res) => {
   try {
-    const { diak_id, tantargy_id, erdemjegy, datum } = req.body;
+    const { diak_id, tantargy_id, erdemjegy, datum } = req.body ?? {};
     const [result] = await pool.query(
       "INSERT INTO jegyek (diak_id, tantargy_id, erdemjegy, datum) VALUES (?, ?, ?, ?)",
       [diak_id, tantargy_id, erdemjegy, datum]

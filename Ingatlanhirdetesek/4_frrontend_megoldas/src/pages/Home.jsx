@@ -1,4 +1,5 @@
 import styled from 'styled-components';
+import { useNavigate } from 'react-router-dom';
 
 const StartDiv = styled.div`
   height: 100%; /* Teljes nézetablak magasság */
@@ -10,7 +11,7 @@ const StartDiv = styled.div`
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: top;
+  justify-content: flex-start;
 `;
 
 const DivButtons = styled.div`
@@ -38,13 +39,15 @@ const Button = styled.button`
   margin: 10px;
 `;
 export function Home() {
+  // A navigate az oldal újratöltése nélkül vált útvonalat (window.location.href helyett)
+  const navigate = useNavigate();
   return (
     <>
       <StartDiv id='start'>
       <h1>Á.L.B. Ingatlanügynökség</h1>
         <DivButtons>
-          <Button onClick={() => window.location.href = '/offers'}>Nézze meg kínálatunkat!</Button>
-          <Button onClick={() => window.location.href = '/newad'}>Hirdessen nálunk!</Button>
+          <Button onClick={() => navigate('/offers')}>Nézze meg kínálatunkat!</Button>
+          <Button onClick={() => navigate('/newad')}>Hirdessen nálunk!</Button>
         </DivButtons>
       </StartDiv>
     </>
