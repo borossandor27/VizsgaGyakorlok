@@ -1,0 +1,25 @@
+5. feladat: A beolvasott versenyek száma: 18
+6. feladat: A beolvasott helyszínek száma: 6
+7. feladat: A legnagyobb nevezési bevételű verseny: Miskolci Hegyimaraton (Miskolc), 15 678 000 Ft
+8. feladat:
+     Budapest 5
+      - Budapest Maraton: 2025-10-12, 42,2 km
+      - Margitszigeti Esti Kör: 2025-06-13, 5,3 km
+      - Városligeti Félmaraton: 2025-05-18, 21,1 km
+      - Budai Hegyek Kihívás: 2025-09-28, 25,6 km
+      - Óév-búcsúztató Kocogás: 2025-12-31, 7,0 km
+     Siófok 3
+      - Balatoni Félmaraton: 2025-09-06, 21,1 km
+      - Balaton-parti Családi Futás: 2025-07-05, 3,0 km
+      - Siófoki Naplemente Futás: 2025-08-16, 8,0 km
+     Debrecen 3
+      - Debrecen Futófesztivál: 2025-08-23, 10,0 km
+      - Nagyerdei Terepfutás: 2025-10-04, 14,5 km
+      - Cívis Maraton: 2025-04-06, 42,2 km
+9. feladat: Adjon meg egy város nevét: Debrecen
+     Az eredmény a(z) Debrecen.txt fájlba került.
+
+A(z) Debrecen.txt fájl tartalma:
+Debrecen Futófesztivál;2025-08-23;10,0 km;285
+Nagyerdei Terepfutás;2025-10-04;14,5 km;266
+Cívis Maraton;2025-04-06;42,2 km;1026

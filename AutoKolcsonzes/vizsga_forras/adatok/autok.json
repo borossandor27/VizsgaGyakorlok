@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "rendszam": "AA-AB-123",
+    "marka": "Volkswagen",
+    "modell": "Golf 8",
+    "napi_dij": 18000,
+    "kep": "volkswagen.png"
+  },
+  {
+    "id": 2,
+    "rendszam": "AA-CD-456",
+    "marka": "Toyota",
+    "modell": "Corolla",
+    "napi_dij": 22000,
+    "kep": "toyota.png"
+  },
+  {
+    "id": 3,
+    "rendszam": "AE-BC-789",
+    "marka": "Tesla",
+    "modell": "Model 3",
+    "napi_dij": 45000,
+    "kep": "tesla.png"
+  },
+  {
+    "id": 4,
+    "rendszam": "AA-ZZ-999",
+    "marka": "Ford",
+    "modell": "Transit",
+    "napi_dij": 25000,
+    "kep": "ford.png"
+  },
+  {
+    "id": 5,
+    "rendszam": "AE-XX-111",
+    "marka": "BMW",
+    "modell": "X5",
+    "napi_dij": 55000,
+    "kep": "bmw.png"
+  },
+  {
+    "id": 6,
+    "rendszam": "AA-EE-222",
+    "marka": "Fiat",
+    "modell": "500e",
+    "napi_dij": 15000,
+    "kep": "fiat.png"
+  },
+  {
+    "id": 7,
+    "rendszam": "AA-FF-333",
+    "marka": "Skoda",
+    "modell": "Octavia",
+    "napi_dij": 19500,
+    "kep": "skoda.png"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "orszag": "Görögország",
+    "kontinens": "Európa"
+  },
+  {
+    "id": 2,
+    "orszag": "Olaszország",
+    "kontinens": "Európa"
+  },
+  {
+    "id": 3,
+    "orszag": "Spanyolország",
+    "kontinens": "Európa"
+  },
+  {
+    "id": 4,
+    "orszag": "Egyesült Arab Emírségek",
+    "kontinens": "Ázsia"
+  },
+  {
+    "id": 5,
+    "orszag": "Csehország",
+    "kontinens": "Európa"
+  },
+  {
+    "id": 6,
+    "orszag": "Maldív-szigetek",
+    "kontinens": "Ázsia"
+  },
+  {
+    "id": 7,
+    "orszag": "Japán",
+    "kontinens": "Ázsia"
+  },
+  {
+    "id": 8,
+    "orszag": "Egyiptom",
+    "kontinens": "Afrika"
+  }
+]

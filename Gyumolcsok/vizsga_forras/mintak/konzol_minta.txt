@@ -1,0 +1,27 @@
+5. feladat: A beolvasott szállítmányok száma: 32
+6. feladat: A beolvasott gyümölcsök száma: 16
+7. feladat: A legnagyobb értékű szállítmány: Mangó, 120 kg, 62 280 Ft, érkezett: 2026-03-12
+8. feladat:
+     Alma 3
+      - 2026-01-10: 120 kg
+      - 2026-02-15: 80 kg
+      - 2026-03-05: 150 kg
+     Avokádó 3
+      - 2026-01-12: 45 kg
+      - 2026-02-18: 30 kg
+      - 2026-03-10: 60 kg
+     Mangó 3
+      - 2026-01-25: 80 kg
+      - 2026-02-20: 100 kg
+      - 2026-03-12: 120 kg
+     Papaya 3
+      - 2026-01-28: 55 kg
+      - 2026-02-22: 40 kg
+      - 2026-03-08: 70 kg
+9. feladat: Adjon meg egy gyümölcs nevét: Papaya
+     Az eredmény a(z) Papaya.txt fájlba került.
+
+A(z) Papaya.txt fájl tartalma:
+2026-01-28;55;559;30745
+2026-02-22;40;549;21960
+2026-03-08;70;579;40530

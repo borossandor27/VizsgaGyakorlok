@@ -1,0 +1,25 @@
+5. feladat: A beolvasott utazási csomagok száma: 18
+6. feladat: A beolvasott országok száma: 8
+7. feladat: A legolcsóbb egy éjszakára: Prágai városnézés (Prága, Csehország), 29 500 Ft/éj
+8. feladat:
+     Olaszország 4
+      - Toszkán körutazás: 2026-08-03, 198 000 Ft
+      - Római vakáció: 2026-04-24, 156 000 Ft
+      - Velencei karnevál: 2026-02-13, 149 000 Ft
+      - Szicíliai kaland: 2026-06-12, 265 000 Ft
+     Görögország 3
+      - Görög nyár: 2026-07-10, 285 000 Ft
+      - Athéni emlékek: 2026-05-15, 164 000 Ft
+      - Krétai pihenés: 2026-08-21, 312 000 Ft
+     Spanyolország 3
+      - Barcelonai hétvége: 2026-09-19, 142 000 Ft
+      - Madridi séták: 2026-05-08, 171 000 Ft
+      - Mallorcai napsütés: 2026-07-24, 298 000 Ft
+9. feladat: Adjon meg egy kontinens nevét: Ázsia
+     Az eredmény a(z) Ázsia.txt fájlba került.
+
+A(z) Ázsia.txt fájl tartalma:
+Dubaji fény;Egyesült Arab Emírségek;2026-11-14;520000
+Maldív álom;Maldív-szigetek;2026-06-28;890000
+Tokiói cseresznyevirág;Japán;2026-03-27;980000
+Kiotói templomok;Japán;2026-10-16;870000

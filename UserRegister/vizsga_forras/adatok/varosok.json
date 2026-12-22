@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "varos": "Budapest"
+  },
+  {
+    "id": 2,
+    "varos": "Debrecen"
+  },
+  {
+    "id": 3,
+    "varos": "Szeged"
+  },
+  {
+    "id": 4,
+    "varos": "Pécs"
+  },
+  {
+    "id": 5,
+    "varos": "Győr"
+  },
+  {
+    "id": 6,
+    "varos": "Miskolc"
+  }
+]

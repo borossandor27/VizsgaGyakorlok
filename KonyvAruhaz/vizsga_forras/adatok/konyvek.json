@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "cim": "A Gyűrűk Ura",
+    "szerzo": "J.R.R. Tolkien",
+    "kiado_id": 1,
+    "kiadas_ev": 1954,
+    "ar": 2990,
+    "keszleten": "igen",
+    "kep": "borito1.jpg"
+  },
+  {
+    "id": 2,
+    "cim": "1984",
+    "szerzo": "George Orwell",
+    "kiado_id": 2,
+    "kiadas_ev": 1949,
+    "ar": 1990,
+    "keszleten": "nem",
+    "kep": "borito2.jpg"
+  },
+  {
+    "id": 3,
+    "cim": "Az alkimista",
+    "szerzo": "Paulo Coelho",
+    "kiado_id": 3,
+    "kiadas_ev": 1988,
+    "ar": 1490,
+    "keszleten": "igen",
+    "kep": "borito3.jpg"
+  },
+  {
+    "id": 4,
+    "cim": "Az öreg halász és a tenger",
+    "szerzo": "Ernest Hemingway",
+    "kiado_id": 2,
+    "kiadas_ev": 1952,
+    "ar": 1500,
+    "keszleten": "igen",
+    "kep": "oreg-halasz-hemingway.jpg"
+  },
+  {
+    "id": 5,
+    "cim": "A kis herceg",
+    "szerzo": "Antoine de Saint-Exupéry",
+    "kiado_id": 4,
+    "kiadas_ev": 1943,
+    "ar": 1200,
+    "keszleten": "nem",
+    "kep": "B1352406.jpg"
+  },
+  {
+    "id": 6,
+    "cim": "Büszkeség és balítélet",
+    "szerzo": "Jane Austen",
+    "kiado_id": 2,
+    "kiadas_ev": 2022,
+    "ar": 1800,
+    "keszleten": "igen",
+    "kep": "B1442941.jpg"
+  },
+  {
+    "id": 7,
+    "cim": "A három testőr",
+    "szerzo": "Alexandre Dumas",
+    "kiado_id": 2,
+    "kiadas_ev": 2023,
+    "ar": 1990,
+    "keszleten": "nem",
+    "kep": "120415558.jpg"
+  },
+  {
+    "id": 8,
+    "cim": "Kafka a tengerparton",
+    "szerzo": "Haruki Murakami",
+    "kiado_id": 5,
+    "kiadas_ev": 2017,
+    "ar": 2200,
+    "keszleten": "igen",
+    "kep": "borito4.jpg"
+  },
+  {
+    "id": 9,
+    "cim": "Báró Wenckheim hazatér",
+    "szerzo": "Krasznahorkai László",
+    "kiado_id": 6,
+    "kiadas_ev": 2016,
+    "ar": 2500,
+    "keszleten": "nem",
+    "kep": "baro-wenckheim-01-borito.jpg"
+  },
+  {
+    "id": 10,
+    "cim": "11/22/63",
+    "szerzo": "Stephen King",
+    "kiado_id": 2,
+    "kiadas_ev": 2016,
+    "ar": 7299,
+    "keszleten": "igen",
+    "kep": "11-22-63-211861.jpg"
+  },
+  {
+    "id": 11,
+    "cim": "Szép új világ",
+    "szerzo": "Aldous Huxley",
+    "kiado_id": 2,
+    "kiadas_ev": 1932,
+    "ar": 2100,
+    "keszleten": "nem",
+    "kep": "ID250-51713.jpg"
+  },
+  {
+    "id": 12,
+    "cim": "Az öreg halász és a tenger (új kiadás)",
+    "szerzo": "Ernest Hemingway",
+    "kiado_id": 7,
+    "kiadas_ev": 2020,
+    "ar": 1500,
+    "keszleten": "igen",
+    "kep": "6321426_4.jpg"
+  }
+]

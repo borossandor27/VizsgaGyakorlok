@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "nev": "Kovács János",
+    "email": "janos.kovacs@email.hu",
+    "szuletett": "1985-05-12",
+    "varos_id": 1
+  },
+  {
+    "id": 2,
+    "nev": "Nagy Erzsébet",
+    "email": "erzsi.nagy@webmail.hu",
+    "szuletett": "1992-03-24",
+    "varos_id": 2
+  },
+  {
+    "id": 3,
+    "nev": "Tóth Gábor",
+    "email": "gabor.toth@provider.com",
+    "szuletett": "1978-11-02",
+    "varos_id": 1
+  },
+  {
+    "id": 4,
+    "nev": "Kiss Dóra",
+    "email": "dora.kiss@freemail.hu",
+    "szuletett": "1995-07-15",
+    "varos_id": 3
+  },
+  {
+    "id": 5,
+    "nev": "Molnár Péter",
+    "email": "peter.molnar@ceg.hu",
+    "szuletett": "1988-01-30",
+    "varos_id": 4
+  },
+  {
+    "id": 6,
+    "nev": "Szabó Anna",
+    "email": "anna.szabo@teszt.hu",
+    "szuletett": "2000-09-10",
+    "varos_id": 1
+  },
+  {
+    "id": 7,
+    "nev": "Farkas Balázs",
+    "email": "balazs.farkas@email.hu",
+    "szuletett": "1982-06-21",
+    "varos_id": 5
+  },
+  {
+    "id": 8,
+    "nev": "Horváth Katalin",
+    "email": "kati.horvath@iroda.hu",
+    "szuletett": "1991-12-05",
+    "varos_id": 2
+  },
+  {
+    "id": 9,
+    "nev": "Varga László",
+    "email": "laszlo.varga@tarsasag.hu",
+    "szuletett": "1975-04-18",
+    "varos_id": 6
+  },
+  {
+    "id": 10,
+    "nev": "Mészáros Eszter",
+    "email": "eszter.meszaros@webmail.hu",
+    "szuletett": "1998-08-27",
+    "varos_id": 1
+  },
+  {
+    "id": 11,
+    "nev": "Simon Tamás",
+    "email": "tamas.simon@email.hu",
+    "szuletett": "1989-02-11",
+    "varos_id": 3
+  },
+  {
+    "id": 12,
+    "nev": "Bakos Zsófia",
+    "email": "zsofia.bakos@freemail.hu",
+    "szuletett": "1994-10-03",
+    "varos_id": 2
+  },
+  {
+    "id": 13,
+    "nev": "Balogh Miklós",
+    "email": "miklos.balogh@domain.hu",
+    "szuletett": "1981-05-20",
+    "varos_id": 1
+  },
+  {
+    "id": 14,
+    "nev": "Kelemen Rita",
+    "email": "rita.kelemen@teszt.hu",
+    "szuletett": "1990-03-14",
+    "varos_id": 4
+  },
+  {
+    "id": 15,
+    "nev": "Papp Attila",
+    "email": "attila.papp@provider.hu",
+    "szuletett": "1972-11-28",
+    "varos_id": 2
+  },
+  {
+    "id": 16,
+    "nev": "Fekete Zoltán",
+    "email": "zoltan.fekete@email.hu",
+    "szuletett": "1986-07-07",
+    "varos_id": 1
+  },
+  {
+    "id": 17,
+    "nev": "Szalai Júlia",
+    "email": "julia.szalai@webmail.hu",
+    "szuletett": "1997-01-22",
+    "varos_id": 5
+  },
+  {
+    "id": 18,
+    "nev": "Takács Gergő",
+    "email": "gergo.takacs@ceg.hu",
+    "szuletett": "1984-09-30",
+    "varos_id": 3
+  },
+  {
+    "id": 19,
+    "nev": "Juhász Emese",
+    "email": "emese.juhasz@iroda.hu",
+    "szuletett": "1993-06-16",
+    "varos_id": 1
+  },
+  {
+    "id": 20,
+    "nev": "Németh András",
+    "email": "andras.nemeth@tarsasag.hu",
+    "szuletett": "1980-12-12",
+    "varos_id": 6
+  }
+]

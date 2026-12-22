@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "nev": "Budapest",
+    "megye_id": 13
+  },
+  {
+    "id": 2,
+    "nev": "Debrecen",
+    "megye_id": 9
+  },
+  {
+    "id": 3,
+    "nev": "Miskolc",
+    "megye_id": 5
+  },
+  {
+    "id": 4,
+    "nev": "Pécs",
+    "megye_id": 14
+  },
+  {
+    "id": 5,
+    "nev": "Győr",
+    "megye_id": 7
+  },
+  {
+    "id": 6,
+    "nev": "Nyíregyháza",
+    "megye_id": 15
+  },
+  {
+    "id": 7,
+    "nev": "Kecskemét",
+    "megye_id": 2
+  },
+  {
+    "id": 8,
+    "nev": "Szeged",
+    "megye_id": 6
+  },
+  {
+    "id": 9,
+    "nev": "Eger",
+    "megye_id": 10
+  },
+  {
+    "id": 10,
+    "nev": "Hévíz",
+    "megye_id": 20
+  },
+  {
+    "id": 11,
+    "nev": "Hajdúszoboszló",
+    "megye_id": 9
+  },
+  {
+    "id": 12,
+    "nev": "Sárvár",
+    "megye_id": 18
+  },
+  {
+    "id": 13,
+    "nev": "Bük",
+    "megye_id": 18
+  },
+  {
+    "id": 14,
+    "nev": "Zalakaros",
+    "megye_id": 20
+  },
+  {
+    "id": 15,
+    "nev": "Gyula",
+    "megye_id": 3
+  },
+  {
+    "id": 16,
+    "nev": "Tata",
+    "megye_id": 11
+  },
+  {
+    "id": 17,
+    "nev": "Sopron",
+    "megye_id": 7
+  },
+  {
+    "id": 18,
+    "nev": "Balatonfüred",
+    "megye_id": 19
+  },
+  {
+    "id": 19,
+    "nev": "Zalaegerszeg",
+    "megye_id": 20
+  },
+  {
+    "id": 20,
+    "nev": "Esztergom",
+    "megye_id": 11
+  },
+  {
+    "id": 21,
+    "nev": "Mosonmagyaróvár",
+    "megye_id": 7
+  },
+  {
+    "id": 22,
+    "nev": "Cserkeszőlő",
+    "megye_id": 16
+  },
+  {
+    "id": 23,
+    "nev": "Mezőkövesd",
+    "megye_id": 5
+  },
+  {
+    "id": 24,
+    "nev": "Bogács",
+    "megye_id": 5
+  },
+  {
+    "id": 25,
+    "nev": "Kehidakustány",
+    "megye_id": 20
+  }
+]

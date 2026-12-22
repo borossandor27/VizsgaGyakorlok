@@ -1,0 +1,30 @@
+5. feladat: A beolvasott ételek száma: 30
+6. feladat: A beolvasott kategóriák száma: 4
+7. feladat: A legkevesebb kalóriát tartalmazó főétel: Csirkepaprikás galuskával, 640 kcal (2025-05-14)
+8. feladat:
+     2025-05-07 2 970 Ft
+      - Ponty halászlé: 770 Ft
+      - Rakott burgonya: 1 550 Ft
+      - Szőlő: 650 Ft
+     2025-05-09 2 960 Ft
+      - Tejszínes leves: 690 Ft
+      - Borsófőzelék sült virslivel: 1 700 Ft
+      - Kókuszgolyó: 570 Ft
+     2025-05-13 2 950 Ft
+      - Gombaleves: 840 Ft
+      - Rántott hal krumplipürével: 1 620 Ft
+      - Banán: 490 Ft
+9. feladat: Adjon meg egy ételkategóriát: Leves
+     Az eredmény a(z) Leves.txt fájlba került.
+
+A(z) Leves.txt fájl tartalma:
+Újházi tyúkhúsleves;2025-05-05;878,6 kJ
+Babgulyás;2025-05-06;1192,4 kJ
+Ponty halászlé;2025-05-07;1506,2 kJ
+Csontleves;2025-05-08;1129,7 kJ
+Tejszínes leves;2025-05-09;1443,5 kJ
+Meggyleves;2025-05-12;1066,9 kJ
+Gombaleves;2025-05-13;1380,7 kJ
+Zöldségleves;2025-05-14;1004,2 kJ
+Húsleves cérnametélttel;2025-05-15;1318,0 kJ
+Paradicsomleves;2025-05-16;941,4 kJ

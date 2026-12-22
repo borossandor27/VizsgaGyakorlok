@@ -1,0 +1,29 @@
+5. feladat: A beolvasott hidak száma: 13
+6. feladat: A beolvasott települések száma: 6
+7. feladat: A leghosszabb híd: Kőröshegyi völgyhíd, Kőröshegy településen található, hossza: 1,872 km
+8. feladat:
+     19. század 3
+      - Lánchíd: 1849
+      - Szabadság híd: 1896
+      - Margit híd: 1876
+     20. század 5
+      - Erzsébet híd: 1964
+      - Tisza-híd: 1989
+      - Árpád híd: 1950
+      - Petőfi híd: 1937
+      - Rákóczi híd: 1995
+     21. század 5
+      - Tiszavirág híd: 2011
+      - Kőröshegyi völgyhíd: 2007
+      - Megyeri híd: 2008
+      - Pentele híd: 2007
+      - Mária Valéria híd: 2001
+9. feladat: Adjon meg egy évszámot: 2000
+     Az eredmény a(z) 2000_utani_hidak.txt fájlba került.
+
+A(z) 2000_utani_hidak.txt fájl tartalma:
+Tiszavirág híd;556;Szolnok
+Kőröshegyi völgyhíd;1872;Kőröshegy
+Megyeri híd;1862;Budapest
+Pentele híd;1682;Dunaújváros
+Mária Valéria híd;500;Esztergom

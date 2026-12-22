@@ -1,0 +1,21 @@
+5. feladat: A beolvasott festmények száma: 10
+6. feladat: A beolvasott festők száma: 9
+7. feladat: A legnagyobb felületű festmény: Az utolsó vacsora, Leonardo da Vinci, 40,48 m²
+8. feladat:
+     olasz 4
+      - Mona Lisa (Leonardo da Vinci): 1506
+      - Az utolsó vacsora (Leonardo da Vinci): 1498
+      - Athéni iskola (Raffaello Santi): 1511
+      - Vénusz születése (Sandro Botticelli): 1485
+     holland 2
+      - Csillagos éj (Vincent van Gogh): 1889
+      - Leány gyöngy fülbevalóval (Johannes Vermeer): 1665
+     spanyol 2
+      - Az emlékezet állandósága (Salvador Dalí): 1931
+      - Guernica (Pablo Picasso): 1937
+9. feladat: Adjon meg egy státuszt: tárolt
+     Az eredmény a(z) tárolt.txt fájlba került.
+
+A(z) tárolt.txt fájl tartalma:
+Az emlékezet állandósága;Salvador Dalí;1931
+Az utolsó vacsora;Leonardo da Vinci;1498

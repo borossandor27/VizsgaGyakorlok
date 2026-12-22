@@ -1,0 +1,46 @@
+5. feladat: A beolvasott érdemjegyek száma: 62
+6. feladat: A beolvasott tantárgyak száma: 10
+7. feladat: A legjobb átlagú diák: Balogh Ádám (10.A), átlaga: 3,50, jegyeinek száma: 4
+8. feladat:
+     Biológia 12
+      - Balogh Ádám: 2
+      - Dudás Csilla: 4
+      - Takács Petra: 2
+      - Varga Roland: 1
+      - Oláh Laura: 1
+      - Varga Roland: 2
+      - Oláh Laura: 3
+      - Varga Roland: 1
+      - Sándor Olivér: 1
+      - Pál Márk: 3
+      - Nagy Kevin: 3
+      - Takács Petra: 2
+     Magyar nyelv 10
+      - Dudás Csilla: 4
+      - Fekete Dávid: 3
+      - Rácz Nóra: 1
+      - Sándor Olivér: 1
+      - Oláh Laura: 3
+      - Takács Petra: 3
+      - Pál Márk: 2
+      - Varga Roland: 3
+      - Nagy Kevin: 1
+      - Rácz Nóra: 3
+     Matematika 8
+      - Balogh Ádám: 5
+      - Balogh Ádám: 4
+      - Nagy Kevin: 3
+      - Sándor Olivér: 5
+      - Mészáros Janka: 5
+      - Juhász Gergő: 3
+      - Lakatos Imre: 5
+      - Barna Vivien: 1
+9. feladat: Adjon meg egy tantárgy nevét: Kémia
+     Az eredmény a(z) Kémia.txt fájlba került.
+
+A(z) Kémia.txt fájl tartalma:
+Varga Roland;11.B;elégséges;2024-02-21
+Veres Szonja;11.B;elégtelen;2024-02-15
+Oláh Laura;11.B;elégtelen;2024-04-24
+Pál Márk;11.B;elégtelen;2024-03-08
+Rácz Nóra;11.B;elégtelen;2024-03-10

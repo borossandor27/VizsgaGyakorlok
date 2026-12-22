@@ -1,0 +1,322 @@
+[
+  {
+    "azon": 1,
+    "nev": "közönséges kamilla",
+    "fajta": "Matricaria chamomilla",
+    "lelohely_id": 3,
+    "gyujtes_eve": 2021,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 2,
+    "nev": "orvosi zsálya",
+    "fajta": "Salvia officinalis",
+    "lelohely_id": 7,
+    "gyujtes_eve": 2019,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 3,
+    "nev": "fodormenta",
+    "fajta": "Mentha spicata",
+    "lelohely_id": 12,
+    "gyujtes_eve": 2022,
+    "hasznositas": "élelmiszer"
+  },
+  {
+    "azon": 4,
+    "nev": "orvosi levendula",
+    "fajta": "Lavandula angustifolia",
+    "lelohely_id": 5,
+    "gyujtes_eve": 2020,
+    "hasznositas": "kozmetika"
+  },
+  {
+    "azon": 5,
+    "nev": "közönséges orbáncfű",
+    "fajta": "Hypericum perforatum",
+    "lelohely_id": 2,
+    "gyujtes_eve": 2021,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 6,
+    "nev": "fekete bodza",
+    "fajta": "Sambucus nigra",
+    "lelohely_id": 9,
+    "gyujtes_eve": 2018,
+    "hasznositas": "élelmiszer"
+  },
+  {
+    "azon": 7,
+    "nev": "orvosi borágó",
+    "fajta": "Borago officinalis",
+    "lelohely_id": 14,
+    "gyujtes_eve": 2022,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 8,
+    "nev": "közönséges cickafark",
+    "fajta": "Achillea millefolium",
+    "lelohely_id": 1,
+    "gyujtes_eve": 2020,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 9,
+    "nev": "kerti kapor",
+    "fajta": "Anethum graveolens",
+    "lelohely_id": 6,
+    "gyujtes_eve": 2023,
+    "hasznositas": "élelmiszer"
+  },
+  {
+    "azon": 10,
+    "nev": "orvosi citromfű",
+    "fajta": "Melissa officinalis",
+    "lelohely_id": 11,
+    "gyujtes_eve": 2019,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 11,
+    "nev": "kerti rozmaring",
+    "fajta": "Salvia rosmarinus",
+    "lelohely_id": 5,
+    "gyujtes_eve": 2021,
+    "hasznositas": "élelmiszer"
+  },
+  {
+    "azon": 12,
+    "nev": "fehér üröm",
+    "fajta": "Artemisia absinthium",
+    "lelohely_id": 8,
+    "gyujtes_eve": 2018,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 13,
+    "nev": "közönséges kakukkfű",
+    "fajta": "Thymus vulgaris",
+    "lelohely_id": 3,
+    "gyujtes_eve": 2022,
+    "hasznositas": "élelmiszer"
+  },
+  {
+    "azon": 14,
+    "nev": "orvosi mályva",
+    "fajta": "Malva sylvestris",
+    "lelohely_id": 10,
+    "gyujtes_eve": 2020,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 15,
+    "nev": "mezei zsurló",
+    "fajta": "Equisetum arvense",
+    "lelohely_id": 4,
+    "gyujtes_eve": 2019,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 16,
+    "nev": "orvosi körömvirág",
+    "fajta": "Calendula officinalis",
+    "lelohely_id": 7,
+    "gyujtes_eve": 2023,
+    "hasznositas": "kozmetika"
+  },
+  {
+    "azon": 17,
+    "nev": "nagy útifű",
+    "fajta": "Plantago major",
+    "lelohely_id": 2,
+    "gyujtes_eve": 2021,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 18,
+    "nev": "fekete nadálytő",
+    "fajta": "Symphytum officinale",
+    "lelohely_id": 13,
+    "gyujtes_eve": 2020,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 19,
+    "nev": "közönséges macskagyökér",
+    "fajta": "Valeriana officinalis",
+    "lelohely_id": 6,
+    "gyujtes_eve": 2022,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 20,
+    "nev": "orvosi ánizs",
+    "fajta": "Pimpinella anisum",
+    "lelohely_id": 1,
+    "gyujtes_eve": 2018,
+    "hasznositas": "élelmiszer"
+  },
+  {
+    "azon": 21,
+    "nev": "kerti zsálya",
+    "fajta": "Salvia officinalis",
+    "lelohely_id": 9,
+    "gyujtes_eve": 2023,
+    "hasznositas": "kozmetika"
+  },
+  {
+    "azon": 22,
+    "nev": "hegyi árnika",
+    "fajta": "Arnica montana",
+    "lelohely_id": 15,
+    "gyujtes_eve": 2021,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 23,
+    "nev": "fehér mályva",
+    "fajta": "Althaea officinalis",
+    "lelohely_id": 4,
+    "gyujtes_eve": 2019,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 24,
+    "nev": "közönséges galaj",
+    "fajta": "Galium aparine",
+    "lelohely_id": 11,
+    "gyujtes_eve": 2020,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 25,
+    "nev": "orvosi gólyaorr",
+    "fajta": "Geranium robertianum",
+    "lelohely_id": 8,
+    "gyujtes_eve": 2022,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 26,
+    "nev": "kerti kakukkfű",
+    "fajta": "Thymus vulgaris",
+    "lelohely_id": 14,
+    "gyujtes_eve": 2023,
+    "hasznositas": "élelmiszer"
+  },
+  {
+    "azon": 27,
+    "nev": "orvosi párlófű",
+    "fajta": "Agrimonia eupatoria",
+    "lelohely_id": 3,
+    "gyujtes_eve": 2018,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 28,
+    "nev": "közönséges lizinka",
+    "fajta": "Lysimachia vulgaris",
+    "lelohely_id": 10,
+    "gyujtes_eve": 2021,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 29,
+    "nev": "erdei mályva",
+    "fajta": "Malva neglecta",
+    "lelohely_id": 7,
+    "gyujtes_eve": 2022,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 30,
+    "nev": "orvosi katáng",
+    "fajta": "Cichorium intybus",
+    "lelohely_id": 2,
+    "gyujtes_eve": 2020,
+    "hasznositas": "élelmiszer"
+  },
+  {
+    "azon": 31,
+    "nev": "kerti borkóró",
+    "fajta": "Tanacetum vulgare",
+    "lelohely_id": 5,
+    "gyujtes_eve": 2019,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 32,
+    "nev": "mezei árvácska",
+    "fajta": "Viola tricolor",
+    "lelohely_id": 12,
+    "gyujtes_eve": 2023,
+    "hasznositas": "kozmetika"
+  },
+  {
+    "azon": 33,
+    "nev": "orvosi nadragulya",
+    "fajta": "Atropa belladonna",
+    "lelohely_id": 1,
+    "gyujtes_eve": 2021,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 34,
+    "nev": "közönséges páfrány",
+    "fajta": "Dryopteris filix-mas",
+    "lelohely_id": 9,
+    "gyujtes_eve": 2022,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 35,
+    "nev": "kerti majoranna",
+    "fajta": "Origanum majorana",
+    "lelohely_id": 6,
+    "gyujtes_eve": 2020,
+    "hasznositas": "élelmiszer"
+  },
+  {
+    "azon": 36,
+    "nev": "fehér here",
+    "fajta": "Trifolium repens",
+    "lelohely_id": 4,
+    "gyujtes_eve": 2018,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 37,
+    "nev": "orvosi csucsor",
+    "fajta": "Solanum dulcamara",
+    "lelohely_id": 13,
+    "gyujtes_eve": 2023,
+    "hasznositas": "gyógyászat"
+  },
+  {
+    "azon": 38,
+    "nev": "mezei kökörcsin",
+    "fajta": "Pulsatilla pratensis",
+    "lelohely_id": 15,
+    "gyujtes_eve": 2021,
+    "hasznositas": "kozmetika"
+  },
+  {
+    "azon": 39,
+    "nev": "kerti tárkony",
+    "fajta": "Artemisia dracunculus",
+    "lelohely_id": 8,
+    "gyujtes_eve": 2019,
+    "hasznositas": "élelmiszer"
+  },
+  {
+    "azon": 40,
+    "nev": "közönséges ibolya",
+    "fajta": "Viola odorata",
+    "lelohely_id": 3,
+    "gyujtes_eve": 2022,
+    "hasznositas": "kozmetika"
+  }
+]

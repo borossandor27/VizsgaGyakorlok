@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Könyváruház</title>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html" target="_blank">Kezdőlap</a></li>
+            <li><a href="konyvek.html" target="_blank">Könyvek</a></li>
+            <li><a href="uj.html" target="_blank">Új könyv</a></li>
+            <li><a href="modositas.html" target="_blank">Módosítás</a></li>
+        </ul>
+    </nav>
+    <h1>Új könyv rögzítése</h1>
+    <form>
+        <div>
+            <label for="cim">Cím</label>
+            <input type="text" id="cim" name="cim">
+        </div>
+        <div>
+            <label for="szerzo">Szerző</label>
+            <input type="text" id="szerzo" name="szerzo">
+        </div>
+        <div>
+            <label for="kiado_id">Kiadó</label>
+            <select id="kiado_id" name="kiado_id"></select>
+        </div>
+        <div>
+            <label for="kiadas_ev">Megjelenés</label>
+            <input type="number" id="kiadas_ev" name="kiadas_ev">
+        </div>
+        <div>
+            <label for="ar">Ár (Ft)</label>
+            <input type="number" id="ar" name="ar">
+        </div>
+        <div>
+            <label for="keszleten">Készleten</label>
+            <input type="text" id="keszleten" name="keszleten">
+        </div>
+        <div>
+            <label for="kep">Kép</label>
+            <input type="text" id="kep" name="kep">
+        </div>
+        <button type="submit">Mentés</button>
+    </form>
+</body>
+</html>

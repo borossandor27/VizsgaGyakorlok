@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "film_id": 1,
+    "idopont": "2026-03-06 15:00:00",
+    "terem": 1,
+    "jegyar": 1900,
+    "szabad": 120
+  },
+  {
+    "id": 2,
+    "film_id": 2,
+    "idopont": "2026-03-06 17:30:00",
+    "terem": 2,
+    "jegyar": 2400,
+    "szabad": 73
+  },
+  {
+    "id": 3,
+    "film_id": 3,
+    "idopont": "2026-03-06 20:30:00",
+    "terem": 3,
+    "jegyar": 2900,
+    "szabad": 26
+  },
+  {
+    "id": 4,
+    "film_id": 4,
+    "idopont": "2026-03-07 15:00:00",
+    "terem": 1,
+    "jegyar": 1900,
+    "szabad": 69
+  },
+  {
+    "id": 5,
+    "film_id": 1,
+    "idopont": "2026-03-07 17:30:00",
+    "terem": 2,
+    "jegyar": 2400,
+    "szabad": 80
+  },
+  {
+    "id": 6,
+    "film_id": 5,
+    "idopont": "2026-03-07 20:30:00",
+    "terem": 3,
+    "jegyar": 2900,
+    "szabad": 33
+  },
+  {
+    "id": 7,
+    "film_id": 6,
+    "idopont": "2026-03-08 15:00:00",
+    "terem": 1,
+    "jegyar": 1900,
+    "szabad": 76
+  },
+  {
+    "id": 8,
+    "film_id": 2,
+    "idopont": "2026-03-08 17:30:00",
+    "terem": 2,
+    "jegyar": 2400,
+    "szabad": 87
+  },
+  {
+    "id": 9,
+    "film_id": 3,
+    "idopont": "2026-03-08 20:30:00",
+    "terem": 3,
+    "jegyar": 2900,
+    "szabad": 40
+  },
+  {
+    "id": 10,
+    "film_id": 1,
+    "idopont": "2026-03-09 15:00:00",
+    "terem": 1,
+    "jegyar": 1900,
+    "szabad": 83
+  },
+  {
+    "id": 11,
+    "film_id": 6,
+    "idopont": "2026-03-09 17:30:00",
+    "terem": 2,
+    "jegyar": 2400,
+    "szabad": 36
+  },
+  {
+    "id": 12,
+    "film_id": 4,
+    "idopont": "2026-03-09 20:30:00",
+    "terem": 3,
+    "jegyar": 2900,
+    "szabad": 47
+  },
+  {
+    "id": 13,
+    "film_id": 1,
+    "idopont": "2026-03-10 15:00:00",
+    "terem": 1,
+    "jegyar": 1900,
+    "szabad": 90
+  },
+  {
+    "id": 14,
+    "film_id": 2,
+    "idopont": "2026-03-10 17:30:00",
+    "terem": 2,
+    "jegyar": 2400,
+    "szabad": 43
+  },
+  {
+    "id": 15,
+    "film_id": 3,
+    "idopont": "2026-03-10 20:30:00",
+    "terem": 3,
+    "jegyar": 2900,
+    "szabad": 54
+  },
+  {
+    "id": 16,
+    "film_id": 4,
+    "idopont": "2026-03-11 15:00:00",
+    "terem": 1,
+    "jegyar": 1900,
+    "szabad": 97
+  },
+  {
+    "id": 17,
+    "film_id": 1,
+    "idopont": "2026-03-11 17:30:00",
+    "terem": 2,
+    "jegyar": 2400,
+    "szabad": 50
+  },
+  {
+    "id": 18,
+    "film_id": 5,
+    "idopont": "2026-03-11 20:30:00",
+    "terem": 3,
+    "jegyar": 2900,
+    "szabad": 3
+  },
+  {
+    "id": 19,
+    "film_id": 6,
+    "idopont": "2026-03-12 15:00:00",
+    "terem": 1,
+    "jegyar": 1900,
+    "szabad": 104
+  },
+  {
+    "id": 20,
+    "film_id": 2,
+    "idopont": "2026-03-12 17:30:00",
+    "terem": 2,
+    "jegyar": 2400,
+    "szabad": 57
+  },
+  {
+    "id": 21,
+    "film_id": 3,
+    "idopont": "2026-03-12 20:30:00",
+    "terem": 3,
+    "jegyar": 2900,
+    "szabad": 10
+  },
+  {
+    "id": 22,
+    "film_id": 1,
+    "idopont": "2026-03-13 15:00:00",
+    "terem": 1,
+    "jegyar": 1900,
+    "szabad": 111
+  },
+  {
+    "id": 23,
+    "film_id": 6,
+    "idopont": "2026-03-13 17:30:00",
+    "terem": 2,
+    "jegyar": 2400,
+    "szabad": 64
+  },
+  {
+    "id": 24,
+    "film_id": 4,
+    "idopont": "2026-03-13 20:30:00",
+    "terem": 3,
+    "jegyar": 2900,
+    "szabad": 17
+  }
+]

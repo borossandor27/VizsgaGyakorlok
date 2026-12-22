@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "varos": "Budapest",
+    "helyszin": "Hősök tere – Városliget"
+  },
+  {
+    "id": 2,
+    "varos": "Siófok",
+    "helyszin": "Balatoni strand, déli főkapu"
+  },
+  {
+    "id": 3,
+    "varos": "Debrecen",
+    "helyszin": "Nagyerdei Stadion"
+  },
+  {
+    "id": 4,
+    "varos": "Pécs",
+    "helyszin": "Széchenyi tér"
+  },
+  {
+    "id": 5,
+    "varos": "Miskolc",
+    "helyszin": "Lillafüred, Palota Szálloda előtt"
+  },
+  {
+    "id": 6,
+    "varos": "Győr",
+    "helyszin": "Széchenyi István Egyetem campus"
+  }
+]

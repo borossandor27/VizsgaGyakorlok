@@ -1,0 +1,31 @@
+5. feladat: A beolvasott zeneszámok száma: 21
+6. feladat: A beolvasott műfajok száma: 4
+7. feladat: A leghosszabb zeneszám: Eagles – Hotel California, műfaja: Rock, hossza: 6:31
+8. feladat:
+     Pop 7
+      - The Weeknd: Blinding Lights (2019)
+      - Ed Sheeran: Shape of You (2017)
+      - Michael Jackson: Billie Jean (1982)
+      - Adele: Rolling in the Deep (2010)
+      - Mark Ronson: Uptown Funk (2014)
+      - Ed Sheeran: Perfect (2017)
+      - a-ha: Take On Me (1985)
+     Alternatív rock 6
+      - Nirvana: Smells Like Teen Spirit (1991)
+      - Coldplay: Yellow (2000)
+      - Coldplay: Viva la Vida (2008)
+      - Linkin Park: Numb (2003)
+      - Linkin Park: In the End (2000)
+      - Oasis: Wonderwall (1995)
+     Rock 5
+      - Imagine Dragons: Believer (2017)
+      - Queen: Bohemian Rhapsody (1975)
+      - Eagles: Hotel California (1976)
+      - Imagine Dragons: Radioactive (2012)
+      - Queen: Another One Bites the Dust (1980)
+9. feladat: Adjon meg egy előadó nevét: Coldplay
+     Az eredmény a(z) Coldplay.txt fájlba került.
+
+A(z) Coldplay.txt fájl tartalma:
+Yellow;Alternatív rock;2000;4:29
+Viva la Vida;Alternatív rock;2008;4:02

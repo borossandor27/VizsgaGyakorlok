@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "nev": "Alma",
+    "nev_eng": "apple",
+    "kep": "apple.png"
+  },
+  {
+    "id": 2,
+    "nev": "Avokádó",
+    "nev_eng": "avocado",
+    "kep": "avocado.png"
+  },
+  {
+    "id": 3,
+    "nev": "Kókuszdió",
+    "nev_eng": "coconut",
+    "kep": "coconut.png"
+  },
+  {
+    "id": 4,
+    "nev": "Guava",
+    "nev_eng": "guava",
+    "kep": "guava.png"
+  },
+  {
+    "id": 5,
+    "nev": "Mézbogyó",
+    "nev_eng": "mamoncillo",
+    "kep": "limoncillo.png"
+  },
+  {
+    "id": 6,
+    "nev": "Nagy szapota",
+    "nev_eng": "mamey_sapote",
+    "kep": "mamey_sapote.png"
+  },
+  {
+    "id": 7,
+    "nev": "Mangó",
+    "nev_eng": "mango",
+    "kep": "mango.png"
+  },
+  {
+    "id": 8,
+    "nev": "Arany alma",
+    "nev_eng": "manzana_de_oro",
+    "kep": "manzana_de_aro.png"
+  },
+  {
+    "id": 9,
+    "nev": "Papaya",
+    "nev_eng": "papaya",
+    "kep": "papaya.png"
+  },
+  {
+    "id": 10,
+    "nev": "Passiógyümölcs",
+    "nev_eng": "passion_fruit",
+    "kep": "passion_fruit.png"
+  },
+  {
+    "id": 11,
+    "nev": "Ananász",
+    "nev_eng": "pineapple",
+    "kep": "pineapple.png"
+  },
+  {
+    "id": 12,
+    "nev": "Sárkánygyümölcs",
+    "nev_eng": "pitaya",
+    "kep": "pitaya.png"
+  },
+  {
+    "id": 13,
+    "nev": "Főzőbanán",
+    "nev_eng": "plantain",
+    "kep": "plantain.png"
+  },
+  {
+    "id": 14,
+    "nev": "Tüskés annóna",
+    "nev_eng": "soursop",
+    "kep": "soursop.png"
+  },
+  {
+    "id": 15,
+    "nev": "Csillaggyümölcs",
+    "nev_eng": "starfruit",
+    "kep": "starfruit.png"
+  },
+  {
+    "id": 16,
+    "nev": "Tamarind",
+    "nev_eng": "tamarind",
+    "kep": "tamarind.png"
+  }
+]

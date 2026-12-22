@@ -1,0 +1,322 @@
+[
+  {
+    "azon": 1,
+    "nev": "Egri vár",
+    "tipus": "vár",
+    "magassag": 22,
+    "telepules_id": 1,
+    "epites_eve": 1248
+  },
+  {
+    "azon": 2,
+    "nev": "Visegrádi fellegvár",
+    "tipus": "vár",
+    "magassag": 350,
+    "telepules_id": 2,
+    "epites_eve": 1250
+  },
+  {
+    "azon": 3,
+    "nev": "Budai Vár",
+    "tipus": "vár",
+    "magassag": 167,
+    "telepules_id": 3,
+    "epites_eve": 1265
+  },
+  {
+    "azon": 4,
+    "nev": "Sümegi vár",
+    "tipus": "vár",
+    "magassag": 270,
+    "telepules_id": 4,
+    "epites_eve": 1280
+  },
+  {
+    "azon": 5,
+    "nev": "Boldogkői vár",
+    "tipus": "vár",
+    "magassag": 312,
+    "telepules_id": 5,
+    "epites_eve": 1310
+  },
+  {
+    "azon": 6,
+    "nev": "Esztergomi Bazilika",
+    "tipus": "templom",
+    "magassag": 100,
+    "telepules_id": 6,
+    "epites_eve": 1856
+  },
+  {
+    "azon": 7,
+    "nev": "Pécsi székesegyház",
+    "tipus": "templom",
+    "magassag": 68,
+    "telepules_id": 7,
+    "epites_eve": 1009
+  },
+  {
+    "azon": 8,
+    "nev": "Pannonhalmi Főapátság",
+    "tipus": "kolostor",
+    "magassag": 282,
+    "telepules_id": 8,
+    "epites_eve": 996
+  },
+  {
+    "azon": 9,
+    "nev": "Tihany apátsági templom",
+    "tipus": "templom",
+    "magassag": 115,
+    "telepules_id": 9,
+    "epites_eve": 1055
+  },
+  {
+    "azon": 10,
+    "nev": "Mátyás-templom",
+    "tipus": "templom",
+    "magassag": 80,
+    "telepules_id": 3,
+    "epites_eve": 1255
+  },
+  {
+    "azon": 11,
+    "nev": "Diósgyőri vár",
+    "tipus": "vár",
+    "magassag": 190,
+    "telepules_id": 10,
+    "epites_eve": 1325
+  },
+  {
+    "azon": 12,
+    "nev": "Szigetvári vár",
+    "tipus": "vár",
+    "magassag": 95,
+    "telepules_id": 11,
+    "epites_eve": 1420
+  },
+  {
+    "azon": 13,
+    "nev": "Kőszegi vár",
+    "tipus": "vár",
+    "magassag": 265,
+    "telepules_id": 12,
+    "epites_eve": 1260
+  },
+  {
+    "azon": 14,
+    "nev": "Sárospataki vár",
+    "tipus": "vár",
+    "magassag": 145,
+    "telepules_id": 13,
+    "epites_eve": 1390
+  },
+  {
+    "azon": 15,
+    "nev": "Füzéri vár",
+    "tipus": "vár",
+    "magassag": 552,
+    "telepules_id": 14,
+    "epites_eve": 1310
+  },
+  {
+    "azon": 16,
+    "nev": "Döbröntei vár",
+    "tipus": "vár",
+    "magassag": 180,
+    "telepules_id": 15,
+    "epites_eve": 1330
+  },
+  {
+    "azon": 17,
+    "nev": "Csesznek vára",
+    "tipus": "vár",
+    "magassag": 280,
+    "telepules_id": 16,
+    "epites_eve": 1315
+  },
+  {
+    "azon": 18,
+    "nev": "Somló vára",
+    "tipus": "vár",
+    "magassag": 431,
+    "telepules_id": 17,
+    "epites_eve": 1340
+  },
+  {
+    "azon": 19,
+    "nev": "Tatai vár",
+    "tipus": "vár",
+    "magassag": 130,
+    "telepules_id": 18,
+    "epites_eve": 1397
+  },
+  {
+    "azon": 20,
+    "nev": "Drégely vár",
+    "tipus": "vár",
+    "magassag": 282,
+    "telepules_id": 19,
+    "epites_eve": 1295
+  },
+  {
+    "azon": 21,
+    "nev": "Hollókői vár",
+    "tipus": "vár",
+    "magassag": 240,
+    "telepules_id": 20,
+    "epites_eve": 1310
+  },
+  {
+    "azon": 22,
+    "nev": "Nógrád vár",
+    "tipus": "vár",
+    "magassag": 180,
+    "telepules_id": 21,
+    "epites_eve": 1290
+  },
+  {
+    "azon": 23,
+    "nev": "Simontornyai vár",
+    "tipus": "vár",
+    "magassag": 102,
+    "telepules_id": 22,
+    "epites_eve": 1387
+  },
+  {
+    "azon": 24,
+    "nev": "Gyulai vár",
+    "tipus": "vár",
+    "magassag": 90,
+    "telepules_id": 23,
+    "epites_eve": 1405
+  },
+  {
+    "azon": 25,
+    "nev": "Boldva református templom",
+    "tipus": "templom",
+    "magassag": 45,
+    "telepules_id": 24,
+    "epites_eve": 1200
+  },
+  {
+    "azon": 26,
+    "nev": "Jáki templom",
+    "tipus": "templom",
+    "magassag": 58,
+    "telepules_id": 25,
+    "epites_eve": 1256
+  },
+  {
+    "azon": 27,
+    "nev": "Lébényi román bazilika",
+    "tipus": "templom",
+    "magassag": 52,
+    "telepules_id": 26,
+    "epites_eve": 1208
+  },
+  {
+    "azon": 28,
+    "nev": "Sopronbánfalvai kolostor",
+    "tipus": "kolostor",
+    "magassag": 185,
+    "telepules_id": 27,
+    "epites_eve": 1350
+  },
+  {
+    "azon": 29,
+    "nev": "Zirc apátság",
+    "tipus": "kolostor",
+    "magassag": 215,
+    "telepules_id": 28,
+    "epites_eve": 1182
+  },
+  {
+    "azon": 30,
+    "nev": "Bátai apátság romjai",
+    "tipus": "kolostor",
+    "magassag": 88,
+    "telepules_id": 29,
+    "epites_eve": 1140
+  },
+  {
+    "azon": 31,
+    "nev": "Miskolci Avas torony",
+    "tipus": "torony",
+    "magassag": 80,
+    "telepules_id": 10,
+    "epites_eve": 1410
+  },
+  {
+    "azon": 32,
+    "nev": "Sopron tűztorony",
+    "tipus": "torony",
+    "magassag": 61,
+    "telepules_id": 27,
+    "epites_eve": 1676
+  },
+  {
+    "azon": 33,
+    "nev": "Kőszeg Jurisics tér torony",
+    "tipus": "torony",
+    "magassag": 55,
+    "telepules_id": 12,
+    "epites_eve": 1532
+  },
+  {
+    "azon": 34,
+    "nev": "Esztergomi Várhegy torony",
+    "tipus": "torony",
+    "magassag": 140,
+    "telepules_id": 6,
+    "epites_eve": 1300
+  },
+  {
+    "azon": 35,
+    "nev": "Pozsonyi kapu Győr",
+    "tipus": "kapu",
+    "magassag": 56,
+    "telepules_id": 30,
+    "epites_eve": 1600
+  },
+  {
+    "azon": 36,
+    "nev": "Győri székesegyház",
+    "tipus": "templom",
+    "magassag": 40,
+    "telepules_id": 30,
+    "epites_eve": 1630
+  },
+  {
+    "azon": 37,
+    "nev": "Székesfehérvári bazilika",
+    "tipus": "romkert",
+    "magassag": 95,
+    "telepules_id": 31,
+    "epites_eve": 1000
+  },
+  {
+    "azon": 38,
+    "nev": "Veszprémi Gizella-kápolna",
+    "tipus": "kápolna",
+    "magassag": 75,
+    "telepules_id": 32,
+    "epites_eve": 1000
+  },
+  {
+    "azon": 39,
+    "nev": "Ópusztaszeri emlékmű",
+    "tipus": "emlékmű",
+    "magassag": 25,
+    "telepules_id": 33,
+    "epites_eve": 1896
+  },
+  {
+    "azon": 40,
+    "nev": "Kecskeméti városháza",
+    "tipus": "egyéb",
+    "magassag": 108,
+    "telepules_id": 34,
+    "epites_eve": 1897
+  }
+]

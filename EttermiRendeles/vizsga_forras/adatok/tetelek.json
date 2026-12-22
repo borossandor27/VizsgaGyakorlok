@@ -1,0 +1,346 @@
+[
+  {
+    "id": 1,
+    "asztal": 1,
+    "etel_id": 4,
+    "mennyiseg": 1,
+    "allapot": "folyamatban",
+    "idopont": "2025-06-28 14:22:17"
+  },
+  {
+    "id": 2,
+    "asztal": 1,
+    "etel_id": 10,
+    "mennyiseg": 1,
+    "allapot": "folyamatban",
+    "idopont": "2025-06-28 14:22:17"
+  },
+  {
+    "id": 3,
+    "asztal": 2,
+    "etel_id": 1,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 14:22:17"
+  },
+  {
+    "id": 4,
+    "asztal": 2,
+    "etel_id": 6,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 14:22:17"
+  },
+  {
+    "id": 5,
+    "asztal": 2,
+    "etel_id": 10,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 14:22:17"
+  },
+  {
+    "id": 6,
+    "asztal": 3,
+    "etel_id": 6,
+    "mennyiseg": 1,
+    "allapot": "fizetve",
+    "idopont": "2025-06-28 14:22:17"
+  },
+  {
+    "id": 7,
+    "asztal": 3,
+    "etel_id": 10,
+    "mennyiseg": 1,
+    "allapot": "fizetve",
+    "idopont": "2025-06-28 14:22:17"
+  },
+  {
+    "id": 8,
+    "asztal": 1,
+    "etel_id": 5,
+    "mennyiseg": 1,
+    "allapot": "folyamatban",
+    "idopont": "2025-06-28 16:50:36"
+  },
+  {
+    "id": 9,
+    "asztal": 2,
+    "etel_id": 2,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 16:50:36"
+  },
+  {
+    "id": 10,
+    "asztal": 2,
+    "etel_id": 7,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 16:50:36"
+  },
+  {
+    "id": 11,
+    "asztal": 3,
+    "etel_id": 11,
+    "mennyiseg": 2,
+    "allapot": "fizetve",
+    "idopont": "2025-06-28 16:50:36"
+  },
+  {
+    "id": 12,
+    "asztal": 1,
+    "etel_id": 4,
+    "mennyiseg": 1,
+    "allapot": "folyamatban",
+    "idopont": "2025-06-28 12:22:17"
+  },
+  {
+    "id": 13,
+    "asztal": 1,
+    "etel_id": 10,
+    "mennyiseg": 1,
+    "allapot": "folyamatban",
+    "idopont": "2025-06-28 12:22:17"
+  },
+  {
+    "id": 14,
+    "asztal": 2,
+    "etel_id": 1,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 12:22:17"
+  },
+  {
+    "id": 15,
+    "asztal": 2,
+    "etel_id": 6,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 12:22:17"
+  },
+  {
+    "id": 16,
+    "asztal": 2,
+    "etel_id": 10,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 12:22:17"
+  },
+  {
+    "id": 17,
+    "asztal": 3,
+    "etel_id": 6,
+    "mennyiseg": 1,
+    "allapot": "fizetve",
+    "idopont": "2025-06-28 12:22:17"
+  },
+  {
+    "id": 18,
+    "asztal": 3,
+    "etel_id": 10,
+    "mennyiseg": 1,
+    "allapot": "fizetve",
+    "idopont": "2025-06-28 12:22:17"
+  },
+  {
+    "id": 19,
+    "asztal": 1,
+    "etel_id": 5,
+    "mennyiseg": 1,
+    "allapot": "folyamatban",
+    "idopont": "2025-06-28 14:50:36"
+  },
+  {
+    "id": 20,
+    "asztal": 2,
+    "etel_id": 2,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 14:50:36"
+  },
+  {
+    "id": 21,
+    "asztal": 2,
+    "etel_id": 7,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 14:50:36"
+  },
+  {
+    "id": 22,
+    "asztal": 3,
+    "etel_id": 11,
+    "mennyiseg": 2,
+    "allapot": "fizetve",
+    "idopont": "2025-06-28 14:50:36"
+  },
+  {
+    "id": 23,
+    "asztal": 1,
+    "etel_id": 4,
+    "mennyiseg": 1,
+    "allapot": "folyamatban",
+    "idopont": "2025-06-28 12:22:17"
+  },
+  {
+    "id": 24,
+    "asztal": 1,
+    "etel_id": 10,
+    "mennyiseg": 1,
+    "allapot": "folyamatban",
+    "idopont": "2025-06-28 12:22:17"
+  },
+  {
+    "id": 25,
+    "asztal": 2,
+    "etel_id": 1,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 12:22:17"
+  },
+  {
+    "id": 26,
+    "asztal": 2,
+    "etel_id": 6,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 12:22:17"
+  },
+  {
+    "id": 27,
+    "asztal": 2,
+    "etel_id": 10,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 12:22:17"
+  },
+  {
+    "id": 28,
+    "asztal": 3,
+    "etel_id": 6,
+    "mennyiseg": 1,
+    "allapot": "fizetve",
+    "idopont": "2025-06-28 12:22:17"
+  },
+  {
+    "id": 29,
+    "asztal": 3,
+    "etel_id": 10,
+    "mennyiseg": 1,
+    "allapot": "fizetve",
+    "idopont": "2025-06-28 12:22:17"
+  },
+  {
+    "id": 30,
+    "asztal": 1,
+    "etel_id": 5,
+    "mennyiseg": 1,
+    "allapot": "folyamatban",
+    "idopont": "2025-06-28 14:50:36"
+  },
+  {
+    "id": 31,
+    "asztal": 2,
+    "etel_id": 2,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 14:50:36"
+  },
+  {
+    "id": 32,
+    "asztal": 2,
+    "etel_id": 7,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-28 14:50:36"
+  },
+  {
+    "id": 33,
+    "asztal": 3,
+    "etel_id": 11,
+    "mennyiseg": 2,
+    "allapot": "fizetve",
+    "idopont": "2025-06-28 14:50:36"
+  },
+  {
+    "id": 34,
+    "asztal": 4,
+    "etel_id": 12,
+    "mennyiseg": 1,
+    "allapot": "folyamatban",
+    "idopont": "2025-06-29 13:15:00"
+  },
+  {
+    "id": 35,
+    "asztal": 4,
+    "etel_id": 15,
+    "mennyiseg": 1,
+    "allapot": "folyamatban",
+    "idopont": "2025-06-29 13:15:00"
+  },
+  {
+    "id": 36,
+    "asztal": 4,
+    "etel_id": 8,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-29 13:30:00"
+  },
+  {
+    "id": 37,
+    "asztal": 4,
+    "etel_id": 9,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-29 13:30:00"
+  },
+  {
+    "id": 38,
+    "asztal": 5,
+    "etel_id": 13,
+    "mennyiseg": 1,
+    "allapot": "fizetve",
+    "idopont": "2025-06-29 14:00:00"
+  },
+  {
+    "id": 39,
+    "asztal": 5,
+    "etel_id": 16,
+    "mennyiseg": 1,
+    "allapot": "fizetve",
+    "idopont": "2025-06-29 14:00:00"
+  },
+  {
+    "id": 40,
+    "asztal": 5,
+    "etel_id": 11,
+    "mennyiseg": 1,
+    "allapot": "folyamatban",
+    "idopont": "2025-06-29 14:20:00"
+  },
+  {
+    "id": 41,
+    "asztal": 5,
+    "etel_id": 14,
+    "mennyiseg": 1,
+    "allapot": "folyamatban",
+    "idopont": "2025-06-29 14:20:00"
+  },
+  {
+    "id": 42,
+    "asztal": 6,
+    "etel_id": 3,
+    "mennyiseg": 2,
+    "allapot": "elkészült",
+    "idopont": "2025-06-29 15:00:00"
+  },
+  {
+    "id": 43,
+    "asztal": 6,
+    "etel_id": 10,
+    "mennyiseg": 1,
+    "allapot": "elkészült",
+    "idopont": "2025-06-29 15:00:00"
+  }
+]

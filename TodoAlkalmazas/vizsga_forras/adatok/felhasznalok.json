@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "nev": "Kiss Anna",
+    "email": "anna.kiss@example.com"
+  },
+  {
+    "id": 2,
+    "nev": "Nagy Béla",
+    "email": "bela.nagy@example.com"
+  },
+  {
+    "id": 3,
+    "nev": "Tóth Csilla",
+    "email": "csilla.toth@example.com"
+  },
+  {
+    "id": 4,
+    "nev": "Szabó Dániel",
+    "email": "daniel.szabo@example.com"
+  },
+  {
+    "id": 5,
+    "nev": "Varga Eszter",
+    "email": "eszter.varga@example.com"
+  },
+  {
+    "id": 6,
+    "nev": "Horváth Ferenc",
+    "email": "ferenc.horvath@example.com"
+  },
+  {
+    "id": 7,
+    "nev": "Molnár Gabriella",
+    "email": "gabriella.molnar@example.com"
+  },
+  {
+    "id": 8,
+    "nev": "Kovács Imre",
+    "email": "imre.kovacs@example.com"
+  },
+  {
+    "id": 9,
+    "nev": "Balogh Júlia",
+    "email": "julia.balogh@example.com"
+  },
+  {
+    "id": 10,
+    "nev": "Papp László",
+    "email": "laszlo.papp@example.com"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "nev": "Budapest Maraton",
+    "helyszin_id": 1,
+    "datum": "2025-10-12",
+    "tav_km": 42.2,
+    "nevezesi_dij": 8500,
+    "max_letszam": 5000,
+    "nevezettek": 1750
+  },
+  {
+    "id": 2,
+    "nev": "Balatoni Félmaraton",
+    "helyszin_id": 2,
+    "datum": "2025-09-06",
+    "tav_km": 21.1,
+    "nevezesi_dij": 5000,
+    "max_letszam": 2000,
+    "nevezettek": 2000
+  },
+  {
+    "id": 3,
+    "nev": "Debrecen Futófesztivál",
+    "helyszin_id": 3,
+    "datum": "2025-08-23",
+    "tav_km": 10.0,
+    "nevezesi_dij": 3200,
+    "max_letszam": 1500,
+    "nevezettek": 1215
+  },
+  {
+    "id": 4,
+    "nev": "Pécsi Városvédő Futás",
+    "helyszin_id": 4,
+    "datum": "2025-07-19",
+    "tav_km": 5.0,
+    "nevezesi_dij": 2500,
+    "max_letszam": 800,
+    "nevezettek": 352
+  },
+  {
+    "id": 5,
+    "nev": "Miskolci Hegyimaraton",
+    "helyszin_id": 5,
+    "datum": "2025-11-02",
+    "tav_km": 42.2,
+    "nevezesi_dij": 7800,
+    "max_letszam": 3000,
+    "nevezettek": 2010
+  },
+  {
+    "id": 6,
+    "nev": "Győri Tavaszi Futam",
+    "helyszin_id": 6,
+    "datum": "2025-04-27",
+    "tav_km": 10.0,
+    "nevezesi_dij": 2900,
+    "max_letszam": 1200,
+    "nevezettek": 1200
+  },
+  {
+    "id": 7,
+    "nev": "Margitszigeti Esti Kör",
+    "helyszin_id": 1,
+    "datum": "2025-06-13",
+    "tav_km": 5.3,
+    "nevezesi_dij": 2200,
+    "max_letszam": 900,
+    "nevezettek": 477
+  },
+  {
+    "id": 8,
+    "nev": "Városligeti Félmaraton",
+    "helyszin_id": 1,
+    "datum": "2025-05-18",
+    "tav_km": 21.1,
+    "nevezesi_dij": 5200,
+    "max_letszam": 2500,
+    "nevezettek": 1900
+  },
+  {
+    "id": 9,
+    "nev": "Balaton-parti Családi Futás",
+    "helyszin_id": 2,
+    "datum": "2025-07-05",
+    "tav_km": 3.0,
+    "nevezesi_dij": 1500,
+    "max_letszam": 1000,
+    "nevezettek": 390
+  },
+  {
+    "id": 10,
+    "nev": "Nagyerdei Terepfutás",
+    "helyszin_id": 3,
+    "datum": "2025-10-04",
+    "tav_km": 14.5,
+    "nevezesi_dij": 3600,
+    "max_letszam": 700,
+    "nevezettek": 434
+  },
+  {
+    "id": 11,
+    "nev": "Mecsek Trail",
+    "helyszin_id": 4,
+    "datum": "2025-09-20",
+    "tav_km": 28.4,
+    "nevezesi_dij": 6400,
+    "max_letszam": 600,
+    "nevezettek": 510
+  },
+  {
+    "id": 12,
+    "nev": "Bükki Csillagtúra Futás",
+    "helyszin_id": 5,
+    "datum": "2025-06-28",
+    "tav_km": 18.7,
+    "nevezesi_dij": 4300,
+    "max_letszam": 500,
+    "nevezettek": 500
+  },
+  {
+    "id": 13,
+    "nev": "Rába-parti Váltó",
+    "helyszin_id": 6,
+    "datum": "2025-08-09",
+    "tav_km": 12.0,
+    "nevezesi_dij": 3900,
+    "max_letszam": 800,
+    "nevezettek": 568
+  },
+  {
+    "id": 14,
+    "nev": "Budai Hegyek Kihívás",
+    "helyszin_id": 1,
+    "datum": "2025-09-28",
+    "tav_km": 25.6,
+    "nevezesi_dij": 5900,
+    "max_letszam": 650,
+    "nevezettek": 611
+  },
+  {
+    "id": 15,
+    "nev": "Óév-búcsúztató Kocogás",
+    "helyszin_id": 1,
+    "datum": "2025-12-31",
+    "tav_km": 7.0,
+    "nevezesi_dij": 2000,
+    "max_letszam": 1500,
+    "nevezettek": 855
+  },
+  {
+    "id": 16,
+    "nev": "Siófoki Naplemente Futás",
+    "helyszin_id": 2,
+    "datum": "2025-08-16",
+    "tav_km": 8.0,
+    "nevezesi_dij": 2700,
+    "max_letszam": 1100,
+    "nevezettek": 880
+  },
+  {
+    "id": 17,
+    "nev": "Cívis Maraton",
+    "helyszin_id": 3,
+    "datum": "2025-04-06",
+    "tav_km": 42.2,
+    "nevezesi_dij": 7200,
+    "max_letszam": 1800,
+    "nevezettek": 774
+  },
+  {
+    "id": 18,
+    "nev": "Mikulásfutás",
+    "helyszin_id": 6,
+    "datum": "2025-12-06",
+    "tav_km": 4.0,
+    "nevezesi_dij": 1800,
+    "max_letszam": 1000,
+    "nevezettek": 660
+  }
+]

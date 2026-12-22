@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "cim": "Dűne: Második rész",
+    "mufaj": "sci-fi",
+    "hossz": 166
+  },
+  {
+    "id": 2,
+    "cim": "Oppenheimer",
+    "mufaj": "dráma",
+    "hossz": 180
+  },
+  {
+    "id": 3,
+    "cim": "Kung Fu Panda 4",
+    "mufaj": "animáció",
+    "hossz": 94
+  },
+  {
+    "id": 4,
+    "cim": "Fekete Párduc",
+    "mufaj": "akció",
+    "hossz": 134
+  },
+  {
+    "id": 5,
+    "cim": "A kis hableány",
+    "mufaj": "mese",
+    "hossz": 135
+  },
+  {
+    "id": 6,
+    "cim": "Barbie",
+    "mufaj": "vígjáték",
+    "hossz": 114
+  }
+]

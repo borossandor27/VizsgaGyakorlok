@@ -1,0 +1,322 @@
+[
+  {
+    "azon": 1,
+    "nev": "Tiffán Ede és Fia Pincészet",
+    "tipus": "családi",
+    "alapitas_eve": 1990,
+    "telepules_id": 1,
+    "URL": ""
+  },
+  {
+    "azon": 2,
+    "nev": "Vylyan Szőlőbirtok és Pincészet",
+    "tipus": "nagybirtok",
+    "alapitas_eve": 1998,
+    "telepules_id": 1,
+    "URL": ""
+  },
+  {
+    "azon": 3,
+    "nev": "Bock Pincészet",
+    "tipus": "családi",
+    "alapitas_eve": 1989,
+    "telepules_id": 1,
+    "URL": ""
+  },
+  {
+    "azon": 4,
+    "nev": "Csányi Pincészet",
+    "tipus": "nagybirtok",
+    "alapitas_eve": 1995,
+    "telepules_id": 2,
+    "URL": ""
+  },
+  {
+    "azon": 5,
+    "nev": "Gróf Degenfeld Kastélypince",
+    "tipus": "kastélypince",
+    "alapitas_eve": 1997,
+    "telepules_id": 3,
+    "URL": ""
+  },
+  {
+    "azon": 6,
+    "nev": "Tokaj Kereskedőház",
+    "tipus": "szövetkezeti",
+    "alapitas_eve": 1990,
+    "telepules_id": 3,
+    "URL": ""
+  },
+  {
+    "azon": 7,
+    "nev": "Disznókő Szőlőbirtok",
+    "tipus": "nagybirtok",
+    "alapitas_eve": 1992,
+    "telepules_id": 4,
+    "URL": ""
+  },
+  {
+    "azon": 8,
+    "nev": "Oremus Pincészet",
+    "tipus": "családi",
+    "alapitas_eve": 1993,
+    "telepules_id": 4,
+    "URL": ""
+  },
+  {
+    "azon": 9,
+    "nev": "Szepsy Pincészet",
+    "tipus": "családi",
+    "alapitas_eve": 1988,
+    "telepules_id": 4,
+    "URL": ""
+  },
+  {
+    "azon": 10,
+    "nev": "Dobogó Pincészet",
+    "tipus": "családi",
+    "alapitas_eve": 2000,
+    "telepules_id": 4,
+    "URL": ""
+  },
+  {
+    "azon": 11,
+    "nev": "Gere Attila Pincészet",
+    "tipus": "családi",
+    "alapitas_eve": 1991,
+    "telepules_id": 1,
+    "URL": ""
+  },
+  {
+    "azon": 12,
+    "nev": "Malatinszky Kúria és Pincészet",
+    "tipus": "kastélypince",
+    "alapitas_eve": 2000,
+    "telepules_id": 1,
+    "URL": ""
+  },
+  {
+    "azon": 13,
+    "nev": "Heimann Pincészet",
+    "tipus": "családi",
+    "alapitas_eve": 1992,
+    "telepules_id": 5,
+    "URL": ""
+  },
+  {
+    "azon": 14,
+    "nev": "Takler Pincészet",
+    "tipus": "családi",
+    "alapitas_eve": 1994,
+    "telepules_id": 5,
+    "URL": ""
+  },
+  {
+    "azon": 15,
+    "nev": "Vida Péter Pincészete",
+    "tipus": "családi",
+    "alapitas_eve": 2002,
+    "telepules_id": 6,
+    "URL": ""
+  },
+  {
+    "azon": 16,
+    "nev": "St. Andrea Szőlőbirtok",
+    "tipus": "nagybirtok",
+    "alapitas_eve": 2000,
+    "telepules_id": 7,
+    "URL": ""
+  },
+  {
+    "azon": 17,
+    "nev": "Bolyki Pincészet",
+    "tipus": "családi",
+    "alapitas_eve": 1995,
+    "telepules_id": 7,
+    "URL": ""
+  },
+  {
+    "azon": 18,
+    "nev": "Kovács Nimród Winery",
+    "tipus": "családi",
+    "alapitas_eve": 2003,
+    "telepules_id": 7,
+    "URL": ""
+  },
+  {
+    "azon": 19,
+    "nev": "Thummerer Pince",
+    "tipus": "családi",
+    "alapitas_eve": 1989,
+    "telepules_id": 7,
+    "URL": ""
+  },
+  {
+    "azon": 20,
+    "nev": "Konyári Pincészet",
+    "tipus": "családi",
+    "alapitas_eve": 1991,
+    "telepules_id": 8,
+    "URL": ""
+  },
+  {
+    "azon": 21,
+    "nev": "Szeremley Birtok",
+    "tipus": "nagybirtok",
+    "alapitas_eve": 1990,
+    "telepules_id": 8,
+    "URL": ""
+  },
+  {
+    "azon": 22,
+    "nev": "Figula Pincészet",
+    "tipus": "családi",
+    "alapitas_eve": 1993,
+    "telepules_id": 9,
+    "URL": ""
+  },
+  {
+    "azon": 23,
+    "nev": "Jásdi Pincészet",
+    "tipus": "családi",
+    "alapitas_eve": 2001,
+    "telepules_id": 9,
+    "URL": ""
+  },
+  {
+    "azon": 24,
+    "nev": "Tornai Pincészet",
+    "tipus": "nagybirtok",
+    "alapitas_eve": 1990,
+    "telepules_id": 10,
+    "URL": ""
+  },
+  {
+    "azon": 25,
+    "nev": "Neszmélyi Szőlőskert",
+    "tipus": "szövetkezeti",
+    "alapitas_eve": 1988,
+    "telepules_id": 11,
+    "URL": ""
+  },
+  {
+    "azon": 26,
+    "nev": "Hilltop Neszmély",
+    "tipus": "nagybirtok",
+    "alapitas_eve": 1993,
+    "telepules_id": 11,
+    "URL": ""
+  },
+  {
+    "azon": 27,
+    "nev": "Frittmann Testvérek",
+    "tipus": "családi",
+    "alapitas_eve": 1998,
+    "telepules_id": 12,
+    "URL": ""
+  },
+  {
+    "azon": 28,
+    "nev": "Sauska Pincészet",
+    "tipus": "nagybirtok",
+    "alapitas_eve": 2003,
+    "telepules_id": 1,
+    "URL": ""
+  },
+  {
+    "azon": 29,
+    "nev": "Mérész Erzsébet Pincészete",
+    "tipus": "családi",
+    "alapitas_eve": 2005,
+    "telepules_id": 13,
+    "URL": ""
+  },
+  {
+    "azon": 30,
+    "nev": "Pók-Polonyi Pincészet",
+    "tipus": "családi",
+    "alapitas_eve": 1997,
+    "telepules_id": 14,
+    "URL": ""
+  },
+  {
+    "azon": 31,
+    "nev": "Patricius Borház",
+    "tipus": "nagybirtok",
+    "alapitas_eve": 1999,
+    "telepules_id": 4,
+    "URL": ""
+  },
+  {
+    "azon": 32,
+    "nev": "Château Dereszla",
+    "tipus": "kastélypince",
+    "alapitas_eve": 2002,
+    "telepules_id": 4,
+    "URL": ""
+  },
+  {
+    "azon": 33,
+    "nev": "Demeter Zoltán Pincészete",
+    "tipus": "családi",
+    "alapitas_eve": 1995,
+    "telepules_id": 4,
+    "URL": ""
+  },
+  {
+    "azon": 34,
+    "nev": "Kikelet Pince",
+    "tipus": "családi",
+    "alapitas_eve": 2004,
+    "telepules_id": 4,
+    "URL": ""
+  },
+  {
+    "azon": 35,
+    "nev": "Budaházy Pince",
+    "tipus": "családi",
+    "alapitas_eve": 1996,
+    "telepules_id": 15,
+    "URL": ""
+  },
+  {
+    "azon": 36,
+    "nev": "Etyeki Kúria",
+    "tipus": "kastélypince",
+    "alapitas_eve": 1993,
+    "telepules_id": 16,
+    "URL": ""
+  },
+  {
+    "azon": 37,
+    "nev": "Haraszthy Pincészet",
+    "tipus": "nagybirtok",
+    "alapitas_eve": 1998,
+    "telepules_id": 16,
+    "URL": ""
+  },
+  {
+    "azon": 38,
+    "nev": "Nyakas Pincészet",
+    "tipus": "nagybirtok",
+    "alapitas_eve": 1985,
+    "telepules_id": 16,
+    "URL": ""
+  },
+  {
+    "azon": 39,
+    "nev": "Kamocsay Pincészet",
+    "tipus": "családi",
+    "alapitas_eve": 1990,
+    "telepules_id": 17,
+    "URL": ""
+  },
+  {
+    "azon": 40,
+    "nev": "Ászár-Neszmély Borvidék Zrt.",
+    "tipus": "szövetkezeti",
+    "alapitas_eve": 1982,
+    "telepules_id": 11,
+    "URL": ""
+  }
+]

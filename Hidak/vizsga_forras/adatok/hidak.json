@@ -1,0 +1,93 @@
+[
+  {
+    "azon": 1,
+    "nev": "Lánchíd",
+    "hossz": 375,
+    "telepules_id": 1,
+    "epites_eve": 1849
+  },
+  {
+    "azon": 2,
+    "nev": "Erzsébet híd",
+    "hossz": 378,
+    "telepules_id": 1,
+    "epites_eve": 1964
+  },
+  {
+    "azon": 3,
+    "nev": "Tiszavirág híd",
+    "hossz": 556,
+    "telepules_id": 2,
+    "epites_eve": 2011
+  },
+  {
+    "azon": 4,
+    "nev": "Kőröshegyi völgyhíd",
+    "hossz": 1872,
+    "telepules_id": 3,
+    "epites_eve": 2007
+  },
+  {
+    "azon": 5,
+    "nev": "Megyeri híd",
+    "hossz": 1862,
+    "telepules_id": 1,
+    "epites_eve": 2008
+  },
+  {
+    "azon": 6,
+    "nev": "Pentele híd",
+    "hossz": 1682,
+    "telepules_id": 4,
+    "epites_eve": 2007
+  },
+  {
+    "azon": 7,
+    "nev": "Mária Valéria híd",
+    "hossz": 500,
+    "telepules_id": 5,
+    "epites_eve": 2001
+  },
+  {
+    "azon": 8,
+    "nev": "Tisza-híd",
+    "hossz": 488,
+    "telepules_id": 6,
+    "epites_eve": 1989
+  },
+  {
+    "azon": 9,
+    "nev": "Árpád híd",
+    "hossz": 928,
+    "telepules_id": 1,
+    "epites_eve": 1950
+  },
+  {
+    "azon": 10,
+    "nev": "Szabadság híd",
+    "hossz": 333,
+    "telepules_id": 1,
+    "epites_eve": 1896
+  },
+  {
+    "azon": 11,
+    "nev": "Margit híd",
+    "hossz": 607,
+    "telepules_id": 1,
+    "epites_eve": 1876
+  },
+  {
+    "azon": 12,
+    "nev": "Petőfi híd",
+    "hossz": 514,
+    "telepules_id": 1,
+    "epites_eve": 1937
+  },
+  {
+    "azon": 13,
+    "nev": "Rákóczi híd",
+    "hossz": 495,
+    "telepules_id": 1,
+    "epites_eve": 1995
+  }
+]

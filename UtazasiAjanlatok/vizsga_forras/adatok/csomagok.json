@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "nev": "Görög nyár",
+    "varos": "Szantorini",
+    "orszag_id": 1,
+    "indulas": "2026-07-10",
+    "ejszakak": 7,
+    "ar": 285000,
+    "max_fo": 30
+  },
+  {
+    "id": 2,
+    "nev": "Toszkán körutazás",
+    "varos": "Firenze",
+    "orszag_id": 2,
+    "indulas": "2026-08-03",
+    "ejszakak": 5,
+    "ar": 198000,
+    "max_fo": 20
+  },
+  {
+    "id": 3,
+    "nev": "Barcelonai hétvége",
+    "varos": "Barcelona",
+    "orszag_id": 3,
+    "indulas": "2026-09-19",
+    "ejszakak": 3,
+    "ar": 142000,
+    "max_fo": 40
+  },
+  {
+    "id": 4,
+    "nev": "Dubaji fény",
+    "varos": "Dubaj",
+    "orszag_id": 4,
+    "indulas": "2026-11-14",
+    "ejszakak": 6,
+    "ar": 520000,
+    "max_fo": 15
+  },
+  {
+    "id": 5,
+    "nev": "Prágai városnézés",
+    "varos": "Prága",
+    "orszag_id": 5,
+    "indulas": "2026-10-04",
+    "ejszakak": 4,
+    "ar": 118000,
+    "max_fo": 25
+  },
+  {
+    "id": 6,
+    "nev": "Maldív álom",
+    "varos": "Malé",
+    "orszag_id": 6,
+    "indulas": "2026-06-28",
+    "ejszakak": 10,
+    "ar": 890000,
+    "max_fo": 10
+  },
+  {
+    "id": 7,
+    "nev": "Athéni emlékek",
+    "varos": "Athén",
+    "orszag_id": 1,
+    "indulas": "2026-05-15",
+    "ejszakak": 4,
+    "ar": 164000,
+    "max_fo": 30
+  },
+  {
+    "id": 8,
+    "nev": "Krétai pihenés",
+    "varos": "Heraklion",
+    "orszag_id": 1,
+    "indulas": "2026-08-21",
+    "ejszakak": 8,
+    "ar": 312000,
+    "max_fo": 45
+  },
+  {
+    "id": 9,
+    "nev": "Római vakáció",
+    "varos": "Róma",
+    "orszag_id": 2,
+    "indulas": "2026-04-24",
+    "ejszakak": 4,
+    "ar": 156000,
+    "max_fo": 35
+  },
+  {
+    "id": 10,
+    "nev": "Velencei karnevál",
+    "varos": "Velence",
+    "orszag_id": 2,
+    "indulas": "2026-02-13",
+    "ejszakak": 3,
+    "ar": 149000,
+    "max_fo": 28
+  },
+  {
+    "id": 11,
+    "nev": "Szicíliai kaland",
+    "varos": "Palermo",
+    "orszag_id": 2,
+    "indulas": "2026-06-12",
+    "ejszakak": 7,
+    "ar": 265000,
+    "max_fo": 24
+  },
+  {
+    "id": 12,
+    "nev": "Madridi séták",
+    "varos": "Madrid",
+    "orszag_id": 3,
+    "indulas": "2026-05-08",
+    "ejszakak": 4,
+    "ar": 171000,
+    "max_fo": 32
+  },
+  {
+    "id": 13,
+    "nev": "Mallorcai napsütés",
+    "varos": "Palma",
+    "orszag_id": 3,
+    "indulas": "2026-07-24",
+    "ejszakak": 7,
+    "ar": 298000,
+    "max_fo": 50
+  },
+  {
+    "id": 14,
+    "nev": "Tokiói cseresznyevirág",
+    "varos": "Tokió",
+    "orszag_id": 7,
+    "indulas": "2026-03-27",
+    "ejszakak": 9,
+    "ar": 980000,
+    "max_fo": 16
+  },
+  {
+    "id": 15,
+    "nev": "Kiotói templomok",
+    "varos": "Kiotó",
+    "orszag_id": 7,
+    "indulas": "2026-10-16",
+    "ejszakak": 8,
+    "ar": 870000,
+    "max_fo": 14
+  },
+  {
+    "id": 16,
+    "nev": "Piramisok földje",
+    "varos": "Kairó",
+    "orszag_id": 8,
+    "indulas": "2026-11-06",
+    "ejszakak": 6,
+    "ar": 342000,
+    "max_fo": 26
+  },
+  {
+    "id": 17,
+    "nev": "Vörös-tengeri búvárkodás",
+    "varos": "Hurghada",
+    "orszag_id": 8,
+    "indulas": "2026-09-04",
+    "ejszakak": 7,
+    "ar": 274000,
+    "max_fo": 40
+  },
+  {
+    "id": 18,
+    "nev": "Brnói kiruccanás",
+    "varos": "Brno",
+    "orszag_id": 5,
+    "indulas": "2026-04-10",
+    "ejszakak": 2,
+    "ar": 69000,
+    "max_fo": 40
+  }
+]

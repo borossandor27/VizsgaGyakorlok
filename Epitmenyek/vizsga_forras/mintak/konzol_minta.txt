@@ -1,0 +1,51 @@
+5. feladat: A beolvasott építmények száma: 40
+6. feladat: A beolvasott települések száma: 34
+7. feladat: A legmagasabban fekvő építmény: Füzéri vár, Füzér településen található, magassága: 552 m
+8. feladat:
+     vár 19
+      - Egri vár: 22 m
+      - Visegrádi fellegvár: 350 m
+      - Budai Vár: 167 m
+      - Sümegi vár: 270 m
+      - Boldogkői vár: 312 m
+      - Diósgyőri vár: 190 m
+      - Szigetvári vár: 95 m
+      - Kőszegi vár: 265 m
+      - Sárospataki vár: 145 m
+      - Füzéri vár: 552 m
+      - Döbröntei vár: 180 m
+      - Csesznek vára: 280 m
+      - Somló vára: 431 m
+      - Tatai vár: 130 m
+      - Drégely vár: 282 m
+      - Hollókői vár: 240 m
+      - Nógrád vár: 180 m
+      - Simontornyai vár: 102 m
+      - Gyulai vár: 90 m
+     templom 8
+      - Esztergomi Bazilika: 100 m
+      - Pécsi székesegyház: 68 m
+      - Tihany apátsági templom: 115 m
+      - Mátyás-templom: 80 m
+      - Boldva református templom: 45 m
+      - Jáki templom: 58 m
+      - Lébényi román bazilika: 52 m
+      - Győri székesegyház: 40 m
+     kolostor 4
+      - Pannonhalmi Főapátság: 282 m
+      - Sopronbánfalvai kolostor: 185 m
+      - Zirc apátság: 215 m
+      - Bátai apátság romjai: 88 m
+     torony 4
+      - Miskolci Avas torony: 80 m
+      - Sopron tűztorony: 61 m
+      - Kőszeg Jurisics tér torony: 55 m
+      - Esztergomi Várhegy torony: 140 m
+9. feladat: Adjon meg egy építménytípust: kolostor
+     Az eredmény a(z) kolostor.txt fájlba került.
+
+A(z) kolostor.txt fájl tartalma:
+Pannonhalmi Főapátság;Pannonhalma;1030 éves
+Sopronbánfalvai kolostor;Sopron;676 éves
+Zirc apátság;Zirc;844 éves
+Bátai apátság romjai;Báta;886 éves

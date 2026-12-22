@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "telepules": "Budapest",
+    "varmegye": "Budapest"
+  },
+  {
+    "id": 2,
+    "telepules": "Szolnok",
+    "varmegye": "Jász-Nagykun-Szolnok"
+  },
+  {
+    "id": 3,
+    "telepules": "Kőröshegy",
+    "varmegye": "Somogy"
+  },
+  {
+    "id": 4,
+    "telepules": "Dunaújváros",
+    "varmegye": "Fejér"
+  },
+  {
+    "id": 5,
+    "telepules": "Esztergom",
+    "varmegye": "Komárom-Esztergom"
+  },
+  {
+    "id": 6,
+    "telepules": "Szeged",
+    "varmegye": "Csongrád-Csanád"
+  }
+]

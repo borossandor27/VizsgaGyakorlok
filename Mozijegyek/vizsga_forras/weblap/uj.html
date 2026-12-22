@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mozijegyek</title>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html" target="_blank">Kezdőlap</a></li>
+            <li><a href="vetitesek.html" target="_blank">Vetítések</a></li>
+            <li><a href="uj.html" target="_blank">Új vetítés</a></li>
+            <li><a href="modositas.html" target="_blank">Módosítás</a></li>
+        </ul>
+    </nav>
+    <h1>Új vetítés rögzítése</h1>
+    <form>
+        <div>
+            <label for="film_id">Film</label>
+            <select id="film_id" name="film_id"></select>
+        </div>
+        <div>
+            <label for="idopont">Időpont</label>
+            <input type="datetime-local" id="idopont" name="idopont">
+        </div>
+        <div>
+            <label for="terem">Terem</label>
+            <input type="number" id="terem" name="terem">
+        </div>
+        <div>
+            <label for="jegyar">Jegyár (Ft)</label>
+            <input type="number" id="jegyar" name="jegyar">
+        </div>
+        <div>
+            <label for="szabad">Szabad helyek</label>
+            <input type="number" id="szabad" name="szabad">
+        </div>
+        <button type="submit">Mentés</button>
+    </form>
+</body>
+</html>

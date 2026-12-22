@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Autókölcsönzés</title>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html" target="_blank">Kezdőlap</a></li>
+            <li><a href="kolcsonzesek.html" target="_blank">Kölcsönzések</a></li>
+            <li><a href="uj.html" target="_blank">Új kölcsönzés</a></li>
+            <li><a href="modositas.html" target="_blank">Módosítás</a></li>
+        </ul>
+    </nav>
+    <h1>Új kölcsönzés rögzítése</h1>
+    <form>
+        <div>
+            <label for="ugyfel">Ügyfél</label>
+            <input type="text" id="ugyfel" name="ugyfel">
+        </div>
+        <div>
+            <label for="auto_id">Autó</label>
+            <select id="auto_id" name="auto_id"></select>
+        </div>
+        <div>
+            <label for="mettol">Kezdete</label>
+            <input type="date" id="mettol" name="mettol">
+        </div>
+        <div>
+            <label for="meddig">Vége</label>
+            <input type="date" id="meddig" name="meddig">
+        </div>
+        <button type="submit">Mentés</button>
+    </form>
+</body>
+</html>

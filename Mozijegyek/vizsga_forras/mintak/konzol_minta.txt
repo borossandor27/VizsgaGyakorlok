@@ -1,0 +1,29 @@
+5. feladat: A beolvasott vetítések száma: 24
+6. feladat: A beolvasott filmek száma: 6
+7. feladat: A legnagyobb bevételű vetítés: A kis hableány, 2026-03-11 20:30, eladott jegyek: 57, bevétel: 165 300 Ft
+8. feladat:
+     Dűne: Második rész 6
+      - 2026-03-06 15:00, 1. terem
+      - 2026-03-07 17:30, 2. terem
+      - 2026-03-09 15:00, 1. terem
+      - 2026-03-10 15:00, 1. terem
+      - 2026-03-11 17:30, 2. terem
+      - 2026-03-13 15:00, 1. terem
+     Oppenheimer 4
+      - 2026-03-06 17:30, 2. terem
+      - 2026-03-08 17:30, 2. terem
+      - 2026-03-10 17:30, 2. terem
+      - 2026-03-12 17:30, 2. terem
+     Kung Fu Panda 4 4
+      - 2026-03-06 20:30, 3. terem
+      - 2026-03-08 20:30, 3. terem
+      - 2026-03-10 20:30, 3. terem
+      - 2026-03-12 20:30, 3. terem
+9. feladat: Adjon meg egy műfajt: dráma
+     Az eredmény a(z) dráma.txt fájlba került.
+
+A(z) dráma.txt fájl tartalma:
+Oppenheimer;2026-03-06 17:30;2400;73
+Oppenheimer;2026-03-08 17:30;2400;87
+Oppenheimer;2026-03-10 17:30;2400;43
+Oppenheimer;2026-03-12 17:30;2400;57

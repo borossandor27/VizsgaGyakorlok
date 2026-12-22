@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "festo": "Leonardo da Vinci",
+    "szuletett": 1452,
+    "meghalt": 1519,
+    "nemzetiseg": "olasz"
+  },
+  {
+    "id": 2,
+    "festo": "Vincent van Gogh",
+    "szuletett": 1853,
+    "meghalt": 1890,
+    "nemzetiseg": "holland"
+  },
+  {
+    "id": 3,
+    "festo": "Edvard Munch",
+    "szuletett": 1863,
+    "meghalt": 1944,
+    "nemzetiseg": "norvég"
+  },
+  {
+    "id": 4,
+    "festo": "Johannes Vermeer",
+    "szuletett": 1632,
+    "meghalt": 1675,
+    "nemzetiseg": "holland"
+  },
+  {
+    "id": 5,
+    "festo": "Salvador Dalí",
+    "szuletett": 1904,
+    "meghalt": 1989,
+    "nemzetiseg": "spanyol"
+  },
+  {
+    "id": 6,
+    "festo": "Pablo Picasso",
+    "szuletett": 1881,
+    "meghalt": 1973,
+    "nemzetiseg": "spanyol"
+  },
+  {
+    "id": 7,
+    "festo": "Claude Monet",
+    "szuletett": 1840,
+    "meghalt": 1926,
+    "nemzetiseg": "francia"
+  },
+  {
+    "id": 8,
+    "festo": "Raffaello Santi",
+    "szuletett": 1483,
+    "meghalt": 1520,
+    "nemzetiseg": "olasz"
+  },
+  {
+    "id": 9,
+    "festo": "Sandro Botticelli",
+    "szuletett": 1445,
+    "meghalt": 1510,
+    "nemzetiseg": "olasz"
+  }
+]

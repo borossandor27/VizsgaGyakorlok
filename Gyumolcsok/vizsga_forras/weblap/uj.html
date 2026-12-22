@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gyümölcsök nyilvántartása</title>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html" target="_blank">Kezdőlap</a></li>
+            <li><a href="szallitmanyok.html" target="_blank">Szállítmányok</a></li>
+            <li><a href="uj.html" target="_blank">Új szállítmány</a></li>
+            <li><a href="modositas.html" target="_blank">Módosítás</a></li>
+        </ul>
+    </nav>
+    <h1>Új szállítmány rögzítése</h1>
+    <form>
+        <div>
+            <label for="gyumolcs_id">Gyümölcs</label>
+            <select id="gyumolcs_id" name="gyumolcs_id"></select>
+        </div>
+        <div>
+            <label for="mennyiseg">Mennyiség (kg)</label>
+            <input type="number" id="mennyiseg" name="mennyiseg">
+        </div>
+        <div>
+            <label for="egysegar">Egységár (Ft)</label>
+            <input type="number" id="egysegar" name="egysegar">
+        </div>
+        <div>
+            <label for="erkezett">Érkezett</label>
+            <input type="date" id="erkezett" name="erkezett">
+        </div>
+        <button type="submit">Mentés</button>
+    </form>
+</body>
+</html>

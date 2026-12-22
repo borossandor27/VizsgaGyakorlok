@@ -1,0 +1,226 @@
+[
+  {
+    "id": 1,
+    "gyumolcs_id": 1,
+    "mennyiseg": 120,
+    "egysegar": 199,
+    "erkezett": "2026-01-10"
+  },
+  {
+    "id": 2,
+    "gyumolcs_id": 2,
+    "mennyiseg": 45,
+    "egysegar": 799,
+    "erkezett": "2026-01-12"
+  },
+  {
+    "id": 3,
+    "gyumolcs_id": 3,
+    "mennyiseg": 30,
+    "egysegar": 999,
+    "erkezett": "2026-01-15"
+  },
+  {
+    "id": 4,
+    "gyumolcs_id": 4,
+    "mennyiseg": 60,
+    "egysegar": 649,
+    "erkezett": "2026-01-18"
+  },
+  {
+    "id": 5,
+    "gyumolcs_id": 5,
+    "mennyiseg": 25,
+    "egysegar": 899,
+    "erkezett": "2026-01-20"
+  },
+  {
+    "id": 6,
+    "gyumolcs_id": 6,
+    "mennyiseg": 15,
+    "egysegar": 1299,
+    "erkezett": "2026-01-22"
+  },
+  {
+    "id": 7,
+    "gyumolcs_id": 7,
+    "mennyiseg": 80,
+    "egysegar": 499,
+    "erkezett": "2026-01-25"
+  },
+  {
+    "id": 8,
+    "gyumolcs_id": 8,
+    "mennyiseg": 10,
+    "egysegar": 1999,
+    "erkezett": "2026-01-27"
+  },
+  {
+    "id": 9,
+    "gyumolcs_id": 9,
+    "mennyiseg": 55,
+    "egysegar": 559,
+    "erkezett": "2026-01-28"
+  },
+  {
+    "id": 10,
+    "gyumolcs_id": 10,
+    "mennyiseg": 40,
+    "egysegar": 699,
+    "erkezett": "2026-01-30"
+  },
+  {
+    "id": 11,
+    "gyumolcs_id": 11,
+    "mennyiseg": 90,
+    "egysegar": 459,
+    "erkezett": "2026-02-02"
+  },
+  {
+    "id": 12,
+    "gyumolcs_id": 12,
+    "mennyiseg": 35,
+    "egysegar": 1099,
+    "erkezett": "2026-02-04"
+  },
+  {
+    "id": 13,
+    "gyumolcs_id": 13,
+    "mennyiseg": 70,
+    "egysegar": 299,
+    "erkezett": "2026-02-06"
+  },
+  {
+    "id": 14,
+    "gyumolcs_id": 14,
+    "mennyiseg": 20,
+    "egysegar": 1399,
+    "erkezett": "2026-02-08"
+  },
+  {
+    "id": 15,
+    "gyumolcs_id": 15,
+    "mennyiseg": 50,
+    "egysegar": 749,
+    "erkezett": "2026-02-10"
+  },
+  {
+    "id": 16,
+    "gyumolcs_id": 16,
+    "mennyiseg": 65,
+    "egysegar": 399,
+    "erkezett": "2026-02-12"
+  },
+  {
+    "id": 17,
+    "gyumolcs_id": 1,
+    "mennyiseg": 80,
+    "egysegar": 189,
+    "erkezett": "2026-02-15"
+  },
+  {
+    "id": 18,
+    "gyumolcs_id": 1,
+    "mennyiseg": 150,
+    "egysegar": 209,
+    "erkezett": "2026-03-05"
+  },
+  {
+    "id": 19,
+    "gyumolcs_id": 2,
+    "mennyiseg": 30,
+    "egysegar": 829,
+    "erkezett": "2026-02-18"
+  },
+  {
+    "id": 20,
+    "gyumolcs_id": 2,
+    "mennyiseg": 60,
+    "egysegar": 789,
+    "erkezett": "2026-03-10"
+  },
+  {
+    "id": 21,
+    "gyumolcs_id": 7,
+    "mennyiseg": 100,
+    "egysegar": 479,
+    "erkezett": "2026-02-20"
+  },
+  {
+    "id": 22,
+    "gyumolcs_id": 7,
+    "mennyiseg": 120,
+    "egysegar": 519,
+    "erkezett": "2026-03-12"
+  },
+  {
+    "id": 23,
+    "gyumolcs_id": 9,
+    "mennyiseg": 40,
+    "egysegar": 549,
+    "erkezett": "2026-02-22"
+  },
+  {
+    "id": 24,
+    "gyumolcs_id": 9,
+    "mennyiseg": 70,
+    "egysegar": 579,
+    "erkezett": "2026-03-08"
+  },
+  {
+    "id": 25,
+    "gyumolcs_id": 11,
+    "mennyiseg": 60,
+    "egysegar": 449,
+    "erkezett": "2026-02-25"
+  },
+  {
+    "id": 26,
+    "gyumolcs_id": 11,
+    "mennyiseg": 110,
+    "egysegar": 469,
+    "erkezett": "2026-03-15"
+  },
+  {
+    "id": 27,
+    "gyumolcs_id": 13,
+    "mennyiseg": 90,
+    "egysegar": 289,
+    "erkezett": "2026-02-28"
+  },
+  {
+    "id": 28,
+    "gyumolcs_id": 13,
+    "mennyiseg": 140,
+    "egysegar": 309,
+    "erkezett": "2026-03-18"
+  },
+  {
+    "id": 29,
+    "gyumolcs_id": 15,
+    "mennyiseg": 25,
+    "egysegar": 769,
+    "erkezett": "2026-02-27"
+  },
+  {
+    "id": 30,
+    "gyumolcs_id": 15,
+    "mennyiseg": 40,
+    "egysegar": 729,
+    "erkezett": "2026-03-20"
+  },
+  {
+    "id": 31,
+    "gyumolcs_id": 16,
+    "mennyiseg": 50,
+    "egysegar": 389,
+    "erkezett": "2026-03-01"
+  },
+  {
+    "id": 32,
+    "gyumolcs_id": 16,
+    "mennyiseg": 90,
+    "egysegar": 419,
+    "erkezett": "2026-03-22"
+  }
+]

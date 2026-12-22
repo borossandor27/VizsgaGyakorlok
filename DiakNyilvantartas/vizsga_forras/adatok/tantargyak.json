@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "tantargy": "Matematika",
+    "tanar": "Horgas Csaba"
+  },
+  {
+    "id": 2,
+    "tantargy": "Fizika",
+    "tanar": "Horgas Csaba"
+  },
+  {
+    "id": 3,
+    "tantargy": "Történelem",
+    "tanar": "Vass Edit"
+  },
+  {
+    "id": 4,
+    "tantargy": "Magyar nyelv",
+    "tanar": "Vass Edit"
+  },
+  {
+    "id": 5,
+    "tantargy": "Testnevelés",
+    "tanar": "Kovács Gábor"
+  },
+  {
+    "id": 6,
+    "tantargy": "Kémia",
+    "tanar": "Németh Ilona"
+  },
+  {
+    "id": 7,
+    "tantargy": "Biológia",
+    "tanar": "Németh Ilona"
+  },
+  {
+    "id": 8,
+    "tantargy": "Informatika",
+    "tanar": "Szabó László"
+  },
+  {
+    "id": 9,
+    "tantargy": "Angol",
+    "tanar": "Molnár Krisztina"
+  },
+  {
+    "id": 10,
+    "tantargy": "Földrajz",
+    "tanar": "Papp Tamás"
+  }
+]

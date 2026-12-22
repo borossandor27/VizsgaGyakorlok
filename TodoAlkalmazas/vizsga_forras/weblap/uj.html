@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teendők nyilvántartása (Todo)</title>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html" target="_blank">Kezdőlap</a></li>
+            <li><a href="teendok.html" target="_blank">Teendők</a></li>
+            <li><a href="uj.html" target="_blank">Új teendő</a></li>
+            <li><a href="modositas.html" target="_blank">Módosítás</a></li>
+        </ul>
+    </nav>
+    <h1>Új teendő rögzítése</h1>
+    <form>
+        <div>
+            <label for="cim">Megnevezés</label>
+            <input type="text" id="cim" name="cim">
+        </div>
+        <div>
+            <label for="leiras">Leírás</label>
+            <input type="text" id="leiras" name="leiras">
+        </div>
+        <div>
+            <label for="idopont">Időpont</label>
+            <input type="datetime-local" id="idopont" name="idopont">
+        </div>
+        <div>
+            <label for="felhasznalo_id">Felelős</label>
+            <select id="felhasznalo_id" name="felhasznalo_id"></select>
+        </div>
+        <div>
+            <label for="allapot">Állapot</label>
+            <input type="text" id="allapot" name="allapot">
+        </div>
+        <button type="submit">Mentés</button>
+    </form>
+</body>
+</html>

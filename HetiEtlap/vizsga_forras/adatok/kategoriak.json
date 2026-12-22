@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "kategoria": "Leves"
+  },
+  {
+    "id": 2,
+    "kategoria": "Főétel"
+  },
+  {
+    "id": 3,
+    "kategoria": "Saláta"
+  },
+  {
+    "id": 4,
+    "kategoria": "Desszert"
+  }
+]

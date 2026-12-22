@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "ugyfel": "Kovács János",
+    "auto_id": 1,
+    "mettol": "2025-01-10",
+    "meddig": "2025-01-15"
+  },
+  {
+    "id": 2,
+    "ugyfel": "Nagy Andrea",
+    "auto_id": 2,
+    "mettol": "2025-01-12",
+    "meddig": "2025-01-20"
+  },
+  {
+    "id": 3,
+    "ugyfel": "Tóth Péter",
+    "auto_id": 3,
+    "mettol": "2025-02-01",
+    "meddig": "2025-02-05"
+  },
+  {
+    "id": 4,
+    "ugyfel": "Szabó Zoltán",
+    "auto_id": 4,
+    "mettol": "2025-02-10",
+    "meddig": "2025-02-12"
+  },
+  {
+    "id": 5,
+    "ugyfel": "Kiss Mária",
+    "auto_id": 5,
+    "mettol": "2025-03-05",
+    "meddig": "2025-03-10"
+  },
+  {
+    "id": 6,
+    "ugyfel": "Nagy Andrea",
+    "auto_id": 6,
+    "mettol": "2025-03-15",
+    "meddig": "2025-03-18"
+  },
+  {
+    "id": 7,
+    "ugyfel": "Tóth Péter",
+    "auto_id": 7,
+    "mettol": "2025-04-01",
+    "meddig": "2025-04-07"
+  },
+  {
+    "id": 8,
+    "ugyfel": "Szabó Zoltán",
+    "auto_id": 1,
+    "mettol": "2025-04-10",
+    "meddig": "2025-04-15"
+  },
+  {
+    "id": 9,
+    "ugyfel": "Kiss Mária",
+    "auto_id": 2,
+    "mettol": "2025-05-20",
+    "meddig": "2025-05-25"
+  },
+  {
+    "id": 10,
+    "ugyfel": "Kovács János",
+    "auto_id": 3,
+    "mettol": "2025-06-01",
+    "meddig": "2025-06-10"
+  },
+  {
+    "id": 11,
+    "ugyfel": "Nagy Andrea",
+    "auto_id": 4,
+    "mettol": "2025-06-12",
+    "meddig": "2025-06-15"
+  },
+  {
+    "id": 12,
+    "ugyfel": "Tóth Péter",
+    "auto_id": 5,
+    "mettol": "2025-07-05",
+    "meddig": "2025-07-12"
+  },
+  {
+    "id": 13,
+    "ugyfel": "Szabó Zoltán",
+    "auto_id": 6,
+    "mettol": "2025-07-20",
+    "meddig": "2025-07-22"
+  },
+  {
+    "id": 14,
+    "ugyfel": "Kiss Mária",
+    "auto_id": 7,
+    "mettol": "2025-08-01",
+    "meddig": "2025-08-05"
+  },
+  {
+    "id": 15,
+    "ugyfel": "Kovács János",
+    "auto_id": 1,
+    "mettol": "2025-08-10",
+    "meddig": "2025-08-15"
+  },
+  {
+    "id": 16,
+    "ugyfel": "Nagy Andrea",
+    "auto_id": 2,
+    "mettol": "2025-09-01",
+    "meddig": "2025-09-10"
+  },
+  {
+    "id": 17,
+    "ugyfel": "Tóth Péter",
+    "auto_id": 3,
+    "mettol": "2025-09-15",
+    "meddig": "2025-09-20"
+  },
+  {
+    "id": 18,
+    "ugyfel": "Szabó Zoltán",
+    "auto_id": 4,
+    "mettol": "2025-10-05",
+    "meddig": "2025-10-08"
+  },
+  {
+    "id": 19,
+    "ugyfel": "Kiss Mária",
+    "auto_id": 5,
+    "mettol": "2025-10-15",
+    "meddig": "2025-10-22"
+  },
+  {
+    "id": 20,
+    "ugyfel": "Kovács János",
+    "auto_id": 6,
+    "mettol": "2025-11-01",
+    "meddig": "2025-11-05"
+  },
+  {
+    "id": 21,
+    "ugyfel": "Nagy Andrea",
+    "auto_id": 7,
+    "mettol": "2025-11-10",
+    "meddig": "2025-11-15"
+  },
+  {
+    "id": 22,
+    "ugyfel": "Tóth Péter",
+    "auto_id": 1,
+    "mettol": "2025-12-01",
+    "meddig": "2025-12-08"
+  },
+  {
+    "id": 23,
+    "ugyfel": "Szabó Zoltán",
+    "auto_id": 2,
+    "mettol": "2025-12-15",
+    "meddig": "2025-12-22"
+  },
+  {
+    "id": 24,
+    "ugyfel": "Kiss Mária",
+    "auto_id": 3,
+    "mettol": "2026-01-05",
+    "meddig": "2026-01-10"
+  },
+  {
+    "id": 25,
+    "ugyfel": "Kovács János",
+    "auto_id": 4,
+    "mettol": "2026-01-15",
+    "meddig": "2026-01-20"
+  },
+  {
+    "id": 26,
+    "ugyfel": "Nagy Andrea",
+    "auto_id": 5,
+    "mettol": "2026-01-25",
+    "meddig": "2026-01-30"
+  },
+  {
+    "id": 27,
+    "ugyfel": "Tóth Péter",
+    "auto_id": 6,
+    "mettol": "2026-02-01",
+    "meddig": "2026-02-05"
+  },
+  {
+    "id": 28,
+    "ugyfel": "Szabó Zoltán",
+    "auto_id": 7,
+    "mettol": "2026-02-10",
+    "meddig": "2026-02-14"
+  },
+  {
+    "id": 29,
+    "ugyfel": "Kiss Mária",
+    "auto_id": 1,
+    "mettol": "2026-02-15",
+    "meddig": "2026-02-18"
+  },
+  {
+    "id": 30,
+    "ugyfel": "Kovács János",
+    "auto_id": 2,
+    "mettol": "2026-02-16",
+    "meddig": "2026-02-20"
+  }
+]

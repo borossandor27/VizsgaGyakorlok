@@ -1,0 +1,394 @@
+[
+  {
+    "id": 1,
+    "cim": "Projekt kickoff",
+    "leiras": "Új projekt indító megbeszélés",
+    "idopont": "2026-02-05 09:00:00",
+    "felhasznalo_id": 1,
+    "allapot": "kész"
+  },
+  {
+    "id": 2,
+    "cim": "Orvosi vizsgálat",
+    "leiras": "Éves kontroll",
+    "idopont": "2026-02-10 15:30:00",
+    "felhasznalo_id": 1,
+    "allapot": "kész"
+  },
+  {
+    "id": 3,
+    "cim": "Határidő",
+    "leiras": "Dokumentáció leadása",
+    "idopont": "2026-02-20 23:59:00",
+    "felhasznalo_id": 1,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 4,
+    "cim": "Csapatépítő",
+    "leiras": "Bowling est",
+    "idopont": "2026-03-01 18:00:00",
+    "felhasznalo_id": 1,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 5,
+    "cim": "Prezentáció",
+    "leiras": "Ügyfél bemutató",
+    "idopont": "2026-03-10 10:00:00",
+    "felhasznalo_id": 1,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 6,
+    "cim": "Sprint tervezés",
+    "leiras": "Következő sprint feladatok",
+    "idopont": "2026-02-06 10:00:00",
+    "felhasznalo_id": 2,
+    "allapot": "kész"
+  },
+  {
+    "id": 7,
+    "cim": "Fogorvos",
+    "leiras": "Kontroll",
+    "idopont": "2026-02-11 08:00:00",
+    "felhasznalo_id": 2,
+    "allapot": "kész"
+  },
+  {
+    "id": 8,
+    "cim": "Workshop",
+    "leiras": "REST API tervezés",
+    "idopont": "2026-02-18 13:00:00",
+    "felhasznalo_id": 2,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 9,
+    "cim": "Release",
+    "leiras": "Verzió kiadás",
+    "idopont": "2026-02-28 17:00:00",
+    "felhasznalo_id": 2,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 10,
+    "cim": "Retro",
+    "leiras": "Sprint retrospektív",
+    "idopont": "2026-03-05 16:00:00",
+    "felhasznalo_id": 2,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 11,
+    "cim": "Tanulás",
+    "leiras": "SQL gyakorlás",
+    "idopont": "2026-02-07 19:00:00",
+    "felhasznalo_id": 3,
+    "allapot": "kész"
+  },
+  {
+    "id": 12,
+    "cim": "Meetup",
+    "leiras": "Tech előadás",
+    "idopont": "2026-02-14 18:00:00",
+    "felhasznalo_id": 3,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 13,
+    "cim": "Vizsga",
+    "leiras": "Backend modul",
+    "idopont": "2026-02-21 09:00:00",
+    "felhasznalo_id": 3,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 14,
+    "cim": "Határidő",
+    "leiras": "Projekt beadás",
+    "idopont": "2026-02-27 23:59:00",
+    "felhasznalo_id": 3,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 15,
+    "cim": "Interjú",
+    "leiras": "Állásinterjú",
+    "idopont": "2026-03-06 11:00:00",
+    "felhasznalo_id": 3,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 16,
+    "cim": "Edzés",
+    "leiras": "Kondi",
+    "idopont": "2026-02-05 17:30:00",
+    "felhasznalo_id": 4,
+    "allapot": "kész"
+  },
+  {
+    "id": 17,
+    "cim": "Bevásárlás",
+    "leiras": "Heti nagybevásárlás",
+    "idopont": "2026-02-08 10:00:00",
+    "felhasznalo_id": 4,
+    "allapot": "kész"
+  },
+  {
+    "id": 18,
+    "cim": "Tanulás",
+    "leiras": "C# gyakorlás",
+    "idopont": "2026-02-15 18:00:00",
+    "felhasznalo_id": 4,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 19,
+    "cim": "Határidő",
+    "leiras": "WinForms projekt",
+    "idopont": "2026-02-25 23:00:00",
+    "felhasznalo_id": 4,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 20,
+    "cim": "Mozi",
+    "leiras": "Premier film",
+    "idopont": "2026-03-02 20:00:00",
+    "felhasznalo_id": 4,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 21,
+    "cim": "Meeting",
+    "leiras": "HR megbeszélés",
+    "idopont": "2026-02-06 14:00:00",
+    "felhasznalo_id": 5,
+    "allapot": "kész"
+  },
+  {
+    "id": 22,
+    "cim": "Prezentáció",
+    "leiras": "Belső demo",
+    "idopont": "2026-02-12 09:30:00",
+    "felhasznalo_id": 5,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 23,
+    "cim": "Határidő",
+    "leiras": "Tesztelési jegyzőkönyv",
+    "idopont": "2026-02-22 23:59:00",
+    "felhasznalo_id": 5,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 24,
+    "cim": "Csapatlunch",
+    "leiras": "Közös ebéd",
+    "idopont": "2026-02-26 12:00:00",
+    "felhasznalo_id": 5,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 25,
+    "cim": "Workshop",
+    "leiras": "UI/UX",
+    "idopont": "2026-03-04 10:00:00",
+    "felhasznalo_id": 5,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 26,
+    "cim": "Meeting",
+    "leiras": "Vezetői egyeztetés",
+    "idopont": "2026-02-07 11:00:00",
+    "felhasznalo_id": 6,
+    "allapot": "kész"
+  },
+  {
+    "id": 27,
+    "cim": "Határidő",
+    "leiras": "Riport leadás",
+    "idopont": "2026-02-16 23:59:00",
+    "felhasznalo_id": 6,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 28,
+    "cim": "Utazás",
+    "leiras": "Üzleti út",
+    "idopont": "2026-02-19 06:00:00",
+    "felhasznalo_id": 6,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 29,
+    "cim": "Visszatérés",
+    "leiras": "Hazautazás",
+    "idopont": "2026-02-21 20:00:00",
+    "felhasznalo_id": 6,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 30,
+    "cim": "Prezentáció",
+    "leiras": "Eredmények bemutatása",
+    "idopont": "2026-03-03 09:00:00",
+    "felhasznalo_id": 6,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 31,
+    "cim": "Tanulás",
+    "leiras": "Node.js",
+    "idopont": "2026-02-08 18:00:00",
+    "felhasznalo_id": 7,
+    "allapot": "kész"
+  },
+  {
+    "id": 32,
+    "cim": "Hackathon",
+    "leiras": "24 órás kódolás",
+    "idopont": "2026-02-15 09:00:00",
+    "felhasznalo_id": 7,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 33,
+    "cim": "Pihenés",
+    "leiras": "Szabadnap",
+    "idopont": "2026-02-17 00:00:00",
+    "felhasznalo_id": 7,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 34,
+    "cim": "Határidő",
+    "leiras": "Hackathon leadás",
+    "idopont": "2026-02-16 23:59:00",
+    "felhasznalo_id": 7,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 35,
+    "cim": "Bemutató",
+    "leiras": "Projekt prezentáció",
+    "idopont": "2026-03-01 14:00:00",
+    "felhasznalo_id": 7,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 36,
+    "cim": "Meeting",
+    "leiras": "Ügyfél egyeztetés",
+    "idopont": "2026-02-09 10:00:00",
+    "felhasznalo_id": 8,
+    "allapot": "kész"
+  },
+  {
+    "id": 37,
+    "cim": "Határidő",
+    "leiras": "Szerződés aláírás",
+    "idopont": "2026-02-13 12:00:00",
+    "felhasznalo_id": 8,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 38,
+    "cim": "Admin",
+    "leiras": "Számlázás",
+    "idopont": "2026-02-18 09:00:00",
+    "felhasznalo_id": 8,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 39,
+    "cim": "Prezentáció",
+    "leiras": "Éves terv",
+    "idopont": "2026-02-24 15:00:00",
+    "felhasznalo_id": 8,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 40,
+    "cim": "Szabadság",
+    "leiras": "Pihenés",
+    "idopont": "2026-03-07 00:00:00",
+    "felhasznalo_id": 8,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 41,
+    "cim": "Edzés",
+    "leiras": "Futás",
+    "idopont": "2026-02-05 06:30:00",
+    "felhasznalo_id": 9,
+    "allapot": "kész"
+  },
+  {
+    "id": 42,
+    "cim": "Orvos",
+    "leiras": "Szemészet",
+    "idopont": "2026-02-12 16:00:00",
+    "felhasznalo_id": 9,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 43,
+    "cim": "Határidő",
+    "leiras": "Projekt zárás",
+    "idopont": "2026-02-20 18:00:00",
+    "felhasznalo_id": 9,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 44,
+    "cim": "Kirándulás",
+    "leiras": "Hétvégi túra",
+    "idopont": "2026-03-08 08:00:00",
+    "felhasznalo_id": 9,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 45,
+    "cim": "Meeting",
+    "leiras": "Napi standup",
+    "idopont": "2026-02-05 09:15:00",
+    "felhasznalo_id": 10,
+    "allapot": "kész"
+  },
+  {
+    "id": 46,
+    "cim": "Tanulás",
+    "leiras": "Adatbázis optimalizálás",
+    "idopont": "2026-02-11 19:00:00",
+    "felhasznalo_id": 10,
+    "allapot": "kész"
+  },
+  {
+    "id": 47,
+    "cim": "Határidő",
+    "leiras": "Indexelési terv",
+    "idopont": "2026-02-23 23:59:00",
+    "felhasznalo_id": 10,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 48,
+    "cim": "Workshop",
+    "leiras": "Biztonság",
+    "idopont": "2026-02-27 10:00:00",
+    "felhasznalo_id": 10,
+    "allapot": "nyitott"
+  },
+  {
+    "id": 49,
+    "cim": "Prezentáció",
+    "leiras": "Záró előadás",
+    "idopont": "2026-03-09 11:00:00",
+    "felhasznalo_id": 10,
+    "allapot": "nyitott"
+  }
+]

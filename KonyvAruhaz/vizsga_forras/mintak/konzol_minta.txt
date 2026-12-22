@@ -1,0 +1,17 @@
+5. feladat: A beolvasott könyvek száma: 12
+6. feladat: A beolvasott kiadók száma: 7
+7. feladat: A legdrágább könyv: 11/22/63, szerzője: Stephen King, kedvezményes ára: 6 569 Ft
+8. feladat:
+     Európa 6
+      - 1984: 1 990 Ft
+      - Az öreg halász és a tenger: 1 500 Ft
+      - Büszkeség és balítélet: 1 800 Ft
+      - A három testőr: 1 990 Ft
+      - 11/22/63: 7 299 Ft
+      - Szép új világ: 2 100 Ft
+9. feladat: Adjon meg egy szerző nevét: Ernest Hemingway
+     Az eredmény a(z) Ernest Hemingway.txt fájlba került.
+
+A(z) Ernest Hemingway.txt fájl tartalma:
+Az öreg halász és a tenger;Európa;1952;1500
+Az öreg halász és a tenger (új kiadás);Libri;2020;1500

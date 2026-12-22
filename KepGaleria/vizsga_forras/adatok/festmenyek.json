@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "cim": "Mona Lisa",
+    "festo_id": 1,
+    "ev": 1506,
+    "szelesseg": 53,
+    "magassag": 77,
+    "statusz": "kiállítva",
+    "kep": "1.png"
+  },
+  {
+    "id": 2,
+    "cim": "Csillagos éj",
+    "festo_id": 2,
+    "ev": 1889,
+    "szelesseg": 92,
+    "magassag": 74,
+    "statusz": "kiállítva",
+    "kep": "2.png"
+  },
+  {
+    "id": 3,
+    "cim": "A sikoly",
+    "festo_id": 3,
+    "ev": 1893,
+    "szelesseg": 73,
+    "magassag": 91,
+    "statusz": "kölcsönzött",
+    "kep": "3.png"
+  },
+  {
+    "id": 4,
+    "cim": "Leány gyöngy fülbevalóval",
+    "festo_id": 4,
+    "ev": 1665,
+    "szelesseg": 39,
+    "magassag": 44,
+    "statusz": "kiállítva",
+    "kep": "4.png"
+  },
+  {
+    "id": 5,
+    "cim": "Az emlékezet állandósága",
+    "festo_id": 5,
+    "ev": 1931,
+    "szelesseg": 33,
+    "magassag": 24,
+    "statusz": "tárolt",
+    "kep": "5.png"
+  },
+  {
+    "id": 6,
+    "cim": "Guernica",
+    "festo_id": 6,
+    "ev": 1937,
+    "szelesseg": 777,
+    "magassag": 349,
+    "statusz": "kiállítva",
+    "kep": "6.png"
+  },
+  {
+    "id": 7,
+    "cim": "Vízililiomok",
+    "festo_id": 7,
+    "ev": 1906,
+    "szelesseg": 180,
+    "magassag": 200,
+    "statusz": "kölcsönzött",
+    "kep": "7.png"
+  },
+  {
+    "id": 8,
+    "cim": "Az utolsó vacsora",
+    "festo_id": 1,
+    "ev": 1498,
+    "szelesseg": 880,
+    "magassag": 460,
+    "statusz": "tárolt",
+    "kep": "8.png"
+  },
+  {
+    "id": 9,
+    "cim": "Athéni iskola",
+    "festo_id": 8,
+    "ev": 1511,
+    "szelesseg": 770,
+    "magassag": 500,
+    "statusz": "kiállítva",
+    "kep": "9.png"
+  },
+  {
+    "id": 10,
+    "cim": "Vénusz születése",
+    "festo_id": 9,
+    "ev": 1485,
+    "szelesseg": 278,
+    "magassag": 172,
+    "statusz": "kiállítva",
+    "kep": "10.png"
+  }
+]

@@ -1,0 +1,28 @@
+5. feladat: A beolvasott felhasználók száma: 20
+6. feladat: A beolvasott városok száma: 6
+7. feladat: A legidősebb felhasználó: Papp Attila (Debrecen), életkora 2026. január 1-jén: 53 év
+8. feladat:
+     Budapest 7
+      - Kovács János: janos.kovacs@email.hu
+      - Tóth Gábor: gabor.toth@provider.com
+      - Szabó Anna: anna.szabo@teszt.hu
+      - Mészáros Eszter: eszter.meszaros@webmail.hu
+      - Balogh Miklós: miklos.balogh@domain.hu
+      - Fekete Zoltán: zoltan.fekete@email.hu
+      - Juhász Emese: emese.juhasz@iroda.hu
+     Debrecen 4
+      - Nagy Erzsébet: erzsi.nagy@webmail.hu
+      - Horváth Katalin: kati.horvath@iroda.hu
+      - Bakos Zsófia: zsofia.bakos@freemail.hu
+      - Papp Attila: attila.papp@provider.hu
+     Szeged 3
+      - Kiss Dóra: dora.kiss@freemail.hu
+      - Simon Tamás: tamas.simon@email.hu
+      - Takács Gergő: gergo.takacs@ceg.hu
+9. feladat: Adjon meg egy város nevét: Szeged
+     Az eredmény a(z) Szeged.txt fájlba került.
+
+A(z) Szeged.txt fájl tartalma:
+Kiss Dóra;dora.kiss@freemail.hu;30
+Simon Tamás;tamas.simon@email.hu;36
+Takács Gergő;gergo.takacs@ceg.hu;41

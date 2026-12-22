@@ -1,0 +1,26 @@
+5. feladat: A beolvasott kölcsönzések száma: 30
+6. feladat: A beolvasott autók száma: 7
+7. feladat: A legdrágább kölcsönzés: Kovács János – Tesla Model 3, 9 nap, 405 000 Ft
+8. feladat:
+     Volkswagen 5
+      - Kovács János: 2025-01-10 – 2025-01-15
+      - Szabó Zoltán: 2025-04-10 – 2025-04-15
+      - Kovács János: 2025-08-10 – 2025-08-15
+      - Tóth Péter: 2025-12-01 – 2025-12-08
+      - Kiss Mária: 2026-02-15 – 2026-02-18
+     Toyota 5
+      - Nagy Andrea: 2025-01-12 – 2025-01-20
+      - Kiss Mária: 2025-05-20 – 2025-05-25
+      - Nagy Andrea: 2025-09-01 – 2025-09-10
+      - Szabó Zoltán: 2025-12-15 – 2025-12-22
+      - Kovács János: 2026-02-16 – 2026-02-20
+9. feladat: Adjon meg egy ügyfél nevét: Kiss Mária
+     Az eredmény a(z) Kiss Mária.txt fájlba került.
+
+A(z) Kiss Mária.txt fájl tartalma:
+BMW X5;2025-03-05;5 nap;275000 Ft
+Toyota Corolla;2025-05-20;5 nap;110000 Ft
+Skoda Octavia;2025-08-01;4 nap;78000 Ft
+BMW X5;2025-10-15;7 nap;385000 Ft
+Tesla Model 3;2026-01-05;5 nap;225000 Ft
+Volkswagen Golf 8;2026-02-15;3 nap;54000 Ft

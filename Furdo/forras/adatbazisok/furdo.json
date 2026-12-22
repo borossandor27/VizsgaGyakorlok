@@ -1,0 +1,407 @@
+[
+  {
+    "azon": 1,
+    "nev": "Széchenyi Gyógyfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 18,
+    "belepodij": 4600,
+    "varos_id": 1,
+    "nyitas_eve": 1913
+  },
+  {
+    "azon": 2,
+    "nev": "Gellért Gyógyfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 13,
+    "belepodij": 5200,
+    "varos_id": 1,
+    "nyitas_eve": 1918
+  },
+  {
+    "azon": 3,
+    "nev": "Rudas Gyógyfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 5,
+    "belepodij": 3800,
+    "varos_id": 1,
+    "nyitas_eve": 1550
+  },
+  {
+    "azon": 4,
+    "nev": "Lukács Gyógyfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 8,
+    "belepodij": 3600,
+    "varos_id": 1,
+    "nyitas_eve": 1884
+  },
+  {
+    "azon": 5,
+    "nev": "Palatinus Strandfürdő",
+    "tipus": "strand",
+    "medencek": 11,
+    "belepodij": 2900,
+    "varos_id": 1,
+    "nyitas_eve": 1919
+  },
+  {
+    "azon": 6,
+    "nev": "Dagály Strandfürdő",
+    "tipus": "strand",
+    "medencek": 10,
+    "belepodij": 3100,
+    "varos_id": 1,
+    "nyitas_eve": 1948
+  },
+  {
+    "azon": 7,
+    "nev": "Paskál Fürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 6,
+    "belepodij": 2800,
+    "varos_id": 1,
+    "nyitas_eve": 1982
+  },
+  {
+    "azon": 8,
+    "nev": "Római Strandfürdő",
+    "tipus": "strand",
+    "medencek": 7,
+    "belepodij": 2500,
+    "varos_id": 1,
+    "nyitas_eve": 1924
+  },
+  {
+    "azon": 9,
+    "nev": "Hévízi Tófürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 4,
+    "belepodij": 5400,
+    "varos_id": 10,
+    "nyitas_eve": 1795
+  },
+  {
+    "azon": 10,
+    "nev": "Aquaticum Debrecen",
+    "tipus": "élményfürdő",
+    "medencek": 12,
+    "belepodij": 4200,
+    "varos_id": 2,
+    "nyitas_eve": 2001
+  },
+  {
+    "azon": 11,
+    "nev": "Miskolctapolcai Barlangfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 6,
+    "belepodij": 3600,
+    "varos_id": 3,
+    "nyitas_eve": 1959
+  },
+  {
+    "azon": 12,
+    "nev": "Élővíz Fürdő Miskolc",
+    "tipus": "strand",
+    "medencek": 5,
+    "belepodij": 2200,
+    "varos_id": 3,
+    "nyitas_eve": 2005
+  },
+  {
+    "azon": 13,
+    "nev": "Hungarospa Hajdúszoboszló",
+    "tipus": "gyógyfürdő",
+    "medencek": 15,
+    "belepodij": 4800,
+    "varos_id": 11,
+    "nyitas_eve": 1925
+  },
+  {
+    "azon": 14,
+    "nev": "Sárvári Gyógyfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 9,
+    "belepodij": 3900,
+    "varos_id": 12,
+    "nyitas_eve": 1988
+  },
+  {
+    "azon": 15,
+    "nev": "Bükfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 10,
+    "belepodij": 4100,
+    "varos_id": 13,
+    "nyitas_eve": 1975
+  },
+  {
+    "azon": 16,
+    "nev": "Zalakarosi Fürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 11,
+    "belepodij": 4300,
+    "varos_id": 14,
+    "nyitas_eve": 1994
+  },
+  {
+    "azon": 17,
+    "nev": "Városi Termálfürdő Gyula",
+    "tipus": "gyógyfürdő",
+    "medencek": 8,
+    "belepodij": 3200,
+    "varos_id": 15,
+    "nyitas_eve": 1961
+  },
+  {
+    "azon": 18,
+    "nev": "Tatai Fürdők",
+    "tipus": "strand",
+    "medencek": 9,
+    "belepodij": 2800,
+    "varos_id": 16,
+    "nyitas_eve": 1954
+  },
+  {
+    "azon": 19,
+    "nev": "Soproni Lővérek Fürdő",
+    "tipus": "strand",
+    "medencek": 6,
+    "belepodij": 2600,
+    "varos_id": 17,
+    "nyitas_eve": 1968
+  },
+  {
+    "azon": 20,
+    "nev": "Anna Gyógyfürdő Balatonfüred",
+    "tipus": "gyógyfürdő",
+    "medencek": 5,
+    "belepodij": 3500,
+    "varos_id": 18,
+    "nyitas_eve": 1937
+  },
+  {
+    "azon": 21,
+    "nev": "Zalaegerszegi Termálfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 7,
+    "belepodij": 3000,
+    "varos_id": 19,
+    "nyitas_eve": 2000
+  },
+  {
+    "azon": 22,
+    "nev": "Esztergomi Termálfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 6,
+    "belepodij": 2900,
+    "varos_id": 20,
+    "nyitas_eve": 1997
+  },
+  {
+    "azon": 23,
+    "nev": "Mosonmagyaróvári Termálfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 8,
+    "belepodij": 3300,
+    "varos_id": 21,
+    "nyitas_eve": 1986
+  },
+  {
+    "azon": 24,
+    "nev": "Cserkeszőlői Termálfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 9,
+    "belepodij": 3100,
+    "varos_id": 22,
+    "nyitas_eve": 1978
+  },
+  {
+    "azon": 25,
+    "nev": "Zsóry Fürdő Mezőkövesd",
+    "tipus": "gyógyfürdő",
+    "medencek": 7,
+    "belepodij": 3400,
+    "varos_id": 23,
+    "nyitas_eve": 1930
+  },
+  {
+    "azon": 26,
+    "nev": "Aquapark Debrecen",
+    "tipus": "élményfürdő",
+    "medencek": 8,
+    "belepodij": 4500,
+    "varos_id": 2,
+    "nyitas_eve": 2015
+  },
+  {
+    "azon": 27,
+    "nev": "Eger Termálfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 9,
+    "belepodij": 3700,
+    "varos_id": 9,
+    "nyitas_eve": 1962
+  },
+  {
+    "azon": 28,
+    "nev": "Dobogó Gyógy- és Strandfürdő Eger",
+    "tipus": "strand",
+    "medencek": 5,
+    "belepodij": 2700,
+    "varos_id": 9,
+    "nyitas_eve": 1973
+  },
+  {
+    "azon": 29,
+    "nev": "Pécs Hőközpont Fürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 6,
+    "belepodij": 3200,
+    "varos_id": 4,
+    "nyitas_eve": 2003
+  },
+  {
+    "azon": 30,
+    "nev": "Győri Termálfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 8,
+    "belepodij": 3000,
+    "varos_id": 5,
+    "nyitas_eve": 1985
+  },
+  {
+    "azon": 31,
+    "nev": "Nyíregyháza Sóstói Gyógyfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 7,
+    "belepodij": 3100,
+    "varos_id": 6,
+    "nyitas_eve": 1948
+  },
+  {
+    "azon": 32,
+    "nev": "Bugaci Termálfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 5,
+    "belepodij": 2400,
+    "varos_id": 7,
+    "nyitas_eve": 2009
+  },
+  {
+    "azon": 33,
+    "nev": "Szeged Napfényfürdő Aquapolis",
+    "tipus": "élményfürdő",
+    "medencek": 14,
+    "belepodij": 4700,
+    "varos_id": 8,
+    "nyitas_eve": 2011
+  },
+  {
+    "azon": 34,
+    "nev": "Bogácsi Gyógyfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 6,
+    "belepodij": 2900,
+    "varos_id": 24,
+    "nyitas_eve": 1968
+  },
+  {
+    "azon": 35,
+    "nev": "Kehidakustányi Gyógyfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 7,
+    "belepodij": 3600,
+    "varos_id": 25,
+    "nyitas_eve": 1998
+  },
+  {
+    "azon": 36,
+    "nev": "Aquasziget Sopron",
+    "tipus": "élményfürdő",
+    "medencek": 9,
+    "belepodij": 4000,
+    "varos_id": 17,
+    "nyitas_eve": 2007
+  },
+  {
+    "azon": 37,
+    "nev": "Velencei-tó Termálfürdő",
+    "tipus": "strand",
+    "medencek": 5,
+    "belepodij": 2600,
+    "varos_id": 16,
+    "nyitas_eve": 2004
+  },
+  {
+    "azon": 38,
+    "nev": "Miskolc Aquaworld",
+    "tipus": "élményfürdő",
+    "medencek": 10,
+    "belepodij": 4400,
+    "varos_id": 3,
+    "nyitas_eve": 2019
+  },
+  {
+    "azon": 39,
+    "nev": "Győr Aquapark",
+    "tipus": "élményfürdő",
+    "medencek": 11,
+    "belepodij": 4600,
+    "varos_id": 5,
+    "nyitas_eve": 2014
+  },
+  {
+    "azon": 40,
+    "nev": "Pécs Aquapark",
+    "tipus": "élményfürdő",
+    "medencek": 8,
+    "belepodij": 4200,
+    "varos_id": 4,
+    "nyitas_eve": 2012
+  },
+  {
+    "azon": 41,
+    "nev": "Nyíregyházi Aquarius Fürdő",
+    "tipus": "élményfürdő",
+    "medencek": 10,
+    "belepodij": 3900,
+    "varos_id": 6,
+    "nyitas_eve": 2008
+  },
+  {
+    "azon": 42,
+    "nev": "Kecskeméti Élményfürdő",
+    "tipus": "élményfürdő",
+    "medencek": 9,
+    "belepodij": 3800,
+    "varos_id": 7,
+    "nyitas_eve": 2016
+  },
+  {
+    "azon": 43,
+    "nev": "Szegedi Termálfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 5,
+    "belepodij": 2800,
+    "varos_id": 8,
+    "nyitas_eve": 1958
+  },
+  {
+    "azon": 44,
+    "nev": "Veli Bej Gyógyfürdő",
+    "tipus": "gyógyfürdő",
+    "medencek": 5,
+    "belepodij": 4200,
+    "varos_id": 1,
+    "nyitas_eve": 1574
+  },
+  {
+    "azon": 45,
+    "nev": "Királyok Fürdője",
+    "tipus": "gyógyfürdő",
+    "medencek": 4,
+    "belepodij": 3500,
+    "varos_id": 1,
+    "nyitas_eve": 1565
+  }
+]

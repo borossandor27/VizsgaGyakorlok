@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Éttermi rendelések</title>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html" target="_blank">Kezdőlap</a></li>
+            <li><a href="tetelek.html" target="_blank">Rendelési tételek</a></li>
+            <li><a href="uj.html" target="_blank">Új rendelési tétel</a></li>
+            <li><a href="modositas.html" target="_blank">Módosítás</a></li>
+        </ul>
+    </nav>
+    <h1>Új rendelési tétel rögzítése</h1>
+    <form>
+        <div>
+            <label for="asztal">Asztal</label>
+            <input type="number" id="asztal" name="asztal">
+        </div>
+        <div>
+            <label for="etel_id">Étel</label>
+            <select id="etel_id" name="etel_id"></select>
+        </div>
+        <div>
+            <label for="mennyiseg">Mennyiség</label>
+            <input type="number" id="mennyiseg" name="mennyiseg">
+        </div>
+        <div>
+            <label for="allapot">Állapot</label>
+            <input type="text" id="allapot" name="allapot">
+        </div>
+        <div>
+            <label for="idopont">Időpont</label>
+            <input type="datetime-local" id="idopont" name="idopont">
+        </div>
+        <button type="submit">Mentés</button>
+    </form>
+</body>
+</html>

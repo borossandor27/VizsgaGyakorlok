@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "nev": "Újházi tyúkhúsleves",
+    "kategoria_id": 1,
+    "datum": "2025-05-05",
+    "ar": 620,
+    "kaloria": 210
+  },
+  {
+    "id": 2,
+    "nev": "Sült csirkecomb rizi-bizivel",
+    "kategoria_id": 2,
+    "datum": "2025-05-05",
+    "ar": 1630,
+    "kaloria": 775
+  },
+  {
+    "id": 3,
+    "nev": "Túrórudi",
+    "kategoria_id": 4,
+    "datum": "2025-05-05",
+    "ar": 500,
+    "kaloria": 295
+  },
+  {
+    "id": 4,
+    "nev": "Babgulyás",
+    "kategoria_id": 1,
+    "datum": "2025-05-06",
+    "ar": 810,
+    "kaloria": 285
+  },
+  {
+    "id": 5,
+    "nev": "Mákos tészta",
+    "kategoria_id": 2,
+    "datum": "2025-05-06",
+    "ar": 1590,
+    "kaloria": 685
+  },
+  {
+    "id": 6,
+    "nev": "Alma",
+    "kategoria_id": 4,
+    "datum": "2025-05-06",
+    "ar": 460,
+    "kaloria": 205
+  },
+  {
+    "id": 7,
+    "nev": "Ponty halászlé",
+    "kategoria_id": 1,
+    "datum": "2025-05-07",
+    "ar": 770,
+    "kaloria": 360
+  },
+  {
+    "id": 8,
+    "nev": "Rakott burgonya",
+    "kategoria_id": 2,
+    "datum": "2025-05-07",
+    "ar": 1550,
+    "kaloria": 760
+  },
+  {
+    "id": 9,
+    "nev": "Szőlő",
+    "kategoria_id": 4,
+    "datum": "2025-05-07",
+    "ar": 650,
+    "kaloria": 280
+  },
+  {
+    "id": 10,
+    "nev": "Csontleves",
+    "kategoria_id": 1,
+    "datum": "2025-05-08",
+    "ar": 730,
+    "kaloria": 270
+  },
+  {
+    "id": 11,
+    "nev": "Bécsi szelet sült burgonyával",
+    "kategoria_id": 2,
+    "datum": "2025-05-08",
+    "ar": 1510,
+    "kaloria": 670
+  },
+  {
+    "id": 12,
+    "nev": "Uborkasaláta",
+    "kategoria_id": 3,
+    "datum": "2025-05-08",
+    "ar": 580,
+    "kaloria": 60
+  },
+  {
+    "id": 13,
+    "nev": "Tejszínes leves",
+    "kategoria_id": 1,
+    "datum": "2025-05-09",
+    "ar": 690,
+    "kaloria": 345
+  },
+  {
+    "id": 14,
+    "nev": "Borsófőzelék sült virslivel",
+    "kategoria_id": 2,
+    "datum": "2025-05-09",
+    "ar": 1700,
+    "kaloria": 745
+  },
+  {
+    "id": 15,
+    "nev": "Kókuszgolyó",
+    "kategoria_id": 4,
+    "datum": "2025-05-09",
+    "ar": 570,
+    "kaloria": 265
+  },
+  {
+    "id": 16,
+    "nev": "Meggyleves",
+    "kategoria_id": 1,
+    "datum": "2025-05-12",
+    "ar": 650,
+    "kaloria": 255
+  },
+  {
+    "id": 17,
+    "nev": "Töltött paprika rizzsel",
+    "kategoria_id": 2,
+    "datum": "2025-05-12",
+    "ar": 1660,
+    "kaloria": 655
+  },
+  {
+    "id": 18,
+    "nev": "Tejberizs",
+    "kategoria_id": 4,
+    "datum": "2025-05-12",
+    "ar": 530,
+    "kaloria": 340
+  },
+  {
+    "id": 19,
+    "nev": "Gombaleves",
+    "kategoria_id": 1,
+    "datum": "2025-05-13",
+    "ar": 840,
+    "kaloria": 330
+  },
+  {
+    "id": 20,
+    "nev": "Rántott hal krumplipürével",
+    "kategoria_id": 2,
+    "datum": "2025-05-13",
+    "ar": 1620,
+    "kaloria": 730
+  },
+  {
+    "id": 21,
+    "nev": "Banán",
+    "kategoria_id": 4,
+    "datum": "2025-05-13",
+    "ar": 490,
+    "kaloria": 250
+  },
+  {
+    "id": 22,
+    "nev": "Zöldségleves",
+    "kategoria_id": 1,
+    "datum": "2025-05-14",
+    "ar": 800,
+    "kaloria": 240
+  },
+  {
+    "id": 23,
+    "nev": "Csirkepaprikás galuskával",
+    "kategoria_id": 2,
+    "datum": "2025-05-14",
+    "ar": 1580,
+    "kaloria": 640
+  },
+  {
+    "id": 24,
+    "nev": "Narancs",
+    "kategoria_id": 4,
+    "datum": "2025-05-14",
+    "ar": 450,
+    "kaloria": 325
+  },
+  {
+    "id": 25,
+    "nev": "Húsleves cérnametélttel",
+    "kategoria_id": 1,
+    "datum": "2025-05-15",
+    "ar": 760,
+    "kaloria": 315
+  },
+  {
+    "id": 26,
+    "nev": "Sertéspörkölt nokedlivel",
+    "kategoria_id": 2,
+    "datum": "2025-05-15",
+    "ar": 1540,
+    "kaloria": 715
+  },
+  {
+    "id": 27,
+    "nev": "Gyümölcssaláta",
+    "kategoria_id": 4,
+    "datum": "2025-05-15",
+    "ar": 640,
+    "kaloria": 235
+  },
+  {
+    "id": 28,
+    "nev": "Paradicsomleves",
+    "kategoria_id": 1,
+    "datum": "2025-05-16",
+    "ar": 720,
+    "kaloria": 225
+  },
+  {
+    "id": 29,
+    "nev": "Lecsó tojással rizzsel",
+    "kategoria_id": 2,
+    "datum": "2025-05-16",
+    "ar": 1500,
+    "kaloria": 790
+  },
+  {
+    "id": 30,
+    "nev": "Almás rétes",
+    "kategoria_id": 4,
+    "datum": "2025-05-16",
+    "ar": 600,
+    "kaloria": 310
+  }
+]

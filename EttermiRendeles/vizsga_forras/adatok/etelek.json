@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "etel": "Somlói galuska",
+    "kategoria": "Desszertek",
+    "ar": 1290,
+    "kep": "Somlói galuska.png"
+  },
+  {
+    "id": 2,
+    "etel": "Somlói deluxe",
+    "kategoria": "Desszertek",
+    "ar": 1490,
+    "kep": "Somlói deluxe.png"
+  },
+  {
+    "id": 3,
+    "etel": "Palacsinta",
+    "kategoria": "Desszertek",
+    "ar": 890,
+    "kep": "Palacsinta.png"
+  },
+  {
+    "id": 4,
+    "etel": "Gulyásleves",
+    "kategoria": "Előételek",
+    "ar": 1890,
+    "kep": "Gulyásleves.png"
+  },
+  {
+    "id": 5,
+    "etel": "Gulyásleves extra",
+    "kategoria": "Előételek",
+    "ar": 2090,
+    "kep": "Gulyásleves extra.png"
+  },
+  {
+    "id": 6,
+    "etel": "Rántott sajt",
+    "kategoria": "Főételek",
+    "ar": 2290,
+    "kep": "Rántott sajt.png"
+  },
+  {
+    "id": 7,
+    "etel": "Rántott sajt dupla",
+    "kategoria": "Főételek",
+    "ar": 2590,
+    "kep": "Rántott sajt dupla.png"
+  },
+  {
+    "id": 8,
+    "etel": "Rántott csirke",
+    "kategoria": "Frissensült ételek",
+    "ar": 2390,
+    "kep": "Rántott csirke.png"
+  },
+  {
+    "id": 9,
+    "etel": "Sült krumpli",
+    "kategoria": "Frissensült ételek",
+    "ar": 1290,
+    "kep": "Sült krumpli.png"
+  },
+  {
+    "id": 10,
+    "etel": "Ásványvíz",
+    "kategoria": "Italok",
+    "ar": 490,
+    "kep": "Ásványvíz.png"
+  },
+  {
+    "id": 11,
+    "etel": "Szódavíz",
+    "kategoria": "Italok",
+    "ar": 390,
+    "kep": "Szódavíz.png"
+  },
+  {
+    "id": 12,
+    "etel": "Cola",
+    "kategoria": "Italok",
+    "ar": 690,
+    "kep": "Cola.png"
+  },
+  {
+    "id": 13,
+    "etel": "Narancslé",
+    "kategoria": "Italok",
+    "ar": 790,
+    "kep": "Narancslé.png"
+  },
+  {
+    "id": 14,
+    "etel": "Halászlé",
+    "kategoria": "Levesek",
+    "ar": 2490,
+    "kep": "Halászlé.png"
+  },
+  {
+    "id": 15,
+    "etel": "Cézár saláta",
+    "kategoria": "Saláták",
+    "ar": 2190,
+    "kep": "Cézár saláta.png"
+  },
+  {
+    "id": 16,
+    "etel": "Töltött paprika",
+    "kategoria": "Vega ételek",
+    "ar": 1990,
+    "kep": "Töltött paprika.png"
+  }
+]

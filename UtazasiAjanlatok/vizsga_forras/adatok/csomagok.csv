@@ -1,0 +1,19 @@
+id;nev;varos;orszag_id;indulas;ejszakak;ar;max_fo
+1;Görög nyár;Szantorini;1;2026-07-10;7;285000;30
+2;Toszkán körutazás;Firenze;2;2026-08-03;5;198000;20
+3;Barcelonai hétvége;Barcelona;3;2026-09-19;3;142000;40
+4;Dubaji fény;Dubaj;4;2026-11-14;6;520000;15
+5;Prágai városnézés;Prága;5;2026-10-04;4;118000;25
+6;Maldív álom;Malé;6;2026-06-28;10;890000;10
+7;Athéni emlékek;Athén;1;2026-05-15;4;164000;30
+8;Krétai pihenés;Heraklion;1;2026-08-21;8;312000;45
+9;Római vakáció;Róma;2;2026-04-24;4;156000;35
+10;Velencei karnevál;Velence;2;2026-02-13;3;149000;28
+11;Szicíliai kaland;Palermo;2;2026-06-12;7;265000;24
+12;Madridi séták;Madrid;3;2026-05-08;4;171000;32
+13;Mallorcai napsütés;Palma;3;2026-07-24;7;298000;50
+14;Tokiói cseresznyevirág;Tokió;7;2026-03-27;9;980000;16
+15;Kiotói templomok;Kiotó;7;2026-10-16;8;870000;14
+16;Piramisok földje;Kairó;8;2026-11-06;6;342000;26
+17;Vörös-tengeri búvárkodás;Hurghada;8;2026-09-04;7;274000;40
+18;Brnói kiruccanás;Brno;5;2026-04-10;2;69000;40

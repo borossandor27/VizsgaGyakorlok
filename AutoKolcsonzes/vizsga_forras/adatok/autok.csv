@@ -1,0 +1,8 @@
+id;rendszam;marka;modell;napi_dij;kep
+1;AA-AB-123;Volkswagen;Golf 8;18000;volkswagen.png
+2;AA-CD-456;Toyota;Corolla;22000;toyota.png
+3;AE-BC-789;Tesla;Model 3;45000;tesla.png
+4;AA-ZZ-999;Ford;Transit;25000;ford.png
+5;AE-XX-111;BMW;X5;55000;bmw.png
+6;AA-EE-222;Fiat;500e;15000;fiat.png
+7;AA-FF-333;Skoda;Octavia;19500;skoda.png

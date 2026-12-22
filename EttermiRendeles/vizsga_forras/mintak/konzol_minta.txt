@@ -1,0 +1,24 @@
+5. feladat: A beolvasott rendelési tételek száma: 43
+6. feladat: A beolvasott ételek száma: 16
+7. feladat: A fizetett tételek összértéke: 13 460 Ft
+8. feladat:
+     Italok 16
+      - Ásványvíz: 490 Ft
+      - Szódavíz: 390 Ft
+      - Cola: 690 Ft
+      - Narancslé: 790 Ft
+     Főételek 9
+      - Rántott sajt: 2 290 Ft
+      - Rántott sajt dupla: 2 590 Ft
+     Desszertek 7
+      - Somlói galuska: 1 290 Ft
+      - Somlói deluxe: 1 490 Ft
+      - Palacsinta: 890 Ft
+9. feladat: Adjon meg egy asztal számát: 5
+     Az eredmény a(z) asztal_5.txt fájlba került.
+
+A(z) asztal_5.txt fájl tartalma:
+Narancslé;1;790;fizetve
+Töltött paprika;1;1990;fizetve
+Szódavíz;1;390;folyamatban
+Halászlé;1;2490;folyamatban

@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "cim": "Blinding Lights",
+    "eloado": "The Weeknd",
+    "hossz": 200,
+    "mufaj_id": 1,
+    "kiadas_ev": 2019
+  },
+  {
+    "id": 2,
+    "cim": "Believer",
+    "eloado": "Imagine Dragons",
+    "hossz": 204,
+    "mufaj_id": 2,
+    "kiadas_ev": 2017
+  },
+  {
+    "id": 3,
+    "cim": "Shape of You",
+    "eloado": "Ed Sheeran",
+    "hossz": 233,
+    "mufaj_id": 1,
+    "kiadas_ev": 2017
+  },
+  {
+    "id": 4,
+    "cim": "Bohemian Rhapsody",
+    "eloado": "Queen",
+    "hossz": 354,
+    "mufaj_id": 2,
+    "kiadas_ev": 1975
+  },
+  {
+    "id": 5,
+    "cim": "Billie Jean",
+    "eloado": "Michael Jackson",
+    "hossz": 294,
+    "mufaj_id": 1,
+    "kiadas_ev": 1982
+  },
+  {
+    "id": 6,
+    "cim": "Smells Like Teen Spirit",
+    "eloado": "Nirvana",
+    "hossz": 301,
+    "mufaj_id": 3,
+    "kiadas_ev": 1991
+  },
+  {
+    "id": 7,
+    "cim": "Hotel California",
+    "eloado": "Eagles",
+    "hossz": 391,
+    "mufaj_id": 2,
+    "kiadas_ev": 1976
+  },
+  {
+    "id": 8,
+    "cim": "Rolling in the Deep",
+    "eloado": "Adele",
+    "hossz": 228,
+    "mufaj_id": 1,
+    "kiadas_ev": 2010
+  },
+  {
+    "id": 9,
+    "cim": "Uptown Funk",
+    "eloado": "Mark Ronson",
+    "hossz": 270,
+    "mufaj_id": 1,
+    "kiadas_ev": 2014
+  },
+  {
+    "id": 10,
+    "cim": "Radioactive",
+    "eloado": "Imagine Dragons",
+    "hossz": 187,
+    "mufaj_id": 2,
+    "kiadas_ev": 2012
+  },
+  {
+    "id": 11,
+    "cim": "Yellow",
+    "eloado": "Coldplay",
+    "hossz": 269,
+    "mufaj_id": 3,
+    "kiadas_ev": 2000
+  },
+  {
+    "id": 12,
+    "cim": "Viva la Vida",
+    "eloado": "Coldplay",
+    "hossz": 242,
+    "mufaj_id": 3,
+    "kiadas_ev": 2008
+  },
+  {
+    "id": 13,
+    "cim": "Perfect",
+    "eloado": "Ed Sheeran",
+    "hossz": 263,
+    "mufaj_id": 1,
+    "kiadas_ev": 2017
+  },
+  {
+    "id": 14,
+    "cim": "Take On Me",
+    "eloado": "a-ha",
+    "hossz": 225,
+    "mufaj_id": 1,
+    "kiadas_ev": 1985
+  },
+  {
+    "id": 15,
+    "cim": "Numb",
+    "eloado": "Linkin Park",
+    "hossz": 187,
+    "mufaj_id": 3,
+    "kiadas_ev": 2003
+  },
+  {
+    "id": 16,
+    "cim": "In the End",
+    "eloado": "Linkin Park",
+    "hossz": 216,
+    "mufaj_id": 3,
+    "kiadas_ev": 2000
+  },
+  {
+    "id": 17,
+    "cim": "Wonderwall",
+    "eloado": "Oasis",
+    "hossz": 259,
+    "mufaj_id": 3,
+    "kiadas_ev": 1995
+  },
+  {
+    "id": 18,
+    "cim": "One More Time",
+    "eloado": "Daft Punk",
+    "hossz": 320,
+    "mufaj_id": 4,
+    "kiadas_ev": 2000
+  },
+  {
+    "id": 19,
+    "cim": "Get Lucky",
+    "eloado": "Daft Punk",
+    "hossz": 369,
+    "mufaj_id": 4,
+    "kiadas_ev": 2013
+  },
+  {
+    "id": 20,
+    "cim": "Levels",
+    "eloado": "Avicii",
+    "hossz": 202,
+    "mufaj_id": 4,
+    "kiadas_ev": 2011
+  },
+  {
+    "id": 21,
+    "cim": "Another One Bites the Dust",
+    "eloado": "Queen",
+    "hossz": 215,
+    "mufaj_id": 2,
+    "kiadas_ev": 1980
+  }
+]

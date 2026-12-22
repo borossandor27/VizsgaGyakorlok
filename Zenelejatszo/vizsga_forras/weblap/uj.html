@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Zenelejátszó</title>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html" target="_blank">Kezdőlap</a></li>
+            <li><a href="zeneszamok.html" target="_blank">Zeneszámok</a></li>
+            <li><a href="uj.html" target="_blank">Új zeneszám</a></li>
+            <li><a href="modositas.html" target="_blank">Módosítás</a></li>
+        </ul>
+    </nav>
+    <h1>Új zeneszám rögzítése</h1>
+    <form>
+        <div>
+            <label for="cim">Cím</label>
+            <input type="text" id="cim" name="cim">
+        </div>
+        <div>
+            <label for="eloado">Előadó</label>
+            <input type="text" id="eloado" name="eloado">
+        </div>
+        <div>
+            <label for="hossz">Hossz (mp)</label>
+            <input type="number" id="hossz" name="hossz">
+        </div>
+        <div>
+            <label for="mufaj_id">Műfaj</label>
+            <select id="mufaj_id" name="mufaj_id"></select>
+        </div>
+        <div>
+            <label for="kiadas_ev">Kiadás éve</label>
+            <input type="number" id="kiadas_ev" name="kiadas_ev">
+        </div>
+        <button type="submit">Mentés</button>
+    </form>
+</body>
+</html>
