@@ -31,25 +31,26 @@ A gyakorlati vizsga **240 perc** időtartamú, amely során egy teljes körű we
 vizsga/
 ├── forras/        ← adatfájlok (csv, json, sql)
 ├── asztali/       ← C# vagy Java konzol + GUI projekt
+├── reszponziv/    ← statikus weboldal (HTML, CSS, JS)
 ├── backend/       ← Node.js + Express REST API
 └── frontend/      ← React + Vite alkalmazás
 ```
 
 ### 1. Konzolos asztali alkalmazásfejlesztés
 
-C# vagy Java nyelven készített konzolalkalmazás, amely adatokat olvas be (`.txt`, `.csv`, `.json` fájlból vagy adatbázisból), és programozási tételek alkalmazásával végez rajtuk műveleteket: keresés, szűrés, rendezés, összesítés.
+C# vagy Java nyelven készített konzolalkalmazás, amely adatokat olvas be (`.txt`, `.csv`, `.json` fájlból vagy adatbázisból), és programozási tételek alkalmazásával végez rajtuk műveleteket: keresés, szűrés, rendezés, összesítés, ...
 
-### 2. Grafikus asztali alkalmazásfejlesztés
+### 2. Grafikus felületű asztali alkalmazásfejlesztés
 
-C# (WinForms vagy WPF) vagy Java (Swing/JavaFX) alapú ablakos alkalmazás, amely adatokat jelenít meg és kezel. Az adatforrás lehet fájl vagy adatbázis, a felületnek felhasználóbarátnak és áttekinthetőnek kell lennie.
+C# (WinForms vagy WPF) alapú ablakos alkalmazás, amely adatokat jelenít meg és kezel. Az adatforrás lehet fájl vagy adatbázis, a felületnek felhasználóbarátnak és áttekinthetőnek kell lennie.
 
 ### 3. Reszponzív weboldal
 
-HTML5, CSS3 és JavaScript alapú, több lapból álló weboldal. Reszponzív viselkedés eléréséhez használható Bootstrap, Tailwind CSS, Flexbox vagy CSS Grid. Kötelező elemek:
+HTML5, CSS3 és JavaScript alapú, több lapból álló weboldal. Reszponzív viselkedés eléréséhez használható Bootstrap, Tailwind CSS vagy bármely tanult CSS keretrendszer. Kötelező elemek:
 
 - Navigációs menü
-- Figyelemfelkeltő kezdőlap (landing page) fejléc háttérképpel
-- Adatbevitelre alkalmas űrlap (validációval és visszajelzéssel)
+- Figyelemfelkeltő kezdőlap (*landing page*) fejléc háttérképpel
+- Adatbevitelre alkalmas űrlap (*validációval és visszajelzéssel*)
 
 **Navbar példa (Bootstrap 5):**
 
@@ -97,9 +98,9 @@ HTML5, CSS3 és JavaScript alapú, több lapból álló weboldal. Reszponzív vi
 
 ```css
 header {
-    background-image: url('kepek/banner.jpg');
-    background-size: cover;
-    background-position: center;
+    background-image: url('kepek/banner.jpg'); /* A kapott kép elérési útja */
+    background-size: cover; /* Átméretezi a háttérképet úgy, hogy az a teljes tárolóelemet lefedje – még akkor is, ha ehhez a képet meg kell nyújtani, vagy le kell vágni egy keveset valamelyik széléről. */
+    background-position: center; /* A háttérkép középre igazítása */
 }
 
 .overlay {
@@ -118,6 +119,7 @@ header {
 **Telepítés és projekt inicializálás:**
 
 ```bash
+mkdir -p vizsga/backend
 cd vizsga/backend
 npm init -y
 npm install express mysql2 cors
@@ -216,11 +218,12 @@ node index.js
 **Telepítés:**
 
 ```bash
+mkdir -p vizsga/frontend
 cd vizsga/frontend
-npm create vite@latest my-app -- --template react
+npm create vite@latest my-app -- --template react --no-interactive
 cd my-app
 npm install
-npm install axios react-router-dom bootstrap react-bootstrap bootstrap-icons
+npm install react-router-dom bootstrap react-bootstrap bootstrap-icons
 ```
 
 **`src/main.jsx`:**
