@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Növények listája – Gyógynövény Nyilvántartó</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Gyógynövények</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Kezdőlap</a></li>
+          <li class="nav-item"><a class="nav-link active" href="lista.html">Növények listája</a></li>
+          <li class="nav-item"><a class="nav-link" href="hozzaadas.html">Új növény</a></li>
+          <li class="nav-item"><a class="nav-link" href="kepek.html">Képek</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <div>
+        <h2>Növények listája</h2>
+        <p class="text-muted mb-0">Rekordok száma: 40</p>
+      </div>
+    </div>
+
+    <!-- Táblázat -->
+    <div class="table-responsive">
+      <table class="table table-striped table-hover">
+        <thead class="table-dark">
+          <tr>
+            <th>Azonosító</th>
+            <th>Név</th>
+            <th>Fajta (latin)</th>
+            <th>Gyűjtés éve</th>
+            <th>Hasznosítás</th>
+            <th>Lelőhely</th>
+            <th>Kép</th>
+            <th>Művelet</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>közönséges kamilla</td>
+            <td><em>Matricaria chamomilla</em></td>
+            <td>2021</td>
+            <td>gyógyászat</td>
+            <td>Pécs</td>
+            <td><a href="kepek/1.jpg">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>orvosi zsálya</td>
+            <td><em>Salvia officinalis</em></td>
+            <td>2019</td>
+            <td>gyógyászat</td>
+            <td>Sopron</td>
+            <td><a href="kepek/2.jpg">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>fodormenta</td>
+            <td><em>Mentha spicata</em></td>
+            <td>2022</td>
+            <td>élelmiszer</td>
+            <td>Szeged</td>
+            <td><a href="kepek/3.jpg">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>orvosi levendula</td>
+            <td><em>Lavandula angustifolia</em></td>
+            <td>2020</td>
+            <td>kozmetika</td>
+            <td>Keszthely</td>
+            <td><a href="kepek/4.jpg">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>közönséges orbáncfű</td>
+            <td><em>Hypericum perforatum</em></td>
+            <td>2021</td>
+            <td>gyógyászat</td>
+            <td>Miskolc</td>
+            <td><a href="kepek/5.jpg">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>fekete bodza</td>
+            <td><em>Sambucus nigra</em></td>
+            <td>2018</td>
+            <td>élelmiszer</td>
+            <td>Szombathely</td>
+            <td><a href="kepek/6.jpg">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>orvosi borágó</td>
+            <td><em>Borago officinalis</em></td>
+            <td>2022</td>
+            <td>gyógyászat</td>
+            <td>Szekszárd</td>
+            <td><a href="kepek/7.jpg">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>közönséges cickafark</td>
+            <td><em>Achillea millefolium</em></td>
+            <td>2020</td>
+            <td>gyógyászat</td>
+            <td>Eger</td>
+            <td><a href="kepek/8.jpg">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>kerti kapor</td>
+            <td><em>Anethum graveolens</em></td>
+            <td>2023</td>
+            <td>élelmiszer</td>
+            <td>Győr</td>
+            <td><a href="kepek/9.jpg">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td>orvosi citromfű</td>
+            <td><em>Melissa officinalis</em></td>
+            <td>2019</td>
+            <td>gyógyászat</td>
+            <td>Esztergom</td>
+            <td><a href="kepek/10.jpg">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>11</td>
+            <td>kerti rozmaring</td>
+            <td><em>Salvia rosmarinus</em></td>
+            <td>2021</td>
+            <td>élelmiszer</td>
+            <td>Keszthely</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>12</td>
+            <td>fehér üröm</td>
+            <td><em>Artemisia absinthium</em></td>
+            <td>2018</td>
+            <td>gyógyászat</td>
+            <td>Veszprém</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>13</td>
+            <td>közönséges kakukkfű</td>
+            <td><em>Thymus vulgaris</em></td>
+            <td>2022</td>
+            <td>élelmiszer</td>
+            <td>Pécs</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>14</td>
+            <td>orvosi mályva</td>
+            <td><em>Malva sylvestris</em></td>
+            <td>2020</td>
+            <td>gyógyászat</td>
+            <td>Kaposvár</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>15</td>
+            <td>mezei zsurló</td>
+            <td><em>Equisetum arvense</em></td>
+            <td>2019</td>
+            <td>gyógyászat</td>
+            <td>Debrecen</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>16</td>
+            <td>orvosi körömvirág</td>
+            <td><em>Calendula officinalis</em></td>
+            <td>2023</td>
+            <td>kozmetika</td>
+            <td>Sopron</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>17</td>
+            <td>nagy útifű</td>
+            <td><em>Plantago major</em></td>
+            <td>2021</td>
+            <td>gyógyászat</td>
+            <td>Miskolc</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>18</td>
+            <td>fekete nadálytő</td>
+            <td><em>Symphytum officinale</em></td>
+            <td>2020</td>
+            <td>gyógyászat</td>
+            <td>Nyíregyháza</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>19</td>
+            <td>közönséges macskagyökér</td>
+            <td><em>Valeriana officinalis</em></td>
+            <td>2022</td>
+            <td>gyógyászat</td>
+            <td>Győr</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>20</td>
+            <td>orvosi ánizs</td>
+            <td><em>Pimpinella anisum</em></td>
+            <td>2018</td>
+            <td>élelmiszer</td>
+            <td>Eger</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>21</td>
+            <td>kerti zsálya</td>
+            <td><em>Salvia officinalis</em></td>
+            <td>2023</td>
+            <td>kozmetika</td>
+            <td>Szombathely</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>22</td>
+            <td>hegyi árnika</td>
+            <td><em>Arnica montana</em></td>
+            <td>2021</td>
+            <td>gyógyászat</td>
+            <td>Aggtelek</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>23</td>
+            <td>fehér mályva</td>
+            <td><em>Althaea officinalis</em></td>
+            <td>2019</td>
+            <td>gyógyászat</td>
+            <td>Debrecen</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>24</td>
+            <td>közönséges galaj</td>
+            <td><em>Galium aparine</em></td>
+            <td>2020</td>
+            <td>gyógyászat</td>
+            <td>Esztergom</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>25</td>
+            <td>orvosi gólyaorr</td>
+            <td><em>Geranium robertianum</em></td>
+            <td>2022</td>
+            <td>gyógyászat</td>
+            <td>Veszprém</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>26</td>
+            <td>kerti kakukkfű</td>
+            <td><em>Thymus vulgaris</em></td>
+            <td>2023</td>
+            <td>élelmiszer</td>
+            <td>Szekszárd</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>27</td>
+            <td>orvosi párlófű</td>
+            <td><em>Agrimonia eupatoria</em></td>
+            <td>2018</td>
+            <td>gyógyászat</td>
+            <td>Pécs</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>28</td>
+            <td>közönséges lizinka</td>
+            <td><em>Lysimachia vulgaris</em></td>
+            <td>2021</td>
+            <td>gyógyászat</td>
+            <td>Kaposvár</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>29</td>
+            <td>erdei mályva</td>
+            <td><em>Malva neglecta</em></td>
+            <td>2022</td>
+            <td>gyógyászat</td>
+            <td>Sopron</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>30</td>
+            <td>orvosi katáng</td>
+            <td><em>Cichorium intybus</em></td>
+            <td>2020</td>
+            <td>élelmiszer</td>
+            <td>Miskolc</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>31</td>
+            <td>kerti borkóró</td>
+            <td><em>Tanacetum vulgare</em></td>
+            <td>2019</td>
+            <td>gyógyászat</td>
+            <td>Keszthely</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>32</td>
+            <td>mezei árvácska</td>
+            <td><em>Viola tricolor</em></td>
+            <td>2023</td>
+            <td>kozmetika</td>
+            <td>Szeged</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>33</td>
+            <td>orvosi nadragulya</td>
+            <td><em>Atropa belladonna</em></td>
+            <td>2021</td>
+            <td>gyógyászat</td>
+            <td>Eger</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>34</td>
+            <td>közönséges páfrány</td>
+            <td><em>Dryopteris filix-mas</em></td>
+            <td>2022</td>
+            <td>gyógyászat</td>
+            <td>Szombathely</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>35</td>
+            <td>kerti majoranna</td>
+            <td><em>Origanum majorana</em></td>
+            <td>2020</td>
+            <td>élelmiszer</td>
+            <td>Győr</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>36</td>
+            <td>fehér here</td>
+            <td><em>Trifolium repens</em></td>
+            <td>2018</td>
+            <td>gyógyászat</td>
+            <td>Debrecen</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>37</td>
+            <td>orvosi csucsor</td>
+            <td><em>Solanum dulcamara</em></td>
+            <td>2023</td>
+            <td>gyógyászat</td>
+            <td>Nyíregyháza</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>38</td>
+            <td>mezei kökörcsin</td>
+            <td><em>Pulsatilla pratensis</em></td>
+            <td>2021</td>
+            <td>kozmetika</td>
+            <td>Aggtelek</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>39</td>
+            <td>kerti tárkony</td>
+            <td><em>Artemisia dracunculus</em></td>
+            <td>2019</td>
+            <td>élelmiszer</td>
+            <td>Veszprém</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>40</td>
+            <td>közönséges ibolya</td>
+            <td><em>Viola odorata</em></td>
+            <td>2022</td>
+            <td>kozmetika</td>
+            <td>Pécs</td>
+            <td>Nincs kép</td>
+            <td><button type="button" class="btn btn-danger btn-sm">Törlés</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <small>Gyógynövény Nyilvántartó Rendszer &copy; 2026</small>
+  </footer>
+
+</body>
+
+</html>

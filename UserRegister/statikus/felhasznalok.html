@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Felhasználók listája – Felhasználó-nyilvántartás</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Felhasználó-nyilvántartás</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="felhasznalok.html">Felhasználók</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új felhasználó</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h2 text-center mb-4">Felhasználók listája</h1>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle bg-white">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Azonosító</th>
+                        <th scope="col">Név</th>
+                        <th scope="col">E-mail-cím</th>
+                        <th scope="col">Született</th>
+                        <th scope="col">Város</th>
+                        <th scope="col">Művelet</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Kovács János</td>
+                        <td><a href="mailto:janos.kovacs@email.hu">janos.kovacs@email.hu</a></td>
+                        <td>1985-05-12</td>
+                        <td>Budapest</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Nagy Erzsébet</td>
+                        <td><a href="mailto:erzsi.nagy@webmail.hu">erzsi.nagy@webmail.hu</a></td>
+                        <td>1992-03-24</td>
+                        <td>Debrecen</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Tóth Gábor</td>
+                        <td><a href="mailto:gabor.toth@provider.com">gabor.toth@provider.com</a></td>
+                        <td>1978-11-02</td>
+                        <td>Budapest</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Kiss Dóra</td>
+                        <td><a href="mailto:dora.kiss@freemail.hu">dora.kiss@freemail.hu</a></td>
+                        <td>1995-07-15</td>
+                        <td>Szeged</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Molnár Péter</td>
+                        <td><a href="mailto:peter.molnar@ceg.hu">peter.molnar@ceg.hu</a></td>
+                        <td>1988-01-30</td>
+                        <td>Pécs</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Szabó Anna</td>
+                        <td><a href="mailto:anna.szabo@teszt.hu">anna.szabo@teszt.hu</a></td>
+                        <td>2000-09-10</td>
+                        <td>Budapest</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Farkas Balázs</td>
+                        <td><a href="mailto:balazs.farkas@email.hu">balazs.farkas@email.hu</a></td>
+                        <td>1982-06-21</td>
+                        <td>Győr</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Horváth Katalin</td>
+                        <td><a href="mailto:kati.horvath@iroda.hu">kati.horvath@iroda.hu</a></td>
+                        <td>1991-12-05</td>
+                        <td>Debrecen</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Varga László</td>
+                        <td><a href="mailto:laszlo.varga@tarsasag.hu">laszlo.varga@tarsasag.hu</a></td>
+                        <td>1975-04-18</td>
+                        <td>Miskolc</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Mészáros Eszter</td>
+                        <td><a href="mailto:eszter.meszaros@webmail.hu">eszter.meszaros@webmail.hu</a></td>
+                        <td>1998-08-27</td>
+                        <td>Budapest</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Simon Tamás</td>
+                        <td><a href="mailto:tamas.simon@email.hu">tamas.simon@email.hu</a></td>
+                        <td>1989-02-11</td>
+                        <td>Szeged</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Bakos Zsófia</td>
+                        <td><a href="mailto:zsofia.bakos@freemail.hu">zsofia.bakos@freemail.hu</a></td>
+                        <td>1994-10-03</td>
+                        <td>Debrecen</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Balogh Miklós</td>
+                        <td><a href="mailto:miklos.balogh@domain.hu">miklos.balogh@domain.hu</a></td>
+                        <td>1981-05-20</td>
+                        <td>Budapest</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Kelemen Rita</td>
+                        <td><a href="mailto:rita.kelemen@teszt.hu">rita.kelemen@teszt.hu</a></td>
+                        <td>1990-03-14</td>
+                        <td>Pécs</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Papp Attila</td>
+                        <td><a href="mailto:attila.papp@provider.hu">attila.papp@provider.hu</a></td>
+                        <td>1972-11-28</td>
+                        <td>Debrecen</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>Fekete Zoltán</td>
+                        <td><a href="mailto:zoltan.fekete@email.hu">zoltan.fekete@email.hu</a></td>
+                        <td>1986-07-07</td>
+                        <td>Budapest</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Szalai Júlia</td>
+                        <td><a href="mailto:julia.szalai@webmail.hu">julia.szalai@webmail.hu</a></td>
+                        <td>1997-01-22</td>
+                        <td>Győr</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Takács Gergő</td>
+                        <td><a href="mailto:gergo.takacs@ceg.hu">gergo.takacs@ceg.hu</a></td>
+                        <td>1984-09-30</td>
+                        <td>Szeged</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Juhász Emese</td>
+                        <td><a href="mailto:emese.juhasz@iroda.hu">emese.juhasz@iroda.hu</a></td>
+                        <td>1993-06-16</td>
+                        <td>Budapest</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>Németh András</td>
+                        <td><a href="mailto:andras.nemeth@tarsasag.hu">andras.nemeth@tarsasag.hu</a></td>
+                        <td>1980-12-12</td>
+                        <td>Miskolc</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

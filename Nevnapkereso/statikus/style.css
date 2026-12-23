@@ -1,0 +1,31 @@
+body {
+    background-color: #f6f7f9;
+}
+
+.navbar-nav .nav-link.active {
+    color: rgb(13, 110, 253);
+    font-weight: bold;
+}
+
+/* Alapértelmezés: álló tájolás, keskeny képernyő – kis margó, nagyobb betű */
+.tartalom {
+    margin-top: 12px;
+    margin-bottom: 12px;
+    font-size: 1.15rem;
+}
+
+/* Széles képernyő – nagyobb margók */
+@media (min-width: 768px) and (orientation: landscape) {
+    .tartalom {
+        margin-top: 48px;
+        margin-bottom: 48px;
+        padding-left: 48px;
+        padding-right: 48px;
+        font-size: 1rem;
+    }
+
+    .napok {
+        display: block;
+        columns: 3;
+    }
+}

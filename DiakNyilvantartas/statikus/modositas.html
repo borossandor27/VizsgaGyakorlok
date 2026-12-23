@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Érdemjegy módosítása – Diáknyilvántartás</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Diáknyilvántartás</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="jegyek.html">Érdemjegyek</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új érdemjegy</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center mb-4">Érdemjegy módosítása</h1>
+        <form class="card p-4 shadow-sm" action="jegyek.html">
+            <div class="mb-3">
+                    <label for="azonosito" class="form-label">Érdemjegy</label>
+                    <select class="form-select" id="azonosito" name="azonosito" required>
+                        <option value="">Válasszon!</option>
+                        <option value="1">1 – Balogh Ádám, Matematika (5)</option>
+                        <option value="2">2 – Balogh Ádám, Matematika (4)</option>
+                        <option value="3">3 – Balogh Ádám, Történelem (3)</option>
+                        <option value="4">4 – Csonka Beáta, Fizika (2)</option>
+                        <option value="5">5 – Csonka Beáta, Informatika (5)</option>
+                        <option value="6">6 – Dudás Csilla, Magyar nyelv (4)</option>
+                        <option value="7">7 – Nagy Kevin, Matematika (3)</option>
+                        <option value="8">8 – Nagy Kevin, Angol (5)</option>
+                        <option value="9">9 – Barna Vivien, Földrajz (4)</option>
+                        <option value="10">10 – Sándor Olivér, Matematika (5)</option>
+                        <option value="11">11 – Oláh Laura, Fizika (1)</option>
+                        <option value="12">12 – Kelemen Hanna, Informatika (4)</option>
+                        <option value="13">13 – Mészáros Janka, Matematika (5)</option>
+                        <option value="14">14 – Pál Márk, Testnevelés (1)</option>
+                        <option value="15">15 – Balogh Ádám, Biológia (2)</option>
+                        <option value="16">16 – Juhász Gergő, Matematika (3)</option>
+                        <option value="17">17 – Veres Szonja, Angol (4)</option>
+                        <option value="18">18 – Zsigmond Tibor, Testnevelés (4)</option>
+                        <option value="19">19 – Lakatos Imre, Matematika (5)</option>
+                        <option value="20">20 – Barna Vivien, Matematika (1)</option>
+                        <option value="21">21 – Lakatos Imre, Földrajz (2)</option>
+                        <option value="22">22 – Varga Roland, Kémia (2)</option>
+                        <option value="23">23 – Sándor Olivér, Fizika (3)</option>
+                        <option value="24">24 – Dudás Csilla, Biológia (4)</option>
+                        <option value="25">25 – Veres Szonja, Kémia (1)</option>
+                        <option value="26">26 – Fekete Dávid, Magyar nyelv (3)</option>
+                        <option value="27">27 – Takács Petra, Biológia (2)</option>
+                        <option value="28">28 – Varga Roland, Biológia (1)</option>
+                        <option value="29">29 – Oláh Laura, Biológia (1)</option>
+                        <option value="30">30 – Rácz Nóra, Testnevelés (2)</option>
+                        <option value="31">31 – Varga Roland, Biológia (2)</option>
+                        <option value="32">32 – Oláh Laura, Biológia (3)</option>
+                        <option value="33">33 – Rácz Nóra, Magyar nyelv (1)</option>
+                        <option value="34">34 – Oláh Laura, Kémia (1)</option>
+                        <option value="35">35 – Rácz Nóra, Informatika (3)</option>
+                        <option value="36">36 – Sándor Olivér, Magyar nyelv (1)</option>
+                        <option value="37">37 – Oláh Laura, Angol (1)</option>
+                        <option value="38">38 – Pál Márk, Kémia (1)</option>
+                        <option value="39">39 – Oláh Laura, Magyar nyelv (3)</option>
+                        <option value="40">40 – Rácz Nóra, Testnevelés (3)</option>
+                        <option value="41">41 – Sándor Olivér, Testnevelés (3)</option>
+                        <option value="42">42 – Takács Petra, Magyar nyelv (3)</option>
+                        <option value="43">43 – Pál Márk, Magyar nyelv (2)</option>
+                        <option value="44">44 – Oláh Laura, Angol (2)</option>
+                        <option value="45">45 – Nagy Kevin, Informatika (3)</option>
+                        <option value="46">46 – Rácz Nóra, Kémia (1)</option>
+                        <option value="47">47 – Varga Roland, Angol (1)</option>
+                        <option value="48">48 – Nagy Kevin, Angol (1)</option>
+                        <option value="49">49 – Veres Szonja, Angol (2)</option>
+                        <option value="50">50 – Varga Roland, Magyar nyelv (3)</option>
+                        <option value="51">51 – Varga Roland, Testnevelés (3)</option>
+                        <option value="52">52 – Sándor Olivér, Informatika (3)</option>
+                        <option value="53">53 – Veres Szonja, Testnevelés (2)</option>
+                        <option value="54">54 – Veres Szonja, Informatika (1)</option>
+                        <option value="55">55 – Varga Roland, Biológia (1)</option>
+                        <option value="56">56 – Nagy Kevin, Magyar nyelv (1)</option>
+                        <option value="57">57 – Oláh Laura, Informatika (2)</option>
+                        <option value="58">58 – Rácz Nóra, Magyar nyelv (3)</option>
+                        <option value="59">59 – Sándor Olivér, Biológia (1)</option>
+                        <option value="60">60 – Pál Márk, Biológia (3)</option>
+                        <option value="61">61 – Nagy Kevin, Biológia (3)</option>
+                        <option value="62">62 – Takács Petra, Biológia (2)</option>
+                    </select>
+            </div>
+            <div class="mb-3">
+                    <label for="erdemjegy" class="form-label">Javított érdemjegy</label>
+                    <input type="number" class="form-control" id="erdemjegy" name="erdemjegy" min="0" required>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-tema px-5">Módosítás</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Szobrok nyilvántartása – Kezdőlap</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="szobrok.css">
+</head>
+
+<body>
+
+  <!-- ── Navigáció ── -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">🗿 Szobrok</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Kezdőlap</a></li>
+          <li class="nav-item"><a class="nav-link" href="szobrok-lista.html">Szobrok listája</a></li>
+          <li class="nav-item"><a class="nav-link" href="kep-hozzaadas.html">Kép hozzáadása</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Főtartalom ── -->
+  <main class="container">
+
+    <!-- Hero szekció -->
+    <section class="start">
+      <div class="start-tartalom">
+        <h1>Szobrok nyilvántartása</h1>
+        <p>Köztéri szobrok és alkotóik adatai egy helyen.</p>
+      </div>
+    </section>
+
+    <!-- Funkció kártyák -->
+    <div class="row g-4">
+      <div class="col-12 col-md-4">
+        <div class="funkcio-kartya">
+          <div>
+            <h5>Szobrok listája</h5>
+            <p>A szobrok adatai táblázatban.</p>
+          </div>
+          <a href="szobrok-lista.html" class="btn btn-primary mt-3">Megnyitás</a>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="funkcio-kartya">
+          <div>
+            <h5>Kép hozzárendelése meglévő szoborhoz</h5>
+            <p>Szobor kiválasztása és képének megadása.</p>
+          </div>
+          <a href="kep-hozzaadas.html" class="btn btn-primary mt-3">Megnyitás</a>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="funkcio-kartya">
+          <div>
+            <h5>Alkotó és művei</h5>
+            <p>Az alkotók legördülő listája.</p>
+          </div>
+          <div class="mt-3">
+            <label for="alkotoSelect" class="form-label mb-1 small fw-semibold">-- Válasszon alkotót --</label>
+            <select id="alkotoSelect" class="form-select alkoto-select mb-2">
+              <option value="">-- Válasszon alkotót --</option>
+              <option value="1">Kurucz Imre</option>
+              <option value="2">Farkas Aladár</option>
+              <option value="4">Lakatos Pál Sándor</option>
+              <option value="5">Kocsis András Sándor</option>
+              <option value="7">Vadász György</option>
+              <option value="15">Kalmár Katalin</option>
+              <option value="41">Herczeg Klára</option>
+              <option value="45">Fáskerti Zsófia</option>
+              <option value="51">B. Szabó Edit</option>
+              <option value="52">Bolgár Judit</option>
+              <option value="5000">Tesztelő Tanuló</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    &copy; 2026 Szobrok nyilvántartása
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

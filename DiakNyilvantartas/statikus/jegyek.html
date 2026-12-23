@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Érdemjegyek listája – Diáknyilvántartás</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Diáknyilvántartás</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="jegyek.html">Érdemjegyek</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új érdemjegy</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h2 text-center mb-4">Érdemjegyek listája</h1>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle bg-white">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Azonosító</th>
+                        <th scope="col">Diák neve</th>
+                        <th scope="col">Osztály</th>
+                        <th scope="col">Tantárgy</th>
+                        <th scope="col">Tanár</th>
+                        <th scope="col">Érdemjegy</th>
+                        <th scope="col">Dátum</th>
+                        <th scope="col">Művelet</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Balogh Ádám</td>
+                        <td>10.A</td>
+                        <td>Matematika</td>
+                        <td>Horgas Csaba</td>
+                        <td>5</td>
+                        <td>2024-02-01</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Balogh Ádám</td>
+                        <td>10.A</td>
+                        <td>Matematika</td>
+                        <td>Horgas Csaba</td>
+                        <td>4</td>
+                        <td>2024-02-15</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Balogh Ádám</td>
+                        <td>10.A</td>
+                        <td>Történelem</td>
+                        <td>Vass Edit</td>
+                        <td>3</td>
+                        <td>2024-02-10</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Csonka Beáta</td>
+                        <td>10.A</td>
+                        <td>Fizika</td>
+                        <td>Horgas Csaba</td>
+                        <td>2</td>
+                        <td>2024-02-05</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Csonka Beáta</td>
+                        <td>10.A</td>
+                        <td>Informatika</td>
+                        <td>Szabó László</td>
+                        <td>5</td>
+                        <td>2024-02-20</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Dudás Csilla</td>
+                        <td>10.A</td>
+                        <td>Magyar nyelv</td>
+                        <td>Vass Edit</td>
+                        <td>4</td>
+                        <td>2024-02-11</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Nagy Kevin</td>
+                        <td>11.B</td>
+                        <td>Matematika</td>
+                        <td>Horgas Csaba</td>
+                        <td>3</td>
+                        <td>2024-02-01</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Nagy Kevin</td>
+                        <td>11.B</td>
+                        <td>Angol</td>
+                        <td>Molnár Krisztina</td>
+                        <td>5</td>
+                        <td>2024-02-08</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Barna Vivien</td>
+                        <td>11.B</td>
+                        <td>Földrajz</td>
+                        <td>Papp Tamás</td>
+                        <td>4</td>
+                        <td>2024-02-12</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Sándor Olivér</td>
+                        <td>11.B</td>
+                        <td>Matematika</td>
+                        <td>Horgas Csaba</td>
+                        <td>5</td>
+                        <td>2024-04-26</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>11</td>
+                        <td>Oláh Laura</td>
+                        <td>11.B</td>
+                        <td>Fizika</td>
+                        <td>Horgas Csaba</td>
+                        <td>1</td>
+                        <td>2024-04-23</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Kelemen Hanna</td>
+                        <td>10.A</td>
+                        <td>Informatika</td>
+                        <td>Szabó László</td>
+                        <td>4</td>
+                        <td>2024-02-12</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Mészáros Janka</td>
+                        <td>10.A</td>
+                        <td>Matematika</td>
+                        <td>Horgas Csaba</td>
+                        <td>5</td>
+                        <td>2024-03-03</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>14</td>
+                        <td>Pál Márk</td>
+                        <td>11.B</td>
+                        <td>Testnevelés</td>
+                        <td>Kovács Gábor</td>
+                        <td>1</td>
+                        <td>2024-03-31</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Balogh Ádám</td>
+                        <td>10.A</td>
+                        <td>Biológia</td>
+                        <td>Németh Ilona</td>
+                        <td>2</td>
+                        <td>2024-02-26</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>Juhász Gergő</td>
+                        <td>10.A</td>
+                        <td>Matematika</td>
+                        <td>Horgas Csaba</td>
+                        <td>3</td>
+                        <td>2024-05-10</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Veres Szonja</td>
+                        <td>11.B</td>
+                        <td>Angol</td>
+                        <td>Molnár Krisztina</td>
+                        <td>4</td>
+                        <td>2024-02-02</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Zsigmond Tibor</td>
+                        <td>11.B</td>
+                        <td>Testnevelés</td>
+                        <td>Kovács Gábor</td>
+                        <td>4</td>
+                        <td>2024-02-27</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Lakatos Imre</td>
+                        <td>10.A</td>
+                        <td>Matematika</td>
+                        <td>Horgas Csaba</td>
+                        <td>5</td>
+                        <td>2024-03-11</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>20</td>
+                        <td>Barna Vivien</td>
+                        <td>11.B</td>
+                        <td>Matematika</td>
+                        <td>Horgas Csaba</td>
+                        <td>1</td>
+                        <td>2024-02-13</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td>Lakatos Imre</td>
+                        <td>10.A</td>
+                        <td>Földrajz</td>
+                        <td>Papp Tamás</td>
+                        <td>2</td>
+                        <td>2024-04-03</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td>Varga Roland</td>
+                        <td>11.B</td>
+                        <td>Kémia</td>
+                        <td>Németh Ilona</td>
+                        <td>2</td>
+                        <td>2024-02-21</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>23</td>
+                        <td>Sándor Olivér</td>
+                        <td>11.B</td>
+                        <td>Fizika</td>
+                        <td>Horgas Csaba</td>
+                        <td>3</td>
+                        <td>2024-04-20</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>24</td>
+                        <td>Dudás Csilla</td>
+                        <td>10.A</td>
+                        <td>Biológia</td>
+                        <td>Németh Ilona</td>
+                        <td>4</td>
+                        <td>2024-04-10</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>25</td>
+                        <td>Veres Szonja</td>
+                        <td>11.B</td>
+                        <td>Kémia</td>
+                        <td>Németh Ilona</td>
+                        <td>1</td>
+                        <td>2024-02-15</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>26</td>
+                        <td>Fekete Dávid</td>
+                        <td>10.A</td>
+                        <td>Magyar nyelv</td>
+                        <td>Vass Edit</td>
+                        <td>3</td>
+                        <td>2024-03-09</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>27</td>
+                        <td>Takács Petra</td>
+                        <td>11.B</td>
+                        <td>Biológia</td>
+                        <td>Németh Ilona</td>
+                        <td>2</td>
+                        <td>2024-04-07</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>28</td>
+                        <td>Varga Roland</td>
+                        <td>11.B</td>
+                        <td>Biológia</td>
+                        <td>Németh Ilona</td>
+                        <td>1</td>
+                        <td>2024-05-09</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>29</td>
+                        <td>Oláh Laura</td>
+                        <td>11.B</td>
+                        <td>Biológia</td>
+                        <td>Németh Ilona</td>
+                        <td>1</td>
+                        <td>2024-04-29</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>30</td>
+                        <td>Rácz Nóra</td>
+                        <td>11.B</td>
+                        <td>Testnevelés</td>
+                        <td>Kovács Gábor</td>
+                        <td>2</td>
+                        <td>2024-04-08</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>31</td>
+                        <td>Varga Roland</td>
+                        <td>11.B</td>
+                        <td>Biológia</td>
+                        <td>Németh Ilona</td>
+                        <td>2</td>
+                        <td>2024-04-30</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>32</td>
+                        <td>Oláh Laura</td>
+                        <td>11.B</td>
+                        <td>Biológia</td>
+                        <td>Németh Ilona</td>
+                        <td>3</td>
+                        <td>2024-04-29</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>33</td>
+                        <td>Rácz Nóra</td>
+                        <td>11.B</td>
+                        <td>Magyar nyelv</td>
+                        <td>Vass Edit</td>
+                        <td>1</td>
+                        <td>2024-02-09</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>34</td>
+                        <td>Oláh Laura</td>
+                        <td>11.B</td>
+                        <td>Kémia</td>
+                        <td>Németh Ilona</td>
+                        <td>1</td>
+                        <td>2024-04-24</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>35</td>
+                        <td>Rácz Nóra</td>
+                        <td>11.B</td>
+                        <td>Informatika</td>
+                        <td>Szabó László</td>
+                        <td>3</td>
+                        <td>2024-05-07</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>36</td>
+                        <td>Sándor Olivér</td>
+                        <td>11.B</td>
+                        <td>Magyar nyelv</td>
+                        <td>Vass Edit</td>
+                        <td>1</td>
+                        <td>2024-03-10</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>37</td>
+                        <td>Oláh Laura</td>
+                        <td>11.B</td>
+                        <td>Angol</td>
+                        <td>Molnár Krisztina</td>
+                        <td>1</td>
+                        <td>2024-04-27</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>38</td>
+                        <td>Pál Márk</td>
+                        <td>11.B</td>
+                        <td>Kémia</td>
+                        <td>Németh Ilona</td>
+                        <td>1</td>
+                        <td>2024-03-08</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>39</td>
+                        <td>Oláh Laura</td>
+                        <td>11.B</td>
+                        <td>Magyar nyelv</td>
+                        <td>Vass Edit</td>
+                        <td>3</td>
+                        <td>2024-02-01</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>40</td>
+                        <td>Rácz Nóra</td>
+                        <td>11.B</td>
+                        <td>Testnevelés</td>
+                        <td>Kovács Gábor</td>
+                        <td>3</td>
+                        <td>2024-02-11</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>41</td>
+                        <td>Sándor Olivér</td>
+                        <td>11.B</td>
+                        <td>Testnevelés</td>
+                        <td>Kovács Gábor</td>
+                        <td>3</td>
+                        <td>2024-04-21</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>42</td>
+                        <td>Takács Petra</td>
+                        <td>11.B</td>
+                        <td>Magyar nyelv</td>
+                        <td>Vass Edit</td>
+                        <td>3</td>
+                        <td>2024-05-01</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>43</td>
+                        <td>Pál Márk</td>
+                        <td>11.B</td>
+                        <td>Magyar nyelv</td>
+                        <td>Vass Edit</td>
+                        <td>2</td>
+                        <td>2024-02-15</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>44</td>
+                        <td>Oláh Laura</td>
+                        <td>11.B</td>
+                        <td>Angol</td>
+                        <td>Molnár Krisztina</td>
+                        <td>2</td>
+                        <td>2024-02-16</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>45</td>
+                        <td>Nagy Kevin</td>
+                        <td>11.B</td>
+                        <td>Informatika</td>
+                        <td>Szabó László</td>
+                        <td>3</td>
+                        <td>2024-02-04</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>46</td>
+                        <td>Rácz Nóra</td>
+                        <td>11.B</td>
+                        <td>Kémia</td>
+                        <td>Németh Ilona</td>
+                        <td>1</td>
+                        <td>2024-03-10</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>47</td>
+                        <td>Varga Roland</td>
+                        <td>11.B</td>
+                        <td>Angol</td>
+                        <td>Molnár Krisztina</td>
+                        <td>1</td>
+                        <td>2024-05-07</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>48</td>
+                        <td>Nagy Kevin</td>
+                        <td>11.B</td>
+                        <td>Angol</td>
+                        <td>Molnár Krisztina</td>
+                        <td>1</td>
+                        <td>2024-03-08</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>49</td>
+                        <td>Veres Szonja</td>
+                        <td>11.B</td>
+                        <td>Angol</td>
+                        <td>Molnár Krisztina</td>
+                        <td>2</td>
+                        <td>2024-03-10</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>50</td>
+                        <td>Varga Roland</td>
+                        <td>11.B</td>
+                        <td>Magyar nyelv</td>
+                        <td>Vass Edit</td>
+                        <td>3</td>
+                        <td>2024-03-08</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>51</td>
+                        <td>Varga Roland</td>
+                        <td>11.B</td>
+                        <td>Testnevelés</td>
+                        <td>Kovács Gábor</td>
+                        <td>3</td>
+                        <td>2024-05-24</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>52</td>
+                        <td>Sándor Olivér</td>
+                        <td>11.B</td>
+                        <td>Informatika</td>
+                        <td>Szabó László</td>
+                        <td>3</td>
+                        <td>2024-04-07</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>53</td>
+                        <td>Veres Szonja</td>
+                        <td>11.B</td>
+                        <td>Testnevelés</td>
+                        <td>Kovács Gábor</td>
+                        <td>2</td>
+                        <td>2024-04-26</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>54</td>
+                        <td>Veres Szonja</td>
+                        <td>11.B</td>
+                        <td>Informatika</td>
+                        <td>Szabó László</td>
+                        <td>1</td>
+                        <td>2024-05-03</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>55</td>
+                        <td>Varga Roland</td>
+                        <td>11.B</td>
+                        <td>Biológia</td>
+                        <td>Németh Ilona</td>
+                        <td>1</td>
+                        <td>2024-05-03</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>56</td>
+                        <td>Nagy Kevin</td>
+                        <td>11.B</td>
+                        <td>Magyar nyelv</td>
+                        <td>Vass Edit</td>
+                        <td>1</td>
+                        <td>2024-05-29</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>57</td>
+                        <td>Oláh Laura</td>
+                        <td>11.B</td>
+                        <td>Informatika</td>
+                        <td>Szabó László</td>
+                        <td>2</td>
+                        <td>2024-04-29</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>58</td>
+                        <td>Rácz Nóra</td>
+                        <td>11.B</td>
+                        <td>Magyar nyelv</td>
+                        <td>Vass Edit</td>
+                        <td>3</td>
+                        <td>2024-03-29</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>59</td>
+                        <td>Sándor Olivér</td>
+                        <td>11.B</td>
+                        <td>Biológia</td>
+                        <td>Németh Ilona</td>
+                        <td>1</td>
+                        <td>2024-04-18</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>60</td>
+                        <td>Pál Márk</td>
+                        <td>11.B</td>
+                        <td>Biológia</td>
+                        <td>Németh Ilona</td>
+                        <td>3</td>
+                        <td>2024-03-31</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>61</td>
+                        <td>Nagy Kevin</td>
+                        <td>11.B</td>
+                        <td>Biológia</td>
+                        <td>Németh Ilona</td>
+                        <td>3</td>
+                        <td>2024-04-22</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>62</td>
+                        <td>Takács Petra</td>
+                        <td>11.B</td>
+                        <td>Biológia</td>
+                        <td>Németh Ilona</td>
+                        <td>2</td>
+                        <td>2024-03-06</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

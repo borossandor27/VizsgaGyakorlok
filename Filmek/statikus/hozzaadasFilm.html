@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Film hozzáadása</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Klasszikus filmek</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="menu">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőoldal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="filmek.html">A filmek adatai</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="hozzaadasFilm.html">Film hozzáadása</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center">Egy új film rögzítése</h1>
+        <p class="text-center">Töltse ki az összes mezőt, majd kattintson a Feltöltés gombra!</p>
+        <form class="card p-4 shadow-sm" action="filmek.html">
+            <div class="mb-3">
+                <label for="cim" class="form-label">A film címe</label>
+                <input type="text" class="form-control" id="cim" name="cim" required>
+            </div>
+            <div class="mb-3">
+                <label for="mufaj" class="form-label">A film műfaja</label>
+                <select class="form-select" id="mufaj" name="mufaj" required>
+                    <option value="">Kérem, válasszon!</option>
+                    <option value="1">Krimi / Thriller</option>
+                    <option value="2">Kaland / Fantasy</option>
+                    <option value="3">Sci-fi / Akció</option>
+                    <option value="4">Vígjáték / Dráma</option>
+                    <option value="5">Dráma / Románc</option>
+                    <option value="6">Horror / Thriller</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label for="rendezo" class="form-label">A film rendezője</label>
+                <input type="text" class="form-control" id="rendezo" name="rendezo" required>
+            </div>
+            <div class="mb-3">
+                <label for="gyartasiEv" class="form-label">Gyártási év</label>
+                <input type="number" class="form-control" id="gyartasiEv" name="gyartasiEv" required>
+            </div>
+            <div class="mb-3">
+                <label for="orszag" class="form-label">Származási ország</label>
+                <input type="text" class="form-control" id="orszag" name="orszag" required>
+            </div>
+            <div class="mb-3">
+                <label for="szereplok" class="form-label">Szereplők</label>
+                <textarea class="form-control" id="szereplok" name="szereplok" rows="2" required></textarea>
+            </div>
+            <div class="mb-3">
+                <label for="dijak" class="form-label">Legsikeresebb díjak</label>
+                <textarea class="form-control" id="dijak" name="dijak" rows="2" required></textarea>
+            </div>
+            <div class="mb-3">
+                <label for="kepUrl" class="form-label">A filmről készült filmplakát linkje</label>
+                <input type="url" class="form-control" id="kepUrl" name="kepUrl" required>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-secondary px-5">Feltöltés</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

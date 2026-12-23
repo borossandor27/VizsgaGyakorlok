@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vetítés módosítása – Mozijegyek</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Mozijegyek</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="vetitesek.html">Vetítések</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új vetítés</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center mb-4">Vetítés módosítása</h1>
+        <form class="card p-4 shadow-sm" action="vetitesek.html">
+            <div class="mb-3">
+                    <label for="azonosito" class="form-label">Vetítés</label>
+                    <select class="form-select" id="azonosito" name="azonosito" required>
+                        <option value="">Válasszon!</option>
+                        <option value="1">Dűne: Második rész – 2026-03-06 15:00</option>
+                        <option value="2">Oppenheimer – 2026-03-06 17:30</option>
+                        <option value="3">Kung Fu Panda 4 – 2026-03-06 20:30</option>
+                        <option value="4">Fekete Párduc – 2026-03-07 15:00</option>
+                        <option value="5">Dűne: Második rész – 2026-03-07 17:30</option>
+                        <option value="6">A kis hableány – 2026-03-07 20:30</option>
+                        <option value="7">Barbie – 2026-03-08 15:00</option>
+                        <option value="8">Oppenheimer – 2026-03-08 17:30</option>
+                        <option value="9">Kung Fu Panda 4 – 2026-03-08 20:30</option>
+                        <option value="10">Dűne: Második rész – 2026-03-09 15:00</option>
+                        <option value="11">Barbie – 2026-03-09 17:30</option>
+                        <option value="12">Fekete Párduc – 2026-03-09 20:30</option>
+                        <option value="13">Dűne: Második rész – 2026-03-10 15:00</option>
+                        <option value="14">Oppenheimer – 2026-03-10 17:30</option>
+                        <option value="15">Kung Fu Panda 4 – 2026-03-10 20:30</option>
+                        <option value="16">Fekete Párduc – 2026-03-11 15:00</option>
+                        <option value="17">Dűne: Második rész – 2026-03-11 17:30</option>
+                        <option value="18">A kis hableány – 2026-03-11 20:30</option>
+                        <option value="19">Barbie – 2026-03-12 15:00</option>
+                        <option value="20">Oppenheimer – 2026-03-12 17:30</option>
+                        <option value="21">Kung Fu Panda 4 – 2026-03-12 20:30</option>
+                        <option value="22">Dűne: Második rész – 2026-03-13 15:00</option>
+                        <option value="23">Barbie – 2026-03-13 17:30</option>
+                        <option value="24">Fekete Párduc – 2026-03-13 20:30</option>
+                    </select>
+            </div>
+            <div class="mb-3">
+                    <label for="szabad" class="form-label">Szabad helyek száma</label>
+                    <input type="number" class="form-control" id="szabad" name="szabad" min="0" required>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-tema px-5">Módosítás</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

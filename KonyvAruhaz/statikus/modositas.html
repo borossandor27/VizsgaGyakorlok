@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Könyv módosítása – Könyváruház</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Könyváruház</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="konyvek.html">Könyvek</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új könyv</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center mb-4">Könyv módosítása</h1>
+        <form class="card p-4 shadow-sm" action="konyvek.html">
+            <div class="mb-3">
+                    <label for="azonosito" class="form-label">Könyv</label>
+                    <select class="form-select" id="azonosito" name="azonosito" required>
+                        <option value="">Válasszon!</option>
+                        <option value="1">J.R.R. Tolkien: A Gyűrűk Ura</option>
+                        <option value="2">George Orwell: 1984</option>
+                        <option value="3">Paulo Coelho: Az alkimista</option>
+                        <option value="4">Ernest Hemingway: Az öreg halász és a tenger</option>
+                        <option value="5">Antoine de Saint-Exupéry: A kis herceg</option>
+                        <option value="6">Jane Austen: Büszkeség és balítélet</option>
+                        <option value="7">Alexandre Dumas: A három testőr</option>
+                        <option value="8">Haruki Murakami: Kafka a tengerparton</option>
+                        <option value="9">Krasznahorkai László: Báró Wenckheim hazatér</option>
+                        <option value="10">Stephen King: 11/22/63</option>
+                        <option value="11">Aldous Huxley: Szép új világ</option>
+                        <option value="12">Ernest Hemingway: Az öreg halász és a tenger (új kiadás)</option>
+                    </select>
+            </div>
+            <div class="mb-3">
+                    <label for="ar" class="form-label">Új ár (Ft)</label>
+                    <input type="number" class="form-control" id="ar" name="ar" min="0" required>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-tema px-5">Módosítás</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

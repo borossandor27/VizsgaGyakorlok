@@ -84,7 +84,6 @@
             <label class="form-label" for="telepules_id">Település <span style="color:#991B1B">*</span></label>
             <select class="form-select" id="telepules_id">
               <option value="">Válasszon települést...</option>
-              <!-- Éles: GET /api/telepulesek tölti fel -->
               <option value="1">Villány (Villányi)</option>
               <option value="2">Eger (Egri)</option>
               <option value="3">Tokaj (Tokaj)</option>
@@ -100,7 +99,6 @@
               <option value="15">Etyek (Etyeki-Budai)</option>
               <option value="17">Mór (Móri)</option>
             </select>
-            <div class="megjegyzes">A lista API-n keresztül jön: GET /api/telepulesek</div>
           </div>
 
           <!-- képlink -->
@@ -132,7 +130,6 @@
     </div>
   </footer>
 
-  <script src="bootstrap/bootstrap.bundle.min.js"></script>
   <script>
     function uzenetMutat(szoveg, tipus) {
       const el = document.getElementById('uzenet');

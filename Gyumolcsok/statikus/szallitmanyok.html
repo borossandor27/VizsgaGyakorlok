@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Szállítmányok listája – Gyümölcsök nyilvántartása</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Gyümölcsök nyilvántartása</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="szallitmanyok.html">Szállítmányok</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új szállítmány</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h2 text-center mb-4">Szállítmányok listája</h1>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle bg-white">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Azonosító</th>
+                        <th scope="col">Gyümölcs</th>
+                        <th scope="col">Mennyiség (kg)</th>
+                        <th scope="col">Egységár (Ft)</th>
+                        <th scope="col">Érkezett</th>
+                        <th scope="col">Érték (Ft)</th>
+                        <th scope="col">Művelet</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Alma</td>
+                        <td>120</td>
+                        <td>199</td>
+                        <td>2026-01-10</td>
+                        <td>23 880</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Avokádó</td>
+                        <td>45</td>
+                        <td>799</td>
+                        <td>2026-01-12</td>
+                        <td>35 955</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Kókuszdió</td>
+                        <td>30</td>
+                        <td>999</td>
+                        <td>2026-01-15</td>
+                        <td>29 970</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Guava</td>
+                        <td>60</td>
+                        <td>649</td>
+                        <td>2026-01-18</td>
+                        <td>38 940</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Mézbogyó</td>
+                        <td>25</td>
+                        <td>899</td>
+                        <td>2026-01-20</td>
+                        <td>22 475</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Nagy szapota</td>
+                        <td>15</td>
+                        <td>1299</td>
+                        <td>2026-01-22</td>
+                        <td>19 485</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Mangó</td>
+                        <td>80</td>
+                        <td>499</td>
+                        <td>2026-01-25</td>
+                        <td>39 920</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Arany alma</td>
+                        <td>10</td>
+                        <td>1999</td>
+                        <td>2026-01-27</td>
+                        <td>19 990</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Papaya</td>
+                        <td>55</td>
+                        <td>559</td>
+                        <td>2026-01-28</td>
+                        <td>30 745</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Passiógyümölcs</td>
+                        <td>40</td>
+                        <td>699</td>
+                        <td>2026-01-30</td>
+                        <td>27 960</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Ananász</td>
+                        <td>90</td>
+                        <td>459</td>
+                        <td>2026-02-02</td>
+                        <td>41 310</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Sárkánygyümölcs</td>
+                        <td>35</td>
+                        <td>1099</td>
+                        <td>2026-02-04</td>
+                        <td>38 465</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Főzőbanán</td>
+                        <td>70</td>
+                        <td>299</td>
+                        <td>2026-02-06</td>
+                        <td>20 930</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Tüskés annóna</td>
+                        <td>20</td>
+                        <td>1399</td>
+                        <td>2026-02-08</td>
+                        <td>27 980</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Csillaggyümölcs</td>
+                        <td>50</td>
+                        <td>749</td>
+                        <td>2026-02-10</td>
+                        <td>37 450</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>Tamarind</td>
+                        <td>65</td>
+                        <td>399</td>
+                        <td>2026-02-12</td>
+                        <td>25 935</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Alma</td>
+                        <td>80</td>
+                        <td>189</td>
+                        <td>2026-02-15</td>
+                        <td>15 120</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Alma</td>
+                        <td>150</td>
+                        <td>209</td>
+                        <td>2026-03-05</td>
+                        <td>31 350</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Avokádó</td>
+                        <td>30</td>
+                        <td>829</td>
+                        <td>2026-02-18</td>
+                        <td>24 870</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>Avokádó</td>
+                        <td>60</td>
+                        <td>789</td>
+                        <td>2026-03-10</td>
+                        <td>47 340</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td>Mangó</td>
+                        <td>100</td>
+                        <td>479</td>
+                        <td>2026-02-20</td>
+                        <td>47 900</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td>Mangó</td>
+                        <td>120</td>
+                        <td>519</td>
+                        <td>2026-03-12</td>
+                        <td>62 280</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>23</td>
+                        <td>Papaya</td>
+                        <td>40</td>
+                        <td>549</td>
+                        <td>2026-02-22</td>
+                        <td>21 960</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>24</td>
+                        <td>Papaya</td>
+                        <td>70</td>
+                        <td>579</td>
+                        <td>2026-03-08</td>
+                        <td>40 530</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>25</td>
+                        <td>Ananász</td>
+                        <td>60</td>
+                        <td>449</td>
+                        <td>2026-02-25</td>
+                        <td>26 940</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>26</td>
+                        <td>Ananász</td>
+                        <td>110</td>
+                        <td>469</td>
+                        <td>2026-03-15</td>
+                        <td>51 590</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>27</td>
+                        <td>Főzőbanán</td>
+                        <td>90</td>
+                        <td>289</td>
+                        <td>2026-02-28</td>
+                        <td>26 010</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>28</td>
+                        <td>Főzőbanán</td>
+                        <td>140</td>
+                        <td>309</td>
+                        <td>2026-03-18</td>
+                        <td>43 260</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>29</td>
+                        <td>Csillaggyümölcs</td>
+                        <td>25</td>
+                        <td>769</td>
+                        <td>2026-02-27</td>
+                        <td>19 225</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>30</td>
+                        <td>Csillaggyümölcs</td>
+                        <td>40</td>
+                        <td>729</td>
+                        <td>2026-03-20</td>
+                        <td>29 160</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>31</td>
+                        <td>Tamarind</td>
+                        <td>50</td>
+                        <td>389</td>
+                        <td>2026-03-01</td>
+                        <td>19 450</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>32</td>
+                        <td>Tamarind</td>
+                        <td>90</td>
+                        <td>419</td>
+                        <td>2026-03-22</td>
+                        <td>37 710</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

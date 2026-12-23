@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Építmény módosítása – Magyarország épített örökségei</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Magyarország épített örökségei</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="epitmenyek.html">Építmények</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új építmény</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center mb-4">Építmény módosítása</h1>
+        <form class="card p-4 shadow-sm" action="epitmenyek.html">
+            <div class="mb-3">
+                    <label for="azonosito" class="form-label">Építmény</label>
+                    <select class="form-select" id="azonosito" name="azonosito" required>
+                        <option value="">Válasszon!</option>
+                        <option value="1">Egri vár – Eger</option>
+                        <option value="2">Visegrádi fellegvár – Visegrád</option>
+                        <option value="3">Budai Vár – Budapest</option>
+                        <option value="4">Sümegi vár – Sümeg</option>
+                        <option value="5">Boldogkői vár – Boldogkő Váralja</option>
+                        <option value="6">Esztergomi Bazilika – Esztergom</option>
+                        <option value="7">Pécsi székesegyház – Pécs</option>
+                        <option value="8">Pannonhalmi Főapátság – Pannonhalma</option>
+                        <option value="9">Tihany apátsági templom – Tihany</option>
+                        <option value="10">Mátyás-templom – Budapest</option>
+                        <option value="11">Diósgyőri vár – Miskolc</option>
+                        <option value="12">Szigetvári vár – Szigetvár</option>
+                        <option value="13">Kőszegi vár – Kőszeg</option>
+                        <option value="14">Sárospataki vár – Sárospatak</option>
+                        <option value="15">Füzéri vár – Füzér</option>
+                        <option value="16">Döbröntei vár – Döbrönte</option>
+                        <option value="17">Csesznek vára – Csesznek</option>
+                        <option value="18">Somló vára – Somlóvásárhely</option>
+                        <option value="19">Tatai vár – Tata</option>
+                        <option value="20">Drégely vár – Drégely Palánk</option>
+                        <option value="21">Hollókői vár – Hollókő</option>
+                        <option value="22">Nógrád vár – Nógrád</option>
+                        <option value="23">Simontornyai vár – Simontornya</option>
+                        <option value="24">Gyulai vár – Gyula</option>
+                        <option value="25">Boldva református templom – Boldva</option>
+                        <option value="26">Jáki templom – Ják</option>
+                        <option value="27">Lébényi román bazilika – Lébény</option>
+                        <option value="28">Sopronbánfalvai kolostor – Sopron</option>
+                        <option value="29">Zirc apátság – Zirc</option>
+                        <option value="30">Bátai apátság romjai – Báta</option>
+                        <option value="31">Miskolci Avas torony – Miskolc</option>
+                        <option value="32">Sopron tűztorony – Sopron</option>
+                        <option value="33">Kőszeg Jurisics tér torony – Kőszeg</option>
+                        <option value="34">Esztergomi Várhegy torony – Esztergom</option>
+                        <option value="35">Pozsonyi kapu Győr – Győr</option>
+                        <option value="36">Győri székesegyház – Győr</option>
+                        <option value="37">Székesfehérvári bazilika – Székesfehérvár</option>
+                        <option value="38">Veszprémi Gizella-kápolna – Veszprém</option>
+                        <option value="39">Ópusztaszeri emlékmű – Ópusztaszer</option>
+                        <option value="40">Kecskeméti városháza – Kecskemét</option>
+                    </select>
+            </div>
+            <div class="mb-3">
+                    <label for="magassag" class="form-label">Magasság (m)</label>
+                    <input type="number" class="form-control" id="magassag" name="magassag" min="0" required>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-tema px-5">Módosítás</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

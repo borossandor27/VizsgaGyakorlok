@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Képek kezelése</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark furdo-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Öregfürdők</a>
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Kezdőlap</a></li>
+          <li class="nav-item"><a class="nav-link" href="furdok.html">Fürdők listája</a></li>
+          <li class="nav-item"><a class="nav-link" href="hozzaadas.html">Új fürdő</a></li>
+          <li class="nav-item"><a class="nav-link active" href="kepek.html">Képek</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-4" style="max-width:640px">
+    <h2 class="mb-1">Képlink módosítása</h2>
+    <p class="text-muted mb-4">Válasszon ki egy fürdőt, adja meg az új képlinket, majd kattintson a Mentés gombra!</p>
+
+
+    <div class="mb-3">
+      <label class="form-label">Fürdő kiválasztása</label>
+      <select class="form-select" id="furdo_id">
+        <option value="">Válasszon...</option>
+        <option value="1">1 – Széchenyi Gyógyfürdő</option>
+        <option value="2">2 – Gellért Gyógyfürdő</option>
+        <option value="3">3 – Rudas Gyógyfürdő</option>
+        <option value="4">4 – Lukács Gyógyfürdő</option>
+        <option value="5">5 – Palatinus Strandfürdő</option>
+        <option value="6">6 – Dagály Strandfürdő</option>
+        <option value="7">7 – Paskál Fürdő</option>
+        <option value="8">8 – Római Strandfürdő</option>
+        <option value="9">9 – Hévízi Tófürdő</option>
+        <option value="10">10 – Aquaticum Debrecen</option>
+        <option value="11">11 – Miskolctapolcai Barlangfürdő</option>
+        <option value="12">12 – Élővíz Fürdő Miskolc</option>
+        <option value="13">13 – Hungarospa Hajdúszoboszló</option>
+        <option value="14">14 – Sárvári Gyógyfürdő</option>
+        <option value="15">15 – Bükfürdő</option>
+        <option value="16">16 – Zalakarosi Fürdő</option>
+        <option value="17">17 – Városi Termálfürdő Gyula</option>
+        <option value="18">18 – Tatai Fürdők</option>
+        <option value="19">19 – Soproni Lővérek Fürdő</option>
+        <option value="20">20 – Anna Gyógyfürdő Balatonfüred</option>
+        <option value="21">21 – Zalaegerszegi Termálfürdő</option>
+        <option value="22">22 – Esztergomi Termálfürdő</option>
+        <option value="23">23 – Mosonmagyaróvári Termálfürdő</option>
+        <option value="24">24 – Cserkeszőlői Termálfürdő</option>
+        <option value="25">25 – Zsóry Fürdő Mezőkövesd</option>
+        <option value="26">26 – Aquapark Debrecen</option>
+        <option value="27">27 – Eger Termálfürdő</option>
+        <option value="28">28 – Dobogó Gyógy- és Strandfürdő Eger</option>
+        <option value="29">29 – Pécs Hőközpont Fürdő</option>
+        <option value="30">30 – Győri Termálfürdő</option>
+        <option value="31">31 – Nyíregyháza Sóstói Gyógyfürdő</option>
+        <option value="32">32 – Bugaci Termálfürdő</option>
+        <option value="33">33 – Szeged Napfényfürdő Aquapolis</option>
+        <option value="34">34 – Bogácsi Gyógyfürdő</option>
+        <option value="35">35 – Kehidakustányi Gyógyfürdő</option>
+        <option value="36">36 – Aquasziget Sopron</option>
+        <option value="37">37 – Velencei-tó Termálfürdő</option>
+        <option value="38">38 – Miskolc Aquaworld</option>
+        <option value="39">39 – Győr Aquapark</option>
+        <option value="40">40 – Pécs Aquapark</option>
+        <option value="41">41 – Nyíregyházi Aquarius Fürdő</option>
+        <option value="42">42 – Kecskeméti Élményfürdő</option>
+        <option value="43">43 – Szegedi Termálfürdő</option>
+        <option value="44">44 – Veli Bej Gyógyfürdő</option>
+        <option value="45">45 – Királyok Fürdője</option>
+      </select>
+    </div>
+
+    <div class="mb-4">
+      <label class="form-label">Új képlink</label>
+      <input class="form-control" id="url" type="url"
+        placeholder="kepek/3.jpg vagy https://" />
+    </div>
+
+    <div class="d-flex gap-2 flex-wrap">
+      <button class="btn btn-primary">Mentés</button>
+      <a href="furdok.html" class="btn btn-outline-secondary">Lista megnyitása</a>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

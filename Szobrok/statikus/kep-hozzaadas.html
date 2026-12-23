@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kép hozzáadása – Szobrok</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="szobrok.css">
+</head>
+
+<body>
+
+  <!-- ── Navigáció ── -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">🗿 Szobrok</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Kezdőlap</a></li>
+          <li class="nav-item"><a class="nav-link" href="szobrok-lista.html">Szobrok listája</a></li>
+          <li class="nav-item"><a class="nav-link active" href="kep-hozzaadas.html">Kép hozzáadása</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="urlap-kartya mt-4">
+      <h4>Kép hozzárendelése meglévő szoborhoz</h4>
+
+      <!-- 1. Alkotó kiválasztása -->
+      <div class="mb-3">
+        <label for="alkotoSel" class="form-label">1. Alkotó kiválasztása</label>
+        <select id="alkotoSel" class="form-select">
+          <option value="">-- Válasszon szobrászt --</option>
+          <option value="1">Kurucz Imre</option>
+          <option value="2">Farkas Aladár</option>
+          <option value="4">Lakatos Pál Sándor</option>
+          <option value="5">Kocsis András Sándor</option>
+          <option value="7">Vadász György</option>
+          <option value="15">Kalmár Katalin</option>
+          <option value="41">Herczeg Klára</option>
+          <option value="45">Fáskerti Zsófia</option>
+          <option value="51">B. Szabó Edit</option>
+          <option value="52">Bolgár Judit</option>
+          <option value="5000">Tesztelő Tanuló</option>
+        </select>
+      </div>
+
+      <!-- 2. Város + 3. Konkrét szobor – egy sorban -->
+      <div class="row g-3 mb-3">
+        <div class="col-12 col-sm-6">
+          <label for="varosSel" class="form-label">2. Város kiválasztása</label>
+          <select id="varosSel" class="form-select">
+            <option value="">-- Válasszon települést --</option>
+            <option value="Bakonszeg">Bakonszeg</option>
+            <option value="Balassagyarmat">Balassagyarmat</option>
+            <option value="Balatonalmádi">Balatonalmádi</option>
+            <option value="Biharkeresztes">Biharkeresztes</option>
+            <option value="Budapest">Budapest</option>
+            <option value="Kecskemét">Kecskemét</option>
+            <option value="Keszthely">Keszthely</option>
+            <option value="Marcali">Marcali</option>
+            <option value="Mezőkovácsháza">Mezőkovácsháza</option>
+            <option value="Miskolc-Egyetemváros">Miskolc-Egyetemváros</option>
+            <option value="Mohora">Mohora</option>
+            <option value="Püspökladány">Püspökladány</option>
+            <option value="Rigyác">Rigyác</option>
+            <option value="Szedres">Szedres</option>
+            <option value="Szeged">Szeged</option>
+            <option value="Szolnok">Szolnok</option>
+            <option value="Székesfehérvár">Székesfehérvár</option>
+            <option value="Tiszaújváros">Tiszaújváros</option>
+          </select>
+        </div>
+        <div class="col-12 col-sm-6">
+          <label for="szoborSel" class="form-label">3. Konkrét szobor</label>
+          <select id="szoborSel" class="form-select">
+            <option value="">-- Válassza ki a személyt --</option>
+            <option value="30">Ho-Si-Minh (1970)</option>
+            <option value="285">Rodolfo (2011)</option>
+            <option value="307">Petőfi Sándor (1996)</option>
+            <option value="439">Bocskai István (1990)</option>
+            <option value="474">Michelberger Pál (2014)</option>
+            <option value="800">Jedlik Ányos (1968)</option>
+            <option value="950">Hardy Gyula (2004)</option>
+            <option value="1450">Horn Gyula (2013)</option>
+            <option value="1498">Beszédes József (1973)</option>
+            <option value="1635">Zorkóczy Béla (1996)</option>
+            <option value="1690">Hunyadi János (1977)</option>
+            <option value="1708">Benyovszky Móric (2009)</option>
+            <option value="1736">Vedres István (1979)</option>
+            <option value="1987">Vedres István (1975)</option>
+            <option value="2015">Michelberger Pál (2016)</option>
+            <option value="2078">Ördögh Szilveszter (2017)</option>
+            <option value="2094">Bezerédj István (1988)</option>
+            <option value="2446">Fejtő Ferenc (2008)</option>
+            <option value="2464">Vándor Sándor (1987)</option>
+            <option value="2567">Mikszáth Kálmán (1962)</option>
+            <option value="2574">Bessenyei György (1991)</option>
+            <option value="2624">Neumann János (2002)</option>
+            <option value="3100">Óvári Ferenc (2018)</option>
+            <option value="3151">Mikszáth Kálmán (1979)</option>
+            <option value="3349">Kablay Lajos (2002)</option>
+            <option value="3362">Csány László (1998)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Képfájl kiválasztása -->
+      <div>
+        <hr>
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Képfájl kiválasztása</label>
+          <input type="file" id="kepFajl" class="form-control" accept="image/*">
+        </div>
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Vagy képlink (URL) megadása</label>
+          <input type="text" id="kepUrl" class="form-control" placeholder="https://... vagy kepek/...">
+        </div>
+        <button class="btn btn-primary w-100">Feltöltés</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Szobrok nyilvántartása
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

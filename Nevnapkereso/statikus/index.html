@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Névnapkereső</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Névnapkereső</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Névnapkereső</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nevnapok.html">Névnapok listája</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container tartalom">
+        <h1>Névnapkereső</h1>
+        <p>Válasszon hónapot és napot, vagy írjon be egy keresztnevet!</p>
+        <div class="row g-4">
+            <div class="col-12 col-md-6">
+                <form class="card p-4 shadow-sm h-100" action="index.html#eredmeny">
+                    <h2 class="h4">Keresés dátum szerint</h2>
+                    <div class="mb-3">
+                        <label for="honap" class="form-label">Hónap</label>
+                        <select class="form-select" id="honap" name="honap" required>
+                            <option value="">Válasszon!</option>
+                            <option value="1">január</option>
+                            <option value="2">február</option>
+                            <option value="3">március</option>
+                            <option value="4">április</option>
+                            <option value="5">május</option>
+                            <option value="6">június</option>
+                            <option value="7">július</option>
+                            <option value="8">augusztus</option>
+                            <option value="9">szeptember</option>
+                            <option value="10">október</option>
+                            <option value="11">november</option>
+                            <option value="12">december</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="nap" class="form-label">Nap</label>
+                        <input type="number" class="form-control" id="nap" name="nap" min="1" max="31" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary mt-auto">Névnap keresése</button>
+                </form>
+            </div>
+            <div class="col-12 col-md-6">
+                <form class="card p-4 shadow-sm h-100" action="index.html#eredmeny">
+                    <h2 class="h4">Keresés név szerint</h2>
+                    <div class="mb-3">
+                        <label for="nev" class="form-label">Keresztnév</label>
+                        <input type="text" class="form-control" id="nev" name="nev" maxlength="25" placeholder="pl. Katalin" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary mt-auto">Dátum keresése</button>
+                </form>
+            </div>
+            <div class="col-12">
+                <section class="card p-4 shadow-sm" id="eredmeny">
+                    <h2 class="h4">Eredmény</h2>
+                    <p class="mb-1"><strong>Dátum:</strong> április 30.</p>
+                    <p class="mb-0"><strong>Névnapok:</strong> Katalin, Kitti</p>
+                    <p class="text-muted small mb-0 mt-3">Mintaeredmény: az oldal nem kapcsolódik adatbázishoz.</p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

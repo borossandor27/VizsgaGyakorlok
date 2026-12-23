@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>A filmek adatai</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Klasszikus filmek</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőoldal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="filmek.html">A filmek adatai</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="hozzaadasFilm.html">Film hozzáadása</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h2 text-center">A filmek adatai</h1>
+        <p class="text-center">„A film kora” gombbal megtudhatja, hány éves a film.</p>
+        <div class="row g-4">
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">A Keresztapa</span>
+                        <span>Krimi / Thriller</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Francis Ford Coppola</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1972</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Marlon Brando, Al Pacino, James Caan, Diane Keaton</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar - legjobb film, legjobb férfi főszereplő</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg" alt="A Keresztapa">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="A Keresztapa: 53 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Schindler listája</span>
+                        <span>Kaland / Fantasy</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Steven Spielberg</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1993</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Liam Neeson, Ben Kingsley, Ralph Fiennes</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar - legjobb film, legjobb rendező</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/en/3/38/Schindler%27s_List_movie.jpg" alt="Schindler listája">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Schindler listája: 32 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Csillagok háborúja</span>
+                        <span>Sci-fi / Akció</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> George Lucas</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1977</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Mark Hamill, Harrison Ford, Carrie Fisher</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar - legjobb vizuális effektek, legjobb vágás</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/en/8/87/StarWarsMoviePoster1977.jpg" alt="Csillagok háborúja">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Csillagok háborúja: 48 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Forrest Gump</span>
+                        <span>Vígjáték / Dráma</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Robert Zemeckis</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1994</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Tom Hanks, Robin Wright, Gary Sinise</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar - legjobb film, legjobb férfi főszereplő</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/en/6/6c/Forrest_Gump_poster.jpg" alt="Forrest Gump">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Forrest Gump: 31 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Mátrix</span>
+                        <span>Sci-fi / Akció</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Lilly Wachowski</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1999</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar - legjobb vizuális effektek, legjobb vágás</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/en/c/c1/The_Matrix_Poster.jpg" alt="Mátrix">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Mátrix: 26 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Titanic</span>
+                        <span>Dráma / Románc</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> James Cameron</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1997</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Leonardo DiCaprio, Kate Winslet, Billy Zane</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar - legjobb film, legjobb rendező</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/en/2/22/Titanic_poster.jpg" alt="Titanic">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Titanic: 28 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">A Gyűrűk Ura: A gyűrű szövetsége</span>
+                        <span>Kaland / Fantasy</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Peter Jackson</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 2001</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> Új-Zéland</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Elijah Wood, Ian McKellen, Viggo Mortensen</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar - legjobb operatőr, legjobb vizuális effektek</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/en/8/8a/The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_%282001%29.jpg" alt="A Gyűrűk Ura: A gyűrű szövetsége">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="A Gyűrűk Ura: A gyűrű szövetsége: 24 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Jurassic Park</span>
+                        <span>Sci-fi / Akció</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Steven Spielberg</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1993</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Sam Neill, Laura Dern, Jeff Goldblum</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar - legjobb vizuális effektek, legjobb hang</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/en/e/e7/Jurassic_Park_poster.jpg" alt="Jurassic Park">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Jurassic Park: 32 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Idegenek a vonaton</span>
+                        <span>Krimi / Thriller</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Alfred Hitchcock</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1951</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Farley Granger, Robert Walker, Ruth Roman</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> BAFTA-jelölés - legjobb brit film</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/commons/3/35/Strangers_on_a_Train_%281951_film_poster%29.jpg" alt="Idegenek a vonaton">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Idegenek a vonaton: 74 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Psycho</span>
+                        <span>Horror / Thriller</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Alfred Hitchcock</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1960</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Anthony Perkins, Janet Leigh, Vera Miles</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar-jelölés - legjobb rendező</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/en/a/a8/Psycho_%281960%29_trailer_shower_scene.jpg" alt="Psycho">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Psycho: 65 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Kaktusz virág</span>
+                        <span>Vígjáték / Dráma</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Gene Saks</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1969</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Walter Matthau, Ingrid Bergman, Goldie Hawn</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar - legjobb női mellékszereplő</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/en/4/49/Cactus_Flower_%281969_film%29.jpg" alt="Kaktusz virág">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Kaktusz virág: 56 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Halálos fegyver</span>
+                        <span>Krimi / Thriller</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Richard Donner</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1987</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Mel Gibson, Danny Glover, Gary Busey</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Golden Globe-jelölés</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/en/7/71/Lethal_weapon_moviep.jpg" alt="Halálos fegyver">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Halálos fegyver: 38 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Casablanca</span>
+                        <span>Dráma / Románc</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Michael Curtiz</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1942</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Humphrey Bogart, Ingrid Bergman, Paul Henreid</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar - legjobb film, legjobb rendező, legjobb adaptált forgatókönyv</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Casablanca_poster.jpg/800px-Casablanca_poster.jpg" alt="Casablanca">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Casablanca: 83 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Hová lettél, drága völgy?</span>
+                        <span>Dráma / Románc</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> John Ford</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1941</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Walter Pidgeon, Maureen O&#x27;Hara, Donald Crisp</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar - legjobb film, legjobb rendező</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/How_Green_Was_My_Valley.jpg/220px-How_Green_Was_My_Valley.jpg" alt="Hová lettél, drága völgy?">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Hová lettél, drága völgy?: 84 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Alien</span>
+                        <span>Horror / Thriller</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Ridley Scott</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1979</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> UK/USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Sigourney Weaver, Tom Skerritt, John Hurt</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar - legjobb vizuális effektek</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/en/4/4d/Alien_-_1979_film_poster.jpg" alt="Alien">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Alien: 46 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Két kezem a tied</span>
+                        <span>Vígjáték / Dráma</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Gregory La Cava</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1936</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Irene Dunne, Cary Grant</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar-jelölés - legjobb film</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/commons/a/a6/My_Man_Godfrey_%281936_film%29_poster.jpg" alt="Két kezem a tied">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Két kezem a tied: 89 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Terminátor 2</span>
+                        <span>Sci-fi / Akció</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> James Cameron</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1991</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Arnold Schwarzenegger, Linda Hamilton, Edward Furlong</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar - legjobb vizuális effektek, legjobb smink</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/en/8/85/Terminator2poster.jpg" alt="Terminátor 2">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Terminátor 2: 34 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Gyilkos vagyok</span>
+                        <span>Krimi / Thriller</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Billy Wilder</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1944</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Fred MacMurray, Barbara Stanwyck, Edward G. Robinson</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar-jelölés - legjobb film, legjobb rendező</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Double_Indemnity_film_poster.jpg/220px-Double_Indemnity_film_poster.jpg" alt="Gyilkos vagyok">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Gyilkos vagyok: 81 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Indiana Jones és az elveszett frigyláda fosztogatói</span>
+                        <span>Kaland / Fantasy</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Steven Spielberg</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1981</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Harrison Ford, Karen Allen, Paul Freeman</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Oscar - legjobb vágás, legjobb hang</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/en/thumb/7/73/Raiders_of_the_Lost_Ark.jpg/220px-Raiders_of_the_Lost_Ark.jpg" alt="Indiana Jones és az elveszett frigyláda fosztogatói">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Indiana Jones és az elveszett frigyláda fosztogatói: 44 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between">
+                        <span class="fw-bold">Singin&#x27; in the Rain</span>
+                        <span>Vígjáték / Dráma</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text mb-2"><strong>Rendező:</strong> Gene Kelly</p>
+                        <p class="card-text mb-2"><strong>Gyártási év:</strong> 1952</p>
+                        <p class="card-text mb-2"><strong>Származási ország:</strong> USA</p>
+                        <p class="card-text mb-2"><strong>Szereplők:</strong> Gene Kelly, Donald O&#x27;Connor, Debbie Reynolds</p>
+                        <p class="card-text mb-2"><strong>Legsikeresebb díjak:</strong> Golden Globe - legjobb musical film</p>
+                    </div>
+                    <img class="card-img-bottom img-fluid p-2" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Singin_in_the_Rain_poster.jpg/220px-Singin_in_the_Rain_poster.jpg" alt="Singin&#x27; in the Rain">
+                    <div class="card-footer text-center">
+                        <button type="button" class="btn btn-outline-secondary px-4" data-bs-toggle="modal" data-bs-target="#uzenet" data-szoveg="Singin&#x27; in the Rain: 73 éves">A film kora</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="uzenet" tabindex="-1" aria-labelledby="uzenetCim" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="uzenetCim">A film kora</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Bezárás"></button>
+                </div>
+                <div class="modal-body" id="uzenetSzoveg"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Az üzenetablakban a megnyomott gomb szövege jelenik meg
+        document.getElementById('uzenet').addEventListener('show.bs.modal', function (e) {
+            document.getElementById('uzenetSzoveg').textContent = e.relatedTarget.dataset.szoveg;
+        });
+    </script>
+</body>
+</html>

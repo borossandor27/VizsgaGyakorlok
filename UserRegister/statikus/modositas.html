@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Felhasználó módosítása – Felhasználó-nyilvántartás</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Felhasználó-nyilvántartás</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="felhasznalok.html">Felhasználók</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új felhasználó</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center mb-4">Felhasználó módosítása</h1>
+        <form class="card p-4 shadow-sm" action="felhasznalok.html">
+            <div class="mb-3">
+                    <label for="azonosito" class="form-label">Felhasználó</label>
+                    <select class="form-select" id="azonosito" name="azonosito" required>
+                        <option value="">Válasszon!</option>
+                        <option value="1">Kovács János (Budapest)</option>
+                        <option value="2">Nagy Erzsébet (Debrecen)</option>
+                        <option value="3">Tóth Gábor (Budapest)</option>
+                        <option value="4">Kiss Dóra (Szeged)</option>
+                        <option value="5">Molnár Péter (Pécs)</option>
+                        <option value="6">Szabó Anna (Budapest)</option>
+                        <option value="7">Farkas Balázs (Győr)</option>
+                        <option value="8">Horváth Katalin (Debrecen)</option>
+                        <option value="9">Varga László (Miskolc)</option>
+                        <option value="10">Mészáros Eszter (Budapest)</option>
+                        <option value="11">Simon Tamás (Szeged)</option>
+                        <option value="12">Bakos Zsófia (Debrecen)</option>
+                        <option value="13">Balogh Miklós (Budapest)</option>
+                        <option value="14">Kelemen Rita (Pécs)</option>
+                        <option value="15">Papp Attila (Debrecen)</option>
+                        <option value="16">Fekete Zoltán (Budapest)</option>
+                        <option value="17">Szalai Júlia (Győr)</option>
+                        <option value="18">Takács Gergő (Szeged)</option>
+                        <option value="19">Juhász Emese (Budapest)</option>
+                        <option value="20">Németh András (Miskolc)</option>
+                    </select>
+            </div>
+            <div class="mb-3">
+                    <label for="email" class="form-label">Új e-mail-cím</label>
+                    <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-tema px-5">Módosítás</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

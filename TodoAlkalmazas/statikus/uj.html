@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Új teendő – Teendők nyilvántartása (Todo)</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Teendők nyilvántartása (Todo)</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="teendok.html">Teendők</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="uj.html">Új teendő</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center mb-4">Új teendő rögzítése</h1>
+        <form class="card p-4 shadow-sm" action="teendok.html">
+            <div class="row g-3">
+                <div class="col-12 col-md-6">
+                    <label for="cim" class="form-label">Megnevezés</label>
+                    <input type="text" class="form-control" id="cim" name="cim" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="leiras" class="form-label">Leírás</label>
+                    <input type="text" class="form-control" id="leiras" name="leiras" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="idopont" class="form-label">Időpont</label>
+                    <input type="datetime-local" class="form-control" id="idopont" name="idopont" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="felhasznalo_id" class="form-label">Felelős</label>
+                    <select class="form-select" id="felhasznalo_id" name="felhasznalo_id" required>
+                        <option value="">Válasszon!</option>
+                        <option value="1">Kiss Anna</option>
+                        <option value="2">Nagy Béla</option>
+                        <option value="3">Tóth Csilla</option>
+                        <option value="4">Szabó Dániel</option>
+                        <option value="5">Varga Eszter</option>
+                        <option value="6">Horváth Ferenc</option>
+                        <option value="7">Molnár Gabriella</option>
+                        <option value="8">Kovács Imre</option>
+                        <option value="9">Balogh Júlia</option>
+                        <option value="10">Papp László</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="allapot" class="form-label">Állapot</label>
+                    <select class="form-select" id="allapot" name="allapot" required>
+                        <option value="">Válasszon!</option>
+                        <option value="nyitott">nyitott</option>
+                        <option value="kész">kész</option>
+                    </select>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-tema px-5">Mentés</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

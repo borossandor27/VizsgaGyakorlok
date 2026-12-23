@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Új kölcsönzés – Autókölcsönzés</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Autókölcsönzés</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="kolcsonzesek.html">Kölcsönzések</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="uj.html">Új kölcsönzés</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center mb-4">Új kölcsönzés rögzítése</h1>
+        <form class="card p-4 shadow-sm" action="kolcsonzesek.html">
+            <div class="row g-3">
+                <div class="col-12 col-md-6">
+                    <label for="ugyfel" class="form-label">Ügyfél</label>
+                    <input type="text" class="form-control" id="ugyfel" name="ugyfel" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="auto_id" class="form-label">Autó</label>
+                    <select class="form-select" id="auto_id" name="auto_id" required>
+                        <option value="">Válasszon!</option>
+                        <option value="1">AA-AB-123 – Volkswagen Golf 8</option>
+                        <option value="2">AA-CD-456 – Toyota Corolla</option>
+                        <option value="3">AE-BC-789 – Tesla Model 3</option>
+                        <option value="4">AA-ZZ-999 – Ford Transit</option>
+                        <option value="5">AE-XX-111 – BMW X5</option>
+                        <option value="6">AA-EE-222 – Fiat 500e</option>
+                        <option value="7">AA-FF-333 – Skoda Octavia</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="mettol" class="form-label">Kezdete</label>
+                    <input type="date" class="form-control" id="mettol" name="mettol" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="meddig" class="form-label">Vége</label>
+                    <input type="date" class="form-control" id="meddig" name="meddig" required>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-tema px-5">Mentés</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

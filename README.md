@@ -370,50 +370,52 @@ npm run dev
 ## Gyakorlófeladatok
 
 A táblázatban jelölve van, melyik feladathoz milyen megoldás érhető el:
-**🖥️ Asztali** · **📱 Reszponzív** · **⚙️ Backend** · **🌐 Frontend (React)** · **📄 Frontend statikus HTML-ben**
+**🖥️ Asztali** · **📱 Reszponzív** · **⚙️ Backend** · **🌐 Frontend (React)** · **📄 Statikus weblap**
 
-> A 📄 oszlop azt jelöli, hogy a frontend feladatnak van React nélküli, statikus HTML + JavaScript megoldása is, amely `fetch()` hívásokkal kapcsolódik a backendhez.
+> A 📄 oszlop a statikus, reszponzív weblapokat jelöli: ezek adatkapcsolat nélküli oldalak (HTML, CSS, Bootstrap), a backend elindítása nélkül, böngészőben megnyithatók. A pipa a mappára mutat, a kezdőlap az `index.html`.
+>
+> A Filmek, Fürdőhelyek, Gyógynövények és Szobrok feladathoz a `reszponziv` mappában olyan HTML + JavaScript oldalak is vannak, amelyek `fetch()` hívásokkal kapcsolódnak a backendhez.
 
 ### Alapszintű feladatok
 
 | # | Feladat | Leírás | 🖥️ | 📱 | ⚙️ | 🌐 | 📄 |
 |---|---------|--------|:---:|:---:|:---:|:---:|:---:|
-| 1 | [Gyümölcsök](./Gyumolcsok/) | Egyszerű nyilvántartó – jó első feladat a CRUD alapok gyakorlásához | ✅ | ✅ | ✅ | ✅ | |
-| 2 | [Felhasználó nyilvántartás](./UserRegister/) | Egyszerű felhasználókezelő alkalmazás | ✅ | | ✅ | ✅ | |
-| 3 | [Todo alkalmazás](./TodoAlkalmazas/) | Feladatok létrehozása, megtekintése, módosítása és törlése | ✅ | | ✅ | ✅ | |
-| 4 | [Diák nyilvántartás](./DiakNyilvantartas/) | Tanulói adatok kezelése | ✅ | ✅ | ✅ | | |
-| 5 | [Mozijegyek](./Mozijegyek/) | Mozijegy-foglalási rendszer alapjai | | ✅ | | | |
-| 6 | [Zenelejátszó](./Zenelejatszo/) | Zeneszámok listázása és kezelése | | ✅ | | | |
-| 7 | [Heti étlap](./HetiEtlap/) | Heti menü megjelenítése reszponzív weboldalon | | ✅ | | | |
-| 8 | [Kép galéria](./KepGaleria/) | Képek megjelenítése és kategorizálása | | ✅ | | | |
-| 9 | [Sportesemények](./Sportesemenyek/) | Sportrendezvények listája reszponzív weboldalon | | ✅ | | | |
-| 10 | [Utazási ajánlatok](./UtazasiAjanlatok/) | Utazási csomagok bemutatása | | ✅ | | | |
-| 11 | [Pincészet](./Pinceszet/) | Borvidékek és borok bemutatása | | ✅ | | | |
+| 1 | [Gyümölcsök](./Gyumolcsok/) | Egyszerű nyilvántartó – jó első feladat a CRUD alapok gyakorlásához | ✅ | ✅ | ✅ | ✅ | [✅](./Gyumolcsok/statikus/) |
+| 2 | [Felhasználó nyilvántartás](./UserRegister/) | Egyszerű felhasználókezelő alkalmazás | ✅ | ✅ | ✅ | ✅ | [✅](./UserRegister/statikus/) |
+| 3 | [Todo alkalmazás](./TodoAlkalmazas/) | Feladatok létrehozása, megtekintése, módosítása és törlése | ✅ | ✅ | ✅ | ✅ | [✅](./TodoAlkalmazas/statikus/) |
+| 4 | [Diák nyilvántartás](./DiakNyilvantartas/) | Tanulói adatok kezelése | ✅ | ✅ | ✅ | | [✅](./DiakNyilvantartas/statikus/) |
+| 5 | [Mozijegyek](./Mozijegyek/) | Mozijegy-foglalási rendszer alapjai | | ✅ | | | [✅](./Mozijegyek/statikus/) |
+| 6 | [Zenelejátszó](./Zenelejatszo/) | Zeneszámok listázása és kezelése | | ✅ | | | [✅](./Zenelejatszo/statikus/) |
+| 7 | [Heti étlap](./HetiEtlap/) | Heti menü megjelenítése reszponzív weboldalon | | ✅ | | | [✅](./HetiEtlap/statikus/) |
+| 8 | [Kép galéria](./KepGaleria/) | Képek megjelenítése és kategorizálása | | ✅ | | | [✅](./KepGaleria/statikus/) |
+| 9 | [Sportesemények](./Sportesemenyek/) | Sportrendezvények listája reszponzív weboldalon | | ✅ | | | [✅](./Sportesemenyek/statikus/) |
+| 10 | [Utazási ajánlatok](./UtazasiAjanlatok/) | Utazási csomagok bemutatása | | ✅ | | | [✅](./UtazasiAjanlatok/statikus/) |
+| 11 | [Pincészet](./Pinceszet/) | Borvidékek és borok bemutatása | | ✅ | | | [✅](./Pinceszet/reszponziv/) |
 
 ### Közepes nehézségű feladatok
 
 | # | Feladat | Leírás | 🖥️ | 📱 | ⚙️ | 🌐 | 📄 |
 |---|---------|--------|:---:|:---:|:---:|:---:|:---:|
-| 12 | [Öreg fák](./OregFak/) | Természetvédelmi adatbázis, asztali és reszponzív nézettel | ✅ | ✅ | | | |
-| 13 | [Gyógynövények](./Gyogynovenyek/) | Gyógynövény-nyilvántartó asztali alkalmazással és backenddel | ✅ | ✅ | ✅ | | ✅ |
-| 14 | [Filmek](./Filmek/) | Filmadatbázis webes felülettel | | ✅ | ✅ | | ✅ |
-| 15 | [Építmények](./Epitmenyek/) | Épületek és műtárgyak nyilvántartása | | ✅ | ✅ | ✅ | |
-| 16 | [Rock zenekarok](./RockZenekarok/) | Zenekarok adatainak kezelése teljes stackkel | ✅ | | ✅ | ✅ | |
-| 17 | [Éttermi rendelések](./EttermiRendeles/) | Rendelések felvétele, kezelése és státuszkövetése | ✅ | ✅ | ✅ | ✅ | |
-| 18 | [Autó kölcsönzés](./AutoKolcsonzes/) | Járművek nyilvántartása, foglalások kezelése | | ✅ | ✅ | ✅ | |
-| 19 | [Ingatlan hirdetések](./Ingatlanhirdetesek/) | [ITMP](https://www.itmp.hu/) által 2022-ben összeállított teljes vizsgafeladatsor | ✅ | ✅ | ✅ | ✅ | |
-| 20 | [Hidak](./Hidak/) | Hidak adatbázisa *(csak feladatlap és forrásfájlok, megoldás nincs)* | | | | | |
+| 12 | [Öreg fák](./OregFak/) | Természetvédelmi adatbázis, asztali és reszponzív nézettel | ✅ | ✅ | | | [✅](./OregFak/reszponziv/) |
+| 13 | [Gyógynövények](./Gyogynovenyek/) | Gyógynövény-nyilvántartó asztali alkalmazással és backenddel | ✅ | ✅ | ✅ | | [✅](./Gyogynovenyek/statikus/) |
+| 14 | [Filmek](./Filmek/) | Filmadatbázis webes felülettel | | ✅ | ✅ | | [✅](./Filmek/statikus/) |
+| 15 | [Építmények](./Epitmenyek/) | Épületek és műtárgyak nyilvántartása | | ✅ | ✅ | ✅ | [✅](./Epitmenyek/statikus/) |
+| 16 | [Rock zenekarok](./RockZenekarok/) | Zenekarok adatainak kezelése teljes stackkel | ✅ | ✅ | ✅ | ✅ | [✅](./RockZenekarok/statikus/) |
+| 17 | [Éttermi rendelések](./EttermiRendeles/) | Rendelések felvétele, kezelése és státuszkövetése | ✅ | ✅ | ✅ | ✅ | [✅](./EttermiRendeles/statikus/) |
+| 18 | [Autó kölcsönzés](./AutoKolcsonzes/) | Járművek nyilvántartása, foglalások kezelése | | ✅ | ✅ | ✅ | [✅](./AutoKolcsonzes/statikus/) |
+| 19 | [Ingatlan hirdetések](./Ingatlanhirdetesek/) | [ITMP](https://www.itmp.hu/) által 2022-ben összeállított teljes vizsgafeladatsor | ✅ | ✅ | ✅ | ✅ | [✅](./Ingatlanhirdetesek/2_reszponziv_weboldal_megoldas/) |
+| 20 | [Hidak](./Hidak/) | Hidak adatbázisa *(feladatlap, forrásfájlok és statikus weblap; más megoldás nincs)* | | ✅ | | | [✅](./Hidak/statikus/) |
 
 ### Haladó feladatok
 
 | # | Feladat | Leírás | 🖥️ | 📱 | ⚙️ | 🌐 | 📄 |
 |---|---------|--------|:---:|:---:|:---:|:---:|:---:|
-| 21 | [Könyv áruház](./KonyvAruhaz/) | Teljes webáruház authentikációval és jogosultságkezeléssel | ✅ | | ✅ | ✅ | |
-| 22 | [Fürdőhelyek](./Furdo/) | Turisztikai adatbázis komplex lekérdezésekkel | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 23 | [Szobrok](./Szobrok/) | Szobrok és köztéri alkotások nyilvántartása | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 21 | [Könyv áruház](./KonyvAruhaz/) | Teljes webáruház authentikációval és jogosultságkezeléssel | ✅ | ✅ | ✅ | ✅ | [✅](./KonyvAruhaz/statikus/) |
+| 22 | [Fürdőhelyek](./Furdo/) | Turisztikai adatbázis komplex lekérdezésekkel | ✅ | ✅ | ✅ | ✅ | [✅](./Furdo/statikus/) |
+| 23 | [Szobrok](./Szobrok/) | Szobrok és köztéri alkotások nyilvántartása | ✅ | ✅ | ✅ | ✅ | [✅](./Szobrok/statikus/) |
 
 ### Hivatalos mintafeladatok
 
 | # | Feladat | Forrás | 🖥️ | 📱 | ⚙️ | 🌐 | 📄 |
 |---|---------|--------|:---:|:---:|:---:|:---:|:---:|
-| 24 | [Névnap kereső](./Nevnapkereso/) | Fodor Péter és Kovács László Bálint (2022) – közzétéve az [infojegyzeten](https://infojegyzet.hu/vizsgafeladatok/szoftverfejleszto-projektfeladat/) | ✅ | | ✅ | ✅ | |
+| 24 | [Névnap kereső](./Nevnapkereso/) | Fodor Péter és Kovács László Bálint (2022) – közzétéve az [infojegyzeten](https://infojegyzet.hu/vizsgafeladatok/szoftverfejleszto-projektfeladat/) | ✅ | ✅ | ✅ | ✅ | [✅](./Nevnapkereso/statikus/) |

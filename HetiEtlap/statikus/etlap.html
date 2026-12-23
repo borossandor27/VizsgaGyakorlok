@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ételek listája – Heti étlap</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Heti étlap</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="etlap.html">Ételek</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új étel</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h2 text-center mb-4">Ételek listája</h1>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle bg-white">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Azonosító</th>
+                        <th scope="col">Étel neve</th>
+                        <th scope="col">Kategória</th>
+                        <th scope="col">Dátum</th>
+                        <th scope="col">Ár (Ft)</th>
+                        <th scope="col">Kalória (kcal)</th>
+                        <th scope="col">Művelet</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Újházi tyúkhúsleves <span class="badge text-bg-success">könnyű</span></td>
+                        <td>Leves</td>
+                        <td>2025-05-05</td>
+                        <td>620</td>
+                        <td>210</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Sült csirkecomb rizi-bizivel</td>
+                        <td>Főétel</td>
+                        <td>2025-05-05</td>
+                        <td>1630</td>
+                        <td>775</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Túrórudi <span class="badge text-bg-success">könnyű</span></td>
+                        <td>Desszert</td>
+                        <td>2025-05-05</td>
+                        <td>500</td>
+                        <td>295</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Babgulyás <span class="badge text-bg-success">könnyű</span></td>
+                        <td>Leves</td>
+                        <td>2025-05-06</td>
+                        <td>810</td>
+                        <td>285</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Mákos tészta</td>
+                        <td>Főétel</td>
+                        <td>2025-05-06</td>
+                        <td>1590</td>
+                        <td>685</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Alma <span class="badge text-bg-success">könnyű</span></td>
+                        <td>Desszert</td>
+                        <td>2025-05-06</td>
+                        <td>460</td>
+                        <td>205</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Ponty halászlé</td>
+                        <td>Leves</td>
+                        <td>2025-05-07</td>
+                        <td>770</td>
+                        <td>360</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Rakott burgonya</td>
+                        <td>Főétel</td>
+                        <td>2025-05-07</td>
+                        <td>1550</td>
+                        <td>760</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Szőlő <span class="badge text-bg-success">könnyű</span></td>
+                        <td>Desszert</td>
+                        <td>2025-05-07</td>
+                        <td>650</td>
+                        <td>280</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Csontleves <span class="badge text-bg-success">könnyű</span></td>
+                        <td>Leves</td>
+                        <td>2025-05-08</td>
+                        <td>730</td>
+                        <td>270</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Bécsi szelet sült burgonyával</td>
+                        <td>Főétel</td>
+                        <td>2025-05-08</td>
+                        <td>1510</td>
+                        <td>670</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Uborkasaláta <span class="badge text-bg-success">könnyű</span></td>
+                        <td>Saláta</td>
+                        <td>2025-05-08</td>
+                        <td>580</td>
+                        <td>60</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Tejszínes leves</td>
+                        <td>Leves</td>
+                        <td>2025-05-09</td>
+                        <td>690</td>
+                        <td>345</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Borsófőzelék sült virslivel</td>
+                        <td>Főétel</td>
+                        <td>2025-05-09</td>
+                        <td>1700</td>
+                        <td>745</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Kókuszgolyó <span class="badge text-bg-success">könnyű</span></td>
+                        <td>Desszert</td>
+                        <td>2025-05-09</td>
+                        <td>570</td>
+                        <td>265</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>Meggyleves <span class="badge text-bg-success">könnyű</span></td>
+                        <td>Leves</td>
+                        <td>2025-05-12</td>
+                        <td>650</td>
+                        <td>255</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Töltött paprika rizzsel</td>
+                        <td>Főétel</td>
+                        <td>2025-05-12</td>
+                        <td>1660</td>
+                        <td>655</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Tejberizs</td>
+                        <td>Desszert</td>
+                        <td>2025-05-12</td>
+                        <td>530</td>
+                        <td>340</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Gombaleves</td>
+                        <td>Leves</td>
+                        <td>2025-05-13</td>
+                        <td>840</td>
+                        <td>330</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>Rántott hal krumplipürével</td>
+                        <td>Főétel</td>
+                        <td>2025-05-13</td>
+                        <td>1620</td>
+                        <td>730</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td>Banán <span class="badge text-bg-success">könnyű</span></td>
+                        <td>Desszert</td>
+                        <td>2025-05-13</td>
+                        <td>490</td>
+                        <td>250</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td>Zöldségleves <span class="badge text-bg-success">könnyű</span></td>
+                        <td>Leves</td>
+                        <td>2025-05-14</td>
+                        <td>800</td>
+                        <td>240</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>23</td>
+                        <td>Csirkepaprikás galuskával</td>
+                        <td>Főétel</td>
+                        <td>2025-05-14</td>
+                        <td>1580</td>
+                        <td>640</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>24</td>
+                        <td>Narancs</td>
+                        <td>Desszert</td>
+                        <td>2025-05-14</td>
+                        <td>450</td>
+                        <td>325</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>25</td>
+                        <td>Húsleves cérnametélttel</td>
+                        <td>Leves</td>
+                        <td>2025-05-15</td>
+                        <td>760</td>
+                        <td>315</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>26</td>
+                        <td>Sertéspörkölt nokedlivel</td>
+                        <td>Főétel</td>
+                        <td>2025-05-15</td>
+                        <td>1540</td>
+                        <td>715</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>27</td>
+                        <td>Gyümölcssaláta <span class="badge text-bg-success">könnyű</span></td>
+                        <td>Desszert</td>
+                        <td>2025-05-15</td>
+                        <td>640</td>
+                        <td>235</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>28</td>
+                        <td>Paradicsomleves <span class="badge text-bg-success">könnyű</span></td>
+                        <td>Leves</td>
+                        <td>2025-05-16</td>
+                        <td>720</td>
+                        <td>225</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>29</td>
+                        <td>Lecsó tojással rizzsel</td>
+                        <td>Főétel</td>
+                        <td>2025-05-16</td>
+                        <td>1500</td>
+                        <td>790</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>30</td>
+                        <td>Almás rétes</td>
+                        <td>Desszert</td>
+                        <td>2025-05-16</td>
+                        <td>600</td>
+                        <td>310</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

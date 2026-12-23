@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Új rendelési tétel – Éttermi rendelések</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Éttermi rendelések</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tetelek.html">Rendelési tételek</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="uj.html">Új rendelési tétel</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center mb-4">Új rendelési tétel rögzítése</h1>
+        <form class="card p-4 shadow-sm" action="tetelek.html">
+            <div class="row g-3">
+                <div class="col-12 col-md-6">
+                    <label for="asztal" class="form-label">Asztal</label>
+                    <input type="number" class="form-control" id="asztal" name="asztal" min="0" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="etel_id" class="form-label">Étel</label>
+                    <select class="form-select" id="etel_id" name="etel_id" required>
+                        <option value="">Válasszon!</option>
+                        <option value="1">Somlói galuska (1 290 Ft)</option>
+                        <option value="2">Somlói deluxe (1 490 Ft)</option>
+                        <option value="3">Palacsinta (890 Ft)</option>
+                        <option value="4">Gulyásleves (1 890 Ft)</option>
+                        <option value="5">Gulyásleves extra (2 090 Ft)</option>
+                        <option value="6">Rántott sajt (2 290 Ft)</option>
+                        <option value="7">Rántott sajt dupla (2 590 Ft)</option>
+                        <option value="8">Rántott csirke (2 390 Ft)</option>
+                        <option value="9">Sült krumpli (1 290 Ft)</option>
+                        <option value="10">Ásványvíz (490 Ft)</option>
+                        <option value="11">Szódavíz (390 Ft)</option>
+                        <option value="12">Cola (690 Ft)</option>
+                        <option value="13">Narancslé (790 Ft)</option>
+                        <option value="14">Halászlé (2 490 Ft)</option>
+                        <option value="15">Cézár saláta (2 190 Ft)</option>
+                        <option value="16">Töltött paprika (1 990 Ft)</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="mennyiseg" class="form-label">Mennyiség</label>
+                    <input type="number" class="form-control" id="mennyiseg" name="mennyiseg" min="0" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="allapot" class="form-label">Állapot</label>
+                    <select class="form-select" id="allapot" name="allapot" required>
+                        <option value="">Válasszon!</option>
+                        <option value="folyamatban">folyamatban</option>
+                        <option value="elkészült">elkészült</option>
+                        <option value="fizetve">fizetve</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="idopont" class="form-label">Időpont</label>
+                    <input type="datetime-local" class="form-control" id="idopont" name="idopont" required>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-tema px-5">Mentés</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

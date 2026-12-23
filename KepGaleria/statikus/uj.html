@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Új festmény – Képgaléria</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Képgaléria</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="festmenyek.html">Festmények</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="uj.html">Új festmény</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center mb-4">Új festmény rögzítése</h1>
+        <form class="card p-4 shadow-sm" action="festmenyek.html">
+            <div class="row g-3">
+                <div class="col-12 col-md-6">
+                    <label for="cim" class="form-label">Cím</label>
+                    <input type="text" class="form-control" id="cim" name="cim" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="festo_id" class="form-label">Festő</label>
+                    <select class="form-select" id="festo_id" name="festo_id" required>
+                        <option value="">Válasszon!</option>
+                        <option value="1">Leonardo da Vinci</option>
+                        <option value="2">Vincent van Gogh</option>
+                        <option value="3">Edvard Munch</option>
+                        <option value="4">Johannes Vermeer</option>
+                        <option value="5">Salvador Dalí</option>
+                        <option value="6">Pablo Picasso</option>
+                        <option value="7">Claude Monet</option>
+                        <option value="8">Raffaello Santi</option>
+                        <option value="9">Sandro Botticelli</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="ev" class="form-label">Készült</label>
+                    <input type="number" class="form-control" id="ev" name="ev" min="0" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="szelesseg" class="form-label">Szélesség (cm)</label>
+                    <input type="number" class="form-control" id="szelesseg" name="szelesseg" min="0" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="magassag" class="form-label">Magasság (cm)</label>
+                    <input type="number" class="form-control" id="magassag" name="magassag" min="0" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="statusz" class="form-label">Státusz</label>
+                    <select class="form-select" id="statusz" name="statusz" required>
+                        <option value="">Válasszon!</option>
+                        <option value="kiállítva">kiállítva</option>
+                        <option value="tárolt">tárolt</option>
+                        <option value="kölcsönzött">kölcsönzött</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="kep" class="form-label">Kép</label>
+                    <input type="text" class="form-control" id="kep" name="kep">
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-tema px-5">Mentés</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

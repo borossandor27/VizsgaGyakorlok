@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kölcsönzés módosítása – Autókölcsönzés</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Autókölcsönzés</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="kolcsonzesek.html">Kölcsönzések</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új kölcsönzés</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center mb-4">Kölcsönzés módosítása</h1>
+        <form class="card p-4 shadow-sm" action="kolcsonzesek.html">
+            <div class="mb-3">
+                    <label for="azonosito" class="form-label">Kölcsönzés</label>
+                    <select class="form-select" id="azonosito" name="azonosito" required>
+                        <option value="">Válasszon!</option>
+                        <option value="1">1 – Kovács János (Volkswagen)</option>
+                        <option value="2">2 – Nagy Andrea (Toyota)</option>
+                        <option value="3">3 – Tóth Péter (Tesla)</option>
+                        <option value="4">4 – Szabó Zoltán (Ford)</option>
+                        <option value="5">5 – Kiss Mária (BMW)</option>
+                        <option value="6">6 – Nagy Andrea (Fiat)</option>
+                        <option value="7">7 – Tóth Péter (Skoda)</option>
+                        <option value="8">8 – Szabó Zoltán (Volkswagen)</option>
+                        <option value="9">9 – Kiss Mária (Toyota)</option>
+                        <option value="10">10 – Kovács János (Tesla)</option>
+                        <option value="11">11 – Nagy Andrea (Ford)</option>
+                        <option value="12">12 – Tóth Péter (BMW)</option>
+                        <option value="13">13 – Szabó Zoltán (Fiat)</option>
+                        <option value="14">14 – Kiss Mária (Skoda)</option>
+                        <option value="15">15 – Kovács János (Volkswagen)</option>
+                        <option value="16">16 – Nagy Andrea (Toyota)</option>
+                        <option value="17">17 – Tóth Péter (Tesla)</option>
+                        <option value="18">18 – Szabó Zoltán (Ford)</option>
+                        <option value="19">19 – Kiss Mária (BMW)</option>
+                        <option value="20">20 – Kovács János (Fiat)</option>
+                        <option value="21">21 – Nagy Andrea (Skoda)</option>
+                        <option value="22">22 – Tóth Péter (Volkswagen)</option>
+                        <option value="23">23 – Szabó Zoltán (Toyota)</option>
+                        <option value="24">24 – Kiss Mária (Tesla)</option>
+                        <option value="25">25 – Kovács János (Ford)</option>
+                        <option value="26">26 – Nagy Andrea (BMW)</option>
+                        <option value="27">27 – Tóth Péter (Fiat)</option>
+                        <option value="28">28 – Szabó Zoltán (Skoda)</option>
+                        <option value="29">29 – Kiss Mária (Volkswagen)</option>
+                        <option value="30">30 – Kovács János (Toyota)</option>
+                    </select>
+            </div>
+            <div class="mb-3">
+                    <label for="meddig" class="form-label">Kölcsönzés vége</label>
+                    <input type="date" class="form-control" id="meddig" name="meddig" required>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-tema px-5">Módosítás</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

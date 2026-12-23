@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Új étel – Heti étlap</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Heti étlap</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="etlap.html">Ételek</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="uj.html">Új étel</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center mb-4">Új étel rögzítése</h1>
+        <form class="card p-4 shadow-sm" action="etlap.html">
+            <div class="row g-3">
+                <div class="col-12 col-md-6">
+                    <label for="nev" class="form-label">Étel neve</label>
+                    <input type="text" class="form-control" id="nev" name="nev" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="kategoria_id" class="form-label">Kategória</label>
+                    <select class="form-select" id="kategoria_id" name="kategoria_id" required>
+                        <option value="">Válasszon!</option>
+                        <option value="1">Leves</option>
+                        <option value="2">Főétel</option>
+                        <option value="3">Saláta</option>
+                        <option value="4">Desszert</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="datum" class="form-label">Dátum</label>
+                    <input type="date" class="form-control" id="datum" name="datum" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="ar" class="form-label">Ár (Ft)</label>
+                    <input type="number" class="form-control" id="ar" name="ar" min="0" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="kaloria" class="form-label">Kalória (kcal)</label>
+                    <input type="number" class="form-control" id="kaloria" name="kaloria" min="0" required>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-tema px-5">Mentés</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

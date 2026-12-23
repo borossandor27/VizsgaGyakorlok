@@ -83,7 +83,6 @@
     </div>
   </footer>
 
-  <script src="bootstrap/bootstrap.bundle.min.js"></script>
   <script>
     // ── demo adatok ─────────────────────────────────────────────────────
     // Éles verzióban: fetch('/api/pinceszetek').then(...)
@@ -130,7 +129,7 @@
       tbody.innerHTML = '';
       adatok.forEach(p => {
         const kepCell = p.URL
-          ? `<a href="${p.URL}" class="kep-link" target="_blank">Megnyitás</a>`
+          ? `<a href="${p.URL}" class="kep-link">Megnyitás</a>`
           : `<span class="nincs-kep">Nincs kép</span>`;
         const sor = `
           <tr>

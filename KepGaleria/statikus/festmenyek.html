@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Festmények listája – Képgaléria</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Képgaléria</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="festmenyek.html">Festmények</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új festmény</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h2 text-center mb-4">Festmények listája</h1>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle bg-white">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Azonosító</th>
+                        <th scope="col">Cím</th>
+                        <th scope="col">Festő</th>
+                        <th scope="col">Nemzetiség</th>
+                        <th scope="col">Készült</th>
+                        <th scope="col">Szélesség (cm)</th>
+                        <th scope="col">Magasság (cm)</th>
+                        <th scope="col">Státusz</th>
+                        <th scope="col">Kép</th>
+                        <th scope="col">Művelet</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Mona Lisa</td>
+                        <td>Leonardo da Vinci</td>
+                        <td>olasz</td>
+                        <td>1506</td>
+                        <td>53</td>
+                        <td>77</td>
+                        <td>kiállítva</td>
+                        <td><img class="lista-kep" src="kepek/1.png" alt="Mona Lisa"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Csillagos éj</td>
+                        <td>Vincent van Gogh</td>
+                        <td>holland</td>
+                        <td>1889</td>
+                        <td>92</td>
+                        <td>74</td>
+                        <td>kiállítva</td>
+                        <td><img class="lista-kep" src="kepek/2.png" alt="Csillagos éj"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>A sikoly</td>
+                        <td>Edvard Munch</td>
+                        <td>norvég</td>
+                        <td>1893</td>
+                        <td>73</td>
+                        <td>91</td>
+                        <td>kölcsönzött</td>
+                        <td><img class="lista-kep" src="kepek/3.png" alt="A sikoly"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Leány gyöngy fülbevalóval</td>
+                        <td>Johannes Vermeer</td>
+                        <td>holland</td>
+                        <td>1665</td>
+                        <td>39</td>
+                        <td>44</td>
+                        <td>kiállítva</td>
+                        <td><img class="lista-kep" src="kepek/4.png" alt="Leány gyöngy fülbevalóval"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Az emlékezet állandósága</td>
+                        <td>Salvador Dalí</td>
+                        <td>spanyol</td>
+                        <td>1931</td>
+                        <td>33</td>
+                        <td>24</td>
+                        <td>tárolt</td>
+                        <td><img class="lista-kep" src="kepek/5.png" alt="Az emlékezet állandósága"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Guernica</td>
+                        <td>Pablo Picasso</td>
+                        <td>spanyol</td>
+                        <td>1937</td>
+                        <td>777</td>
+                        <td>349</td>
+                        <td>kiállítva</td>
+                        <td><img class="lista-kep" src="kepek/6.png" alt="Guernica"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Vízililiomok</td>
+                        <td>Claude Monet</td>
+                        <td>francia</td>
+                        <td>1906</td>
+                        <td>180</td>
+                        <td>200</td>
+                        <td>kölcsönzött</td>
+                        <td><img class="lista-kep" src="kepek/7.png" alt="Vízililiomok"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Az utolsó vacsora</td>
+                        <td>Leonardo da Vinci</td>
+                        <td>olasz</td>
+                        <td>1498</td>
+                        <td>880</td>
+                        <td>460</td>
+                        <td>tárolt</td>
+                        <td><img class="lista-kep" src="kepek/8.png" alt="Az utolsó vacsora"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Athéni iskola</td>
+                        <td>Raffaello Santi</td>
+                        <td>olasz</td>
+                        <td>1511</td>
+                        <td>770</td>
+                        <td>500</td>
+                        <td>kiállítva</td>
+                        <td><img class="lista-kep" src="kepek/9.png" alt="Athéni iskola"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Vénusz születése</td>
+                        <td>Sandro Botticelli</td>
+                        <td>olasz</td>
+                        <td>1485</td>
+                        <td>278</td>
+                        <td>172</td>
+                        <td>kiállítva</td>
+                        <td><img class="lista-kep" src="kepek/10.png" alt="Vénusz születése"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

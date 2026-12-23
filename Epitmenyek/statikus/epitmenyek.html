@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Építmények listája – Magyarország épített örökségei</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Magyarország épített örökségei</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="epitmenyek.html">Építmények</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új építmény</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h2 text-center mb-4">Építmények listája</h1>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle bg-white">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Azonosító</th>
+                        <th scope="col">Név</th>
+                        <th scope="col">Típus</th>
+                        <th scope="col">Magasság (m)</th>
+                        <th scope="col">Település</th>
+                        <th scope="col">Építés éve</th>
+                        <th scope="col">Művelet</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Egri vár</td>
+                        <td>vár</td>
+                        <td>22</td>
+                        <td>Eger</td>
+                        <td>1248</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Visegrádi fellegvár</td>
+                        <td>vár</td>
+                        <td><b>350</b></td>
+                        <td>Visegrád</td>
+                        <td>1250</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Budai Vár</td>
+                        <td>vár</td>
+                        <td>167</td>
+                        <td>Budapest</td>
+                        <td>1265</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Sümegi vár</td>
+                        <td>vár</td>
+                        <td>270</td>
+                        <td>Sümeg</td>
+                        <td>1280</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Boldogkői vár</td>
+                        <td>vár</td>
+                        <td><b>312</b></td>
+                        <td>Boldogkő Váralja</td>
+                        <td>1310</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Esztergomi Bazilika</td>
+                        <td>templom</td>
+                        <td>100</td>
+                        <td>Esztergom</td>
+                        <td>1856</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Pécsi székesegyház</td>
+                        <td>templom</td>
+                        <td>68</td>
+                        <td>Pécs</td>
+                        <td>1009</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Pannonhalmi Főapátság</td>
+                        <td>kolostor</td>
+                        <td>282</td>
+                        <td>Pannonhalma</td>
+                        <td>996</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Tihany apátsági templom</td>
+                        <td>templom</td>
+                        <td>115</td>
+                        <td>Tihany</td>
+                        <td>1055</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Mátyás-templom</td>
+                        <td>templom</td>
+                        <td>80</td>
+                        <td>Budapest</td>
+                        <td>1255</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Diósgyőri vár</td>
+                        <td>vár</td>
+                        <td>190</td>
+                        <td>Miskolc</td>
+                        <td>1325</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Szigetvári vár</td>
+                        <td>vár</td>
+                        <td>95</td>
+                        <td>Szigetvár</td>
+                        <td>1420</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Kőszegi vár</td>
+                        <td>vár</td>
+                        <td>265</td>
+                        <td>Kőszeg</td>
+                        <td>1260</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Sárospataki vár</td>
+                        <td>vár</td>
+                        <td>145</td>
+                        <td>Sárospatak</td>
+                        <td>1390</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Füzéri vár</td>
+                        <td>vár</td>
+                        <td><b>552</b></td>
+                        <td>Füzér</td>
+                        <td>1310</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>Döbröntei vár</td>
+                        <td>vár</td>
+                        <td>180</td>
+                        <td>Döbrönte</td>
+                        <td>1330</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Csesznek vára</td>
+                        <td>vár</td>
+                        <td>280</td>
+                        <td>Csesznek</td>
+                        <td>1315</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Somló vára</td>
+                        <td>vár</td>
+                        <td><b>431</b></td>
+                        <td>Somlóvásárhely</td>
+                        <td>1340</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Tatai vár</td>
+                        <td>vár</td>
+                        <td>130</td>
+                        <td>Tata</td>
+                        <td>1397</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>Drégely vár</td>
+                        <td>vár</td>
+                        <td>282</td>
+                        <td>Drégely Palánk</td>
+                        <td>1295</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td>Hollókői vár</td>
+                        <td>vár</td>
+                        <td>240</td>
+                        <td>Hollókő</td>
+                        <td>1310</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td>Nógrád vár</td>
+                        <td>vár</td>
+                        <td>180</td>
+                        <td>Nógrád</td>
+                        <td>1290</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>23</td>
+                        <td>Simontornyai vár</td>
+                        <td>vár</td>
+                        <td>102</td>
+                        <td>Simontornya</td>
+                        <td>1387</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>24</td>
+                        <td>Gyulai vár</td>
+                        <td>vár</td>
+                        <td>90</td>
+                        <td>Gyula</td>
+                        <td>1405</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>25</td>
+                        <td>Boldva református templom</td>
+                        <td>templom</td>
+                        <td>45</td>
+                        <td>Boldva</td>
+                        <td>1200</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>26</td>
+                        <td>Jáki templom</td>
+                        <td>templom</td>
+                        <td>58</td>
+                        <td>Ják</td>
+                        <td>1256</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>27</td>
+                        <td>Lébényi román bazilika</td>
+                        <td>templom</td>
+                        <td>52</td>
+                        <td>Lébény</td>
+                        <td>1208</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>28</td>
+                        <td>Sopronbánfalvai kolostor</td>
+                        <td>kolostor</td>
+                        <td>185</td>
+                        <td>Sopron</td>
+                        <td>1350</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>29</td>
+                        <td>Zirc apátság</td>
+                        <td>kolostor</td>
+                        <td>215</td>
+                        <td>Zirc</td>
+                        <td>1182</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>30</td>
+                        <td>Bátai apátság romjai</td>
+                        <td>kolostor</td>
+                        <td>88</td>
+                        <td>Báta</td>
+                        <td>1140</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>31</td>
+                        <td>Miskolci Avas torony</td>
+                        <td>torony</td>
+                        <td>80</td>
+                        <td>Miskolc</td>
+                        <td>1410</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>32</td>
+                        <td>Sopron tűztorony</td>
+                        <td>torony</td>
+                        <td>61</td>
+                        <td>Sopron</td>
+                        <td>1676</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>33</td>
+                        <td>Kőszeg Jurisics tér torony</td>
+                        <td>torony</td>
+                        <td>55</td>
+                        <td>Kőszeg</td>
+                        <td>1532</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>34</td>
+                        <td>Esztergomi Várhegy torony</td>
+                        <td>torony</td>
+                        <td>140</td>
+                        <td>Esztergom</td>
+                        <td>1300</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>35</td>
+                        <td>Pozsonyi kapu Győr</td>
+                        <td>kapu</td>
+                        <td>56</td>
+                        <td>Győr</td>
+                        <td>1600</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>36</td>
+                        <td>Győri székesegyház</td>
+                        <td>templom</td>
+                        <td>40</td>
+                        <td>Győr</td>
+                        <td>1630</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>37</td>
+                        <td>Székesfehérvári bazilika</td>
+                        <td>romkert</td>
+                        <td>95</td>
+                        <td>Székesfehérvár</td>
+                        <td>1000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>38</td>
+                        <td>Veszprémi Gizella-kápolna</td>
+                        <td>kápolna</td>
+                        <td>75</td>
+                        <td>Veszprém</td>
+                        <td>1000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>39</td>
+                        <td>Ópusztaszeri emlékmű</td>
+                        <td>emlékmű</td>
+                        <td>25</td>
+                        <td>Ópusztaszer</td>
+                        <td>1896</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>40</td>
+                        <td>Kecskeméti városháza</td>
+                        <td>egyéb</td>
+                        <td>108</td>
+                        <td>Kecskemét</td>
+                        <td>1897</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

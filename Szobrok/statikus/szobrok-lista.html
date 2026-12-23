@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Szobrok listája</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="szobrok.css">
+</head>
+
+<body>
+
+  <!-- ── Navigáció ── -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">🗿 Szobrok</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Kezdőlap</a></li>
+          <li class="nav-item"><a class="nav-link active" href="szobrok-lista.html">Szobrok listája</a></li>
+          <li class="nav-item"><a class="nav-link" href="kep-hozzaadas.html">Kép hozzáadása</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="d-flex justify-content-between align-items-center my-3">
+      <h4 class="mb-0 fw-bold">Szobrok listája</h4>
+    </div>
+
+    <!-- Táblázat -->
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover szobor-tabla">
+        <thead>
+          <tr>
+            <th>Azonosító</th>
+            <th>Személy</th>
+            <th>Hely</th>
+            <th>Avatás</th>
+            <th>Alkotó</th>
+            <th>Kép</th>
+            <th>Művelet</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>30</td>
+            <td>Ho-Si-Minh</td>
+            <td>Budapest</td>
+            <td>1970</td>
+            <td>Farkas Aladár</td>
+            <td><div class="kep-cella"><img src="kepek/hosiminh.jpg" alt="Ho-Si-Minh"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>285</td>
+            <td>Rodolfo</td>
+            <td>Budapest</td>
+            <td>2011</td>
+            <td>Kocsis András Sándor</td>
+            <td><div class="kep-cella"><img src="kepek/rodolfo.jpg" alt="Rodolfo"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>307</td>
+            <td>Petőfi Sándor</td>
+            <td>Püspökladány</td>
+            <td>1996</td>
+            <td>Farkas Aladár</td>
+            <td><div class="kep-cella"><img src="kepek/petofisandor.jpg" alt="Petőfi Sándor"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>439</td>
+            <td>Bocskai István</td>
+            <td>Biharkeresztes</td>
+            <td>1990</td>
+            <td>Kurucz Imre</td>
+            <td><div class="kep-cella"><img src="kepek/bocskaiistvan.jpg" alt="Bocskai István"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>474</td>
+            <td>Michelberger Pál</td>
+            <td>Kecskemét</td>
+            <td>2014</td>
+            <td>Lakatos Pál Sándor</td>
+            <td><div class="kep-cella"><img src="kepek/michelbergerpal.jpg" alt="Michelberger Pál"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>800</td>
+            <td>Jedlik Ányos</td>
+            <td>Budapest</td>
+            <td>1968</td>
+            <td>B. Szabó Edit</td>
+            <td><div class="kep-cella"><img src="kepek/jedlikanyos.jpg" alt="Jedlik Ányos"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>950</td>
+            <td>Hardy Gyula</td>
+            <td>Kecskemét</td>
+            <td>2004</td>
+            <td>Lakatos Pál Sándor</td>
+            <td><div class="kep-cella"><img src="kepek/hardygyula.jpg" alt="Hardy Gyula"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>1450</td>
+            <td>Horn Gyula</td>
+            <td>Marcali</td>
+            <td>2013</td>
+            <td>Kocsis András Sándor</td>
+            <td><div class="kep-cella"><img src="kepek/horngyula.jpg" alt="Horn Gyula"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>1498</td>
+            <td>Beszédes József</td>
+            <td>Székesfehérvár</td>
+            <td>1973</td>
+            <td>Bolgár Judit</td>
+            <td><div class="kep-cella"><img src="kepek/beszedesjozsef.jpg" alt="Beszédes József"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>1635</td>
+            <td>Zorkóczy Béla</td>
+            <td>Miskolc-Egyetemváros</td>
+            <td>1996</td>
+            <td>Lakatos Pál Sándor</td>
+            <td><div class="kep-cella"><img src="kepek/zorkoczybela.jpg" alt="Zorkóczy Béla"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>1690</td>
+            <td>Hunyadi János</td>
+            <td>Mezőkovácsháza</td>
+            <td>1977</td>
+            <td>Herczeg Klára</td>
+            <td><div class="kep-cella"><img src="kepek/hunyadijanos.jpg" alt="Hunyadi János"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>1708</td>
+            <td>Benyovszky Móric</td>
+            <td>Rigyác</td>
+            <td>2009</td>
+            <td>Kocsis András Sándor</td>
+            <td><div class="kep-cella"><img src="kepek/benyovszkymoric.jpg" alt="Benyovszky Móric"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>1736</td>
+            <td>Vedres István</td>
+            <td>Szeged</td>
+            <td>1979</td>
+            <td>Bolgár Judit</td>
+            <td><div class="kep-cella"><img src="kepek/vedresistvan.jpg" alt="Vedres István"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>1987</td>
+            <td>Vedres István</td>
+            <td>Szeged</td>
+            <td>1975</td>
+            <td>Bolgár Judit</td>
+            <td><div class="kep-cella"><img src="kepek/vedresistvan.jpg" alt="Vedres István"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>2015</td>
+            <td>Michelberger Pál</td>
+            <td>Budapest</td>
+            <td>2016</td>
+            <td>Lakatos Pál Sándor</td>
+            <td><div class="kep-cella"><img src="kepek/michelbergerpal.jpg" alt="Michelberger Pál"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>2078</td>
+            <td>Ördögh Szilveszter</td>
+            <td>Budapest</td>
+            <td>2017</td>
+            <td>Kocsis András Sándor</td>
+            <td><div class="kep-cella"><img src="kepek/ordoghszilveszter.jpg" alt="Ördögh Szilveszter"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>2094</td>
+            <td>Bezerédj István</td>
+            <td>Szedres</td>
+            <td>1988</td>
+            <td>Vadász György</td>
+            <td><div class="kep-cella"><img src="kepek/bezeredjistvan.jpg" alt="Bezerédj István"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>2446</td>
+            <td>Fejtő Ferenc</td>
+            <td>Budapest</td>
+            <td>2008</td>
+            <td>Kocsis András Sándor</td>
+            <td><div class="kep-cella"><img src="kepek/fejtoferenc.jpg" alt="Fejtő Ferenc"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>2464</td>
+            <td>Vándor Sándor</td>
+            <td>Tiszaújváros</td>
+            <td>1987</td>
+            <td>Farkas Aladár</td>
+            <td><div class="kep-cella"><img src="kepek/vandorsandor.jpg" alt="Vándor Sándor"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>2567</td>
+            <td>Mikszáth Kálmán</td>
+            <td>Balassagyarmat</td>
+            <td>1962</td>
+            <td>Herczeg Klára</td>
+            <td><div class="kep-cella"><img src="kepek/mikszathkalman.jpg" alt="Mikszáth Kálmán"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>2574</td>
+            <td>Bessenyei György</td>
+            <td>Bakonszeg</td>
+            <td>1991</td>
+            <td>Kurucz Imre</td>
+            <td><div class="kep-cella"><img src="kepek/bessenyeigyorgy.jpg" alt="Bessenyei György"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>2624</td>
+            <td>Neumann János</td>
+            <td>Kecskemét</td>
+            <td>2002</td>
+            <td>Lakatos Pál Sándor</td>
+            <td><div class="kep-cella"><img src="kepek/neumannjanos.jpg" alt="Neumann János"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>3100</td>
+            <td>Óvári Ferenc</td>
+            <td>Balatonalmádi</td>
+            <td>2018</td>
+            <td>Fáskerti Zsófia</td>
+            <td><div class="kep-cella"><img src="kepek/ovariferenc.jpg" alt="Óvári Ferenc"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>3151</td>
+            <td>Mikszáth Kálmán</td>
+            <td>Mohora</td>
+            <td>1979</td>
+            <td>Herczeg Klára</td>
+            <td><div class="kep-cella"><img src="kepek/mikszathkalman.jpg" alt="Mikszáth Kálmán"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>3349</td>
+            <td>Kablay Lajos</td>
+            <td>Szolnok</td>
+            <td>2002</td>
+            <td>Fáskerti Zsófia</td>
+            <td><div class="kep-cella"><img src="kepek/kablaylajos.jpg" alt="Kablay Lajos"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>3362</td>
+            <td>Csány László</td>
+            <td>Keszthely</td>
+            <td>1998</td>
+            <td>Kalmár Katalin</td>
+            <td><div class="kep-cella"><img src="kepek/csanylaszlo.jpg" alt="Csány László"></div></td>
+            <td><button type="button" class="torol-btn">Törlés</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Szobrok nyilvántartása
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

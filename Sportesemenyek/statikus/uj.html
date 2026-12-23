@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Új verseny – Sportesemények – futóversenyek</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Sportesemények – futóversenyek</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="versenyek.html">Versenyek</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="uj.html">Új verseny</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center mb-4">Új verseny rögzítése</h1>
+        <form class="card p-4 shadow-sm" action="versenyek.html">
+            <div class="row g-3">
+                <div class="col-12 col-md-6">
+                    <label for="nev" class="form-label">Verseny neve</label>
+                    <input type="text" class="form-control" id="nev" name="nev" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="helyszin_id" class="form-label">Helyszín</label>
+                    <select class="form-select" id="helyszin_id" name="helyszin_id" required>
+                        <option value="">Válasszon!</option>
+                        <option value="1">Budapest (Hősök tere – Városliget)</option>
+                        <option value="2">Siófok (Balatoni strand, déli főkapu)</option>
+                        <option value="3">Debrecen (Nagyerdei Stadion)</option>
+                        <option value="4">Pécs (Széchenyi tér)</option>
+                        <option value="5">Miskolc (Lillafüred, Palota Szálloda előtt)</option>
+                        <option value="6">Győr (Széchenyi István Egyetem campus)</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="datum" class="form-label">Dátum</label>
+                    <input type="date" class="form-control" id="datum" name="datum" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="tav_km" class="form-label">Táv (km)</label>
+                    <input type="number" class="form-control" id="tav_km" name="tav_km" step="0.1" min="0" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="nevezesi_dij" class="form-label">Nevezési díj (Ft)</label>
+                    <input type="number" class="form-control" id="nevezesi_dij" name="nevezesi_dij" min="0" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="max_letszam" class="form-label">Max. létszám</label>
+                    <input type="number" class="form-control" id="max_letszam" name="max_letszam" min="0" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="nevezettek" class="form-label">Nevezettek</label>
+                    <input type="number" class="form-control" id="nevezettek" name="nevezettek" min="0" required>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-tema px-5">Mentés</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

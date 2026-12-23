@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Klasszikus filmek</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Klasszikus filmek</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Kezdőoldal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="filmek.html">A filmek adatai</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="hozzaadasFilm.html">Film hozzáadása</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container start text-center">
+        <h1>A klasszikus filmek nagyjai</h1>
+        <p class="tajekoztato">Böngésszen a klasszikus filmek között, vagy rögzítsen újat!</p>
+        <div class="row g-3 justify-content-center">
+            <div class="col-12 col-sm-6">
+                <a class="btn btn-secondary w-100" href="filmek.html">Filmek adatai</a>
+            </div>
+            <div class="col-12 col-sm-6">
+                <a class="btn btn-secondary w-100" href="hozzaadasFilm.html">Film hozzáadása</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

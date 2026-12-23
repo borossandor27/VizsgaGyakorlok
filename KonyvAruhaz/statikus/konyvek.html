@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Könyvek listája – Könyváruház</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Könyváruház</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="konyvek.html">Könyvek</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új könyv</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h2 text-center mb-4">Könyvek listája</h1>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle bg-white">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Azonosító</th>
+                        <th scope="col">Cím</th>
+                        <th scope="col">Szerző</th>
+                        <th scope="col">Kiadó</th>
+                        <th scope="col">Megjelenés</th>
+                        <th scope="col">Ár (Ft)</th>
+                        <th scope="col">Készleten</th>
+                        <th scope="col">Kép</th>
+                        <th scope="col">Művelet</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>A Gyűrűk Ura</td>
+                        <td>J.R.R. Tolkien</td>
+                        <td>Káner</td>
+                        <td>1954</td>
+                        <td>2990</td>
+                        <td>igen</td>
+                        <td><img class="lista-kep" src="kepek/borito1.jpg" alt="A Gyűrűk Ura"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>1984</td>
+                        <td>George Orwell</td>
+                        <td>Európa</td>
+                        <td>1949</td>
+                        <td>1990</td>
+                        <td><span class="text-danger fw-bold">Nincs készleten</span></td>
+                        <td><img class="lista-kep" src="kepek/borito2.jpg" alt="1984"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Az alkimista</td>
+                        <td>Paulo Coelho</td>
+                        <td>Kossuth</td>
+                        <td>1988</td>
+                        <td>1490</td>
+                        <td>igen</td>
+                        <td><img class="lista-kep" src="kepek/borito3.jpg" alt="Az alkimista"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Az öreg halász és a tenger</td>
+                        <td>Ernest Hemingway</td>
+                        <td>Európa</td>
+                        <td>1952</td>
+                        <td>1500</td>
+                        <td>igen</td>
+                        <td><img class="lista-kep" src="kepek/oreg-halasz-hemingway.jpg" alt="Az öreg halász és a tenger"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>A kis herceg</td>
+                        <td>Antoine de Saint-Exupéry</td>
+                        <td>Móra</td>
+                        <td>1943</td>
+                        <td>1200</td>
+                        <td><span class="text-danger fw-bold">Nincs készleten</span></td>
+                        <td><img class="lista-kep" src="kepek/B1352406.jpg" alt="A kis herceg"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Büszkeség és balítélet</td>
+                        <td>Jane Austen</td>
+                        <td>Európa</td>
+                        <td>2022</td>
+                        <td>1800</td>
+                        <td>igen</td>
+                        <td><img class="lista-kep" src="kepek/B1442941.jpg" alt="Büszkeség és balítélet"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>A három testőr</td>
+                        <td>Alexandre Dumas</td>
+                        <td>Európa</td>
+                        <td>2023</td>
+                        <td>1990</td>
+                        <td><span class="text-danger fw-bold">Nincs készleten</span></td>
+                        <td><img class="lista-kep" src="kepek/120415558.jpg" alt="A három testőr"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Kafka a tengerparton</td>
+                        <td>Haruki Murakami</td>
+                        <td>Geopen</td>
+                        <td>2017</td>
+                        <td>2200</td>
+                        <td>igen</td>
+                        <td><img class="lista-kep" src="kepek/borito4.jpg" alt="Kafka a tengerparton"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Báró Wenckheim hazatér</td>
+                        <td>Krasznahorkai László</td>
+                        <td>Magvető</td>
+                        <td>2016</td>
+                        <td>2500</td>
+                        <td><span class="text-danger fw-bold">Nincs készleten</span></td>
+                        <td><img class="lista-kep" src="kepek/baro-wenckheim-01-borito.jpg" alt="Báró Wenckheim hazatér"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>11/22/63</td>
+                        <td>Stephen King</td>
+                        <td>Európa</td>
+                        <td>2016</td>
+                        <td>7299</td>
+                        <td>igen</td>
+                        <td><img class="lista-kep" src="kepek/11-22-63-211861.jpg" alt="11/22/63"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Szép új világ</td>
+                        <td>Aldous Huxley</td>
+                        <td>Európa</td>
+                        <td>1932</td>
+                        <td>2100</td>
+                        <td><span class="text-danger fw-bold">Nincs készleten</span></td>
+                        <td><img class="lista-kep" src="kepek/ID250-51713.jpg" alt="Szép új világ"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Az öreg halász és a tenger (új kiadás)</td>
+                        <td>Ernest Hemingway</td>
+                        <td>Libri</td>
+                        <td>2020</td>
+                        <td>1500</td>
+                        <td>igen</td>
+                        <td><img class="lista-kep" src="kepek/6321426_4.jpg" alt="Az öreg halász és a tenger (új kiadás)"></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

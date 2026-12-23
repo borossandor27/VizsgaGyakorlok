@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Utazási csomagok listája – Utazási ajánlatok</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Utazási ajánlatok</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="csomagok.html">Utazási csomagok</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új utazási csomag</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h2 text-center mb-4">Utazási csomagok listája</h1>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle bg-white">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Azonosító</th>
+                        <th scope="col">Csomag neve</th>
+                        <th scope="col">Város</th>
+                        <th scope="col">Ország</th>
+                        <th scope="col">Kontinens</th>
+                        <th scope="col">Indulás</th>
+                        <th scope="col">Éjszakák</th>
+                        <th scope="col">Ár (Ft/fő)</th>
+                        <th scope="col">Max. fő</th>
+                        <th scope="col">Művelet</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Görög nyár</td>
+                        <td>Szantorini</td>
+                        <td>Görögország</td>
+                        <td>Európa</td>
+                        <td>2026-07-10</td>
+                        <td>7</td>
+                        <td>285 000 Ft</td>
+                        <td>30</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Toszkán körutazás</td>
+                        <td>Firenze</td>
+                        <td>Olaszország</td>
+                        <td>Európa</td>
+                        <td>2026-08-03</td>
+                        <td>5</td>
+                        <td>198 000 Ft</td>
+                        <td>20</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Barcelonai hétvége</td>
+                        <td>Barcelona</td>
+                        <td>Spanyolország</td>
+                        <td>Európa</td>
+                        <td>2026-09-19</td>
+                        <td>3</td>
+                        <td>142 000 Ft</td>
+                        <td>40</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Dubaji fény</td>
+                        <td>Dubaj</td>
+                        <td>Egyesült Arab Emírségek</td>
+                        <td>Ázsia</td>
+                        <td>2026-11-14</td>
+                        <td>6</td>
+                        <td>520 000 Ft</td>
+                        <td>15</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Prágai városnézés</td>
+                        <td>Prága</td>
+                        <td>Csehország</td>
+                        <td>Európa</td>
+                        <td>2026-10-04</td>
+                        <td>4</td>
+                        <td>118 000 Ft</td>
+                        <td>25</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Maldív álom</td>
+                        <td>Malé</td>
+                        <td>Maldív-szigetek</td>
+                        <td>Ázsia</td>
+                        <td>2026-06-28</td>
+                        <td>10</td>
+                        <td>890 000 Ft</td>
+                        <td>10</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Athéni emlékek</td>
+                        <td>Athén</td>
+                        <td>Görögország</td>
+                        <td>Európa</td>
+                        <td>2026-05-15</td>
+                        <td>4</td>
+                        <td>164 000 Ft</td>
+                        <td>30</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Krétai pihenés</td>
+                        <td>Heraklion</td>
+                        <td>Görögország</td>
+                        <td>Európa</td>
+                        <td>2026-08-21</td>
+                        <td>8</td>
+                        <td>312 000 Ft</td>
+                        <td>45</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Római vakáció</td>
+                        <td>Róma</td>
+                        <td>Olaszország</td>
+                        <td>Európa</td>
+                        <td>2026-04-24</td>
+                        <td>4</td>
+                        <td>156 000 Ft</td>
+                        <td>35</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Velencei karnevál</td>
+                        <td>Velence</td>
+                        <td>Olaszország</td>
+                        <td>Európa</td>
+                        <td>2026-02-13</td>
+                        <td>3</td>
+                        <td>149 000 Ft</td>
+                        <td>28</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Szicíliai kaland</td>
+                        <td>Palermo</td>
+                        <td>Olaszország</td>
+                        <td>Európa</td>
+                        <td>2026-06-12</td>
+                        <td>7</td>
+                        <td>265 000 Ft</td>
+                        <td>24</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Madridi séták</td>
+                        <td>Madrid</td>
+                        <td>Spanyolország</td>
+                        <td>Európa</td>
+                        <td>2026-05-08</td>
+                        <td>4</td>
+                        <td>171 000 Ft</td>
+                        <td>32</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Mallorcai napsütés</td>
+                        <td>Palma</td>
+                        <td>Spanyolország</td>
+                        <td>Európa</td>
+                        <td>2026-07-24</td>
+                        <td>7</td>
+                        <td>298 000 Ft</td>
+                        <td>50</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Tokiói cseresznyevirág</td>
+                        <td>Tokió</td>
+                        <td>Japán</td>
+                        <td>Ázsia</td>
+                        <td>2026-03-27</td>
+                        <td>9</td>
+                        <td>980 000 Ft</td>
+                        <td>16</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Kiotói templomok</td>
+                        <td>Kiotó</td>
+                        <td>Japán</td>
+                        <td>Ázsia</td>
+                        <td>2026-10-16</td>
+                        <td>8</td>
+                        <td>870 000 Ft</td>
+                        <td>14</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>Piramisok földje</td>
+                        <td>Kairó</td>
+                        <td>Egyiptom</td>
+                        <td>Afrika</td>
+                        <td>2026-11-06</td>
+                        <td>6</td>
+                        <td>342 000 Ft</td>
+                        <td>26</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Vörös-tengeri búvárkodás</td>
+                        <td>Hurghada</td>
+                        <td>Egyiptom</td>
+                        <td>Afrika</td>
+                        <td>2026-09-04</td>
+                        <td>7</td>
+                        <td>274 000 Ft</td>
+                        <td>40</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Brnói kiruccanás</td>
+                        <td>Brno</td>
+                        <td>Csehország</td>
+                        <td>Európa</td>
+                        <td>2026-04-10</td>
+                        <td>2</td>
+                        <td>69 000 Ft</td>
+                        <td>40</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Új növény felvétele – Gyógynövény Nyilvántartó</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Gyógynövények</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Kezdőlap</a></li>
+          <li class="nav-item"><a class="nav-link" href="lista.html">Növények listája</a></li>
+          <li class="nav-item"><a class="nav-link active" href="hozzaadas.html">Új növény</a></li>
+          <li class="nav-item"><a class="nav-link" href="kepek.html">Képek</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-4">
+    <h2>Új növény felvétele</h2>
+    <p class="text-muted">A *-gal jelölt mezők kitöltése kötelező.</p>
+
+
+    <div class="row">
+      <div class="col-md-6">
+
+        <!-- Azonosító (automatikus) -->
+        <div class="mb-3">
+          <label class="form-label">Azonosító (azon)</label>
+          <input type="text" class="form-control" id="azon" disabled
+            placeholder="Automatikusan a következő szabad érték (max+1).">
+        </div>
+
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <label class="form-label">Név *</label>
+            <input type="text" class="form-control" id="nev" placeholder="pl. orvosi kamilla">
+          </div>
+          <div class="col-md-6 mb-3">
+            <label class="form-label">Fajta (latin)</label>
+            <input type="text" class="form-control" id="fajta" placeholder="pl. Matricaria chamomilla">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <label class="form-label">Körméret / Tőátmérő (cm) *</label>
+            <input type="number" class="form-control" id="kormeret" placeholder="pl. 12">
+          </div>
+          <div class="col-md-6 mb-3">
+            <label class="form-label">Gyűjtés éve *</label>
+            <input type="number" class="form-control" id="gyujtes_eve" placeholder="pl. 2023">
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Hasznosítás *</label>
+          <select class="form-select" id="hasznositas">
+            <option value="">Válasszon kategóriát...</option>
+            <option value="gyógyászat">Gyógyászat</option>
+            <option value="élelmiszer">Élelmiszer</option>
+            <option value="kozmetika">Kozmetika</option>
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Lelőhely *</label>
+          <select class="form-select" id="lelohely_id">
+            <option value="">Válasszon lelőhelyet...</option>
+            <option value="1">Eger</option>
+            <option value="2">Miskolc</option>
+            <option value="3">Pécs</option>
+            <option value="4">Debrecen</option>
+            <option value="5">Keszthely</option>
+            <option value="6">Győr</option>
+            <option value="7">Sopron</option>
+            <option value="8">Veszprém</option>
+            <option value="9">Szombathely</option>
+            <option value="10">Kaposvár</option>
+            <option value="11">Esztergom</option>
+            <option value="12">Szeged</option>
+            <option value="13">Nyíregyháza</option>
+            <option value="14">Szekszárd</option>
+            <option value="15">Aggtelek</option>
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Növény fényképének linkje</label>
+          <input type="url" class="form-control" id="url" placeholder="kepek/1.jpg vagy https://...">
+        </div>
+
+        <div class="d-flex gap-2 w-100">
+          <button class="btn btn-primary">Mentés</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <small>Gyógynövény Nyilvántartó Rendszer &copy; 2026</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

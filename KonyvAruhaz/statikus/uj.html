@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Új könyv – Könyváruház</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Könyváruház</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="konyvek.html">Könyvek</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="uj.html">Új könyv</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center mb-4">Új könyv rögzítése</h1>
+        <form class="card p-4 shadow-sm" action="konyvek.html">
+            <div class="row g-3">
+                <div class="col-12 col-md-6">
+                    <label for="cim" class="form-label">Cím</label>
+                    <input type="text" class="form-control" id="cim" name="cim" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="szerzo" class="form-label">Szerző</label>
+                    <input type="text" class="form-control" id="szerzo" name="szerzo" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="kiado_id" class="form-label">Kiadó</label>
+                    <select class="form-select" id="kiado_id" name="kiado_id" required>
+                        <option value="">Válasszon!</option>
+                        <option value="1">Káner</option>
+                        <option value="2">Európa</option>
+                        <option value="3">Kossuth</option>
+                        <option value="4">Móra</option>
+                        <option value="5">Geopen</option>
+                        <option value="6">Magvető</option>
+                        <option value="7">Libri</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="kiadas_ev" class="form-label">Megjelenés</label>
+                    <input type="number" class="form-control" id="kiadas_ev" name="kiadas_ev" min="0" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="ar" class="form-label">Ár (Ft)</label>
+                    <input type="number" class="form-control" id="ar" name="ar" min="0" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="keszleten" class="form-label">Készleten</label>
+                    <select class="form-select" id="keszleten" name="keszleten" required>
+                        <option value="">Válasszon!</option>
+                        <option value="igen">igen</option>
+                        <option value="nem">nem</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="kep" class="form-label">Kép</label>
+                    <input type="text" class="form-control" id="kep" name="kep">
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-tema px-5">Mentés</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vetítések listája – Mozijegyek</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Mozijegyek</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="vetitesek.html">Vetítések</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új vetítés</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h2 text-center mb-4">Vetítések listája</h1>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle bg-white">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Azonosító</th>
+                        <th scope="col">Film címe</th>
+                        <th scope="col">Műfaj</th>
+                        <th scope="col">Időpont</th>
+                        <th scope="col">Terem</th>
+                        <th scope="col">Jegyár (Ft)</th>
+                        <th scope="col">Szabad helyek</th>
+                        <th scope="col">Művelet</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Dűne: Második rész</td>
+                        <td>sci-fi</td>
+                        <td>2026-03-06 15:00:00</td>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>120</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Oppenheimer</td>
+                        <td>dráma</td>
+                        <td>2026-03-06 17:30:00</td>
+                        <td>2</td>
+                        <td>2400</td>
+                        <td>73</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Kung Fu Panda 4</td>
+                        <td>animáció</td>
+                        <td>2026-03-06 20:30:00</td>
+                        <td>3</td>
+                        <td>2900</td>
+                        <td>26</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Fekete Párduc</td>
+                        <td>akció</td>
+                        <td>2026-03-07 15:00:00</td>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>69</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Dűne: Második rész</td>
+                        <td>sci-fi</td>
+                        <td>2026-03-07 17:30:00</td>
+                        <td>2</td>
+                        <td>2400</td>
+                        <td>80</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>A kis hableány</td>
+                        <td>mese</td>
+                        <td>2026-03-07 20:30:00</td>
+                        <td>3</td>
+                        <td>2900</td>
+                        <td>33</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Barbie</td>
+                        <td>vígjáték</td>
+                        <td>2026-03-08 15:00:00</td>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>76</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Oppenheimer</td>
+                        <td>dráma</td>
+                        <td>2026-03-08 17:30:00</td>
+                        <td>2</td>
+                        <td>2400</td>
+                        <td>87</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Kung Fu Panda 4</td>
+                        <td>animáció</td>
+                        <td>2026-03-08 20:30:00</td>
+                        <td>3</td>
+                        <td>2900</td>
+                        <td>40</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Dűne: Második rész</td>
+                        <td>sci-fi</td>
+                        <td>2026-03-09 15:00:00</td>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>83</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Barbie</td>
+                        <td>vígjáték</td>
+                        <td>2026-03-09 17:30:00</td>
+                        <td>2</td>
+                        <td>2400</td>
+                        <td>36</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Fekete Párduc</td>
+                        <td>akció</td>
+                        <td>2026-03-09 20:30:00</td>
+                        <td>3</td>
+                        <td>2900</td>
+                        <td>47</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Dűne: Második rész</td>
+                        <td>sci-fi</td>
+                        <td>2026-03-10 15:00:00</td>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>90</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Oppenheimer</td>
+                        <td>dráma</td>
+                        <td>2026-03-10 17:30:00</td>
+                        <td>2</td>
+                        <td>2400</td>
+                        <td>43</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Kung Fu Panda 4</td>
+                        <td>animáció</td>
+                        <td>2026-03-10 20:30:00</td>
+                        <td>3</td>
+                        <td>2900</td>
+                        <td>54</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>Fekete Párduc</td>
+                        <td>akció</td>
+                        <td>2026-03-11 15:00:00</td>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>97</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Dűne: Második rész</td>
+                        <td>sci-fi</td>
+                        <td>2026-03-11 17:30:00</td>
+                        <td>2</td>
+                        <td>2400</td>
+                        <td>50</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>A kis hableány</td>
+                        <td>mese</td>
+                        <td>2026-03-11 20:30:00</td>
+                        <td>3</td>
+                        <td>2900</td>
+                        <td>3 <span class="badge text-bg-danger">Kevés hely</span></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Barbie</td>
+                        <td>vígjáték</td>
+                        <td>2026-03-12 15:00:00</td>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>104</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>Oppenheimer</td>
+                        <td>dráma</td>
+                        <td>2026-03-12 17:30:00</td>
+                        <td>2</td>
+                        <td>2400</td>
+                        <td>57</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td>Kung Fu Panda 4</td>
+                        <td>animáció</td>
+                        <td>2026-03-12 20:30:00</td>
+                        <td>3</td>
+                        <td>2900</td>
+                        <td>10 <span class="badge text-bg-danger">Kevés hely</span></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td>Dűne: Második rész</td>
+                        <td>sci-fi</td>
+                        <td>2026-03-13 15:00:00</td>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>111</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>23</td>
+                        <td>Barbie</td>
+                        <td>vígjáték</td>
+                        <td>2026-03-13 17:30:00</td>
+                        <td>2</td>
+                        <td>2400</td>
+                        <td>64</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>24</td>
+                        <td>Fekete Párduc</td>
+                        <td>akció</td>
+                        <td>2026-03-13 20:30:00</td>
+                        <td>3</td>
+                        <td>2900</td>
+                        <td>17 <span class="badge text-bg-danger">Kevés hely</span></td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

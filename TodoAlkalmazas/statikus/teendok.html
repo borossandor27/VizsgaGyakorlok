@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Teendők listája – Teendők nyilvántartása (Todo)</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Teendők nyilvántartása (Todo)</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="teendok.html">Teendők</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új teendő</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h2 text-center mb-4">Teendők listája</h1>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle bg-white">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Azonosító</th>
+                        <th scope="col">Megnevezés</th>
+                        <th scope="col">Leírás</th>
+                        <th scope="col">Időpont</th>
+                        <th scope="col">Felelős</th>
+                        <th scope="col">Állapot</th>
+                        <th scope="col">Művelet</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td><s>Projekt kickoff</s></td>
+                        <td>Új projekt indító megbeszélés</td>
+                        <td>2026-02-05 09:00:00</td>
+                        <td>Kiss Anna</td>
+                        <td>kész</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td><s>Orvosi vizsgálat</s></td>
+                        <td>Éves kontroll</td>
+                        <td>2026-02-10 15:30:00</td>
+                        <td>Kiss Anna</td>
+                        <td>kész</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Határidő</td>
+                        <td>Dokumentáció leadása</td>
+                        <td>2026-02-20 23:59:00</td>
+                        <td>Kiss Anna</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Csapatépítő</td>
+                        <td>Bowling est</td>
+                        <td>2026-03-01 18:00:00</td>
+                        <td>Kiss Anna</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Prezentáció</td>
+                        <td>Ügyfél bemutató</td>
+                        <td>2026-03-10 10:00:00</td>
+                        <td>Kiss Anna</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td><s>Sprint tervezés</s></td>
+                        <td>Következő sprint feladatok</td>
+                        <td>2026-02-06 10:00:00</td>
+                        <td>Nagy Béla</td>
+                        <td>kész</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td><s>Fogorvos</s></td>
+                        <td>Kontroll</td>
+                        <td>2026-02-11 08:00:00</td>
+                        <td>Nagy Béla</td>
+                        <td>kész</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Workshop</td>
+                        <td>REST API tervezés</td>
+                        <td>2026-02-18 13:00:00</td>
+                        <td>Nagy Béla</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Release</td>
+                        <td>Verzió kiadás</td>
+                        <td>2026-02-28 17:00:00</td>
+                        <td>Nagy Béla</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Retro</td>
+                        <td>Sprint retrospektív</td>
+                        <td>2026-03-05 16:00:00</td>
+                        <td>Nagy Béla</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td><s>Tanulás</s></td>
+                        <td>SQL gyakorlás</td>
+                        <td>2026-02-07 19:00:00</td>
+                        <td>Tóth Csilla</td>
+                        <td>kész</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Meetup</td>
+                        <td>Tech előadás</td>
+                        <td>2026-02-14 18:00:00</td>
+                        <td>Tóth Csilla</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Vizsga</td>
+                        <td>Backend modul</td>
+                        <td>2026-02-21 09:00:00</td>
+                        <td>Tóth Csilla</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Határidő</td>
+                        <td>Projekt beadás</td>
+                        <td>2026-02-27 23:59:00</td>
+                        <td>Tóth Csilla</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Interjú</td>
+                        <td>Állásinterjú</td>
+                        <td>2026-03-06 11:00:00</td>
+                        <td>Tóth Csilla</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td><s>Edzés</s></td>
+                        <td>Kondi</td>
+                        <td>2026-02-05 17:30:00</td>
+                        <td>Szabó Dániel</td>
+                        <td>kész</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td><s>Bevásárlás</s></td>
+                        <td>Heti nagybevásárlás</td>
+                        <td>2026-02-08 10:00:00</td>
+                        <td>Szabó Dániel</td>
+                        <td>kész</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Tanulás</td>
+                        <td>C# gyakorlás</td>
+                        <td>2026-02-15 18:00:00</td>
+                        <td>Szabó Dániel</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Határidő</td>
+                        <td>WinForms projekt</td>
+                        <td>2026-02-25 23:00:00</td>
+                        <td>Szabó Dániel</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>Mozi</td>
+                        <td>Premier film</td>
+                        <td>2026-03-02 20:00:00</td>
+                        <td>Szabó Dániel</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td><s>Meeting</s></td>
+                        <td>HR megbeszélés</td>
+                        <td>2026-02-06 14:00:00</td>
+                        <td>Varga Eszter</td>
+                        <td>kész</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td>Prezentáció</td>
+                        <td>Belső demo</td>
+                        <td>2026-02-12 09:30:00</td>
+                        <td>Varga Eszter</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>23</td>
+                        <td>Határidő</td>
+                        <td>Tesztelési jegyzőkönyv</td>
+                        <td>2026-02-22 23:59:00</td>
+                        <td>Varga Eszter</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>24</td>
+                        <td>Csapatlunch</td>
+                        <td>Közös ebéd</td>
+                        <td>2026-02-26 12:00:00</td>
+                        <td>Varga Eszter</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>25</td>
+                        <td>Workshop</td>
+                        <td>UI/UX</td>
+                        <td>2026-03-04 10:00:00</td>
+                        <td>Varga Eszter</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>26</td>
+                        <td><s>Meeting</s></td>
+                        <td>Vezetői egyeztetés</td>
+                        <td>2026-02-07 11:00:00</td>
+                        <td>Horváth Ferenc</td>
+                        <td>kész</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>27</td>
+                        <td>Határidő</td>
+                        <td>Riport leadás</td>
+                        <td>2026-02-16 23:59:00</td>
+                        <td>Horváth Ferenc</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>28</td>
+                        <td>Utazás</td>
+                        <td>Üzleti út</td>
+                        <td>2026-02-19 06:00:00</td>
+                        <td>Horváth Ferenc</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>29</td>
+                        <td>Visszatérés</td>
+                        <td>Hazautazás</td>
+                        <td>2026-02-21 20:00:00</td>
+                        <td>Horváth Ferenc</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>30</td>
+                        <td>Prezentáció</td>
+                        <td>Eredmények bemutatása</td>
+                        <td>2026-03-03 09:00:00</td>
+                        <td>Horváth Ferenc</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>31</td>
+                        <td><s>Tanulás</s></td>
+                        <td>Node.js</td>
+                        <td>2026-02-08 18:00:00</td>
+                        <td>Molnár Gabriella</td>
+                        <td>kész</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>32</td>
+                        <td>Hackathon</td>
+                        <td>24 órás kódolás</td>
+                        <td>2026-02-15 09:00:00</td>
+                        <td>Molnár Gabriella</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>33</td>
+                        <td>Pihenés</td>
+                        <td>Szabadnap</td>
+                        <td>2026-02-17 00:00:00</td>
+                        <td>Molnár Gabriella</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>34</td>
+                        <td>Határidő</td>
+                        <td>Hackathon leadás</td>
+                        <td>2026-02-16 23:59:00</td>
+                        <td>Molnár Gabriella</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>35</td>
+                        <td>Bemutató</td>
+                        <td>Projekt prezentáció</td>
+                        <td>2026-03-01 14:00:00</td>
+                        <td>Molnár Gabriella</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>36</td>
+                        <td><s>Meeting</s></td>
+                        <td>Ügyfél egyeztetés</td>
+                        <td>2026-02-09 10:00:00</td>
+                        <td>Kovács Imre</td>
+                        <td>kész</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>37</td>
+                        <td>Határidő</td>
+                        <td>Szerződés aláírás</td>
+                        <td>2026-02-13 12:00:00</td>
+                        <td>Kovács Imre</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>38</td>
+                        <td>Admin</td>
+                        <td>Számlázás</td>
+                        <td>2026-02-18 09:00:00</td>
+                        <td>Kovács Imre</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>39</td>
+                        <td>Prezentáció</td>
+                        <td>Éves terv</td>
+                        <td>2026-02-24 15:00:00</td>
+                        <td>Kovács Imre</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>40</td>
+                        <td>Szabadság</td>
+                        <td>Pihenés</td>
+                        <td>2026-03-07 00:00:00</td>
+                        <td>Kovács Imre</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>41</td>
+                        <td><s>Edzés</s></td>
+                        <td>Futás</td>
+                        <td>2026-02-05 06:30:00</td>
+                        <td>Balogh Júlia</td>
+                        <td>kész</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>42</td>
+                        <td>Orvos</td>
+                        <td>Szemészet</td>
+                        <td>2026-02-12 16:00:00</td>
+                        <td>Balogh Júlia</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>43</td>
+                        <td>Határidő</td>
+                        <td>Projekt zárás</td>
+                        <td>2026-02-20 18:00:00</td>
+                        <td>Balogh Júlia</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>44</td>
+                        <td>Kirándulás</td>
+                        <td>Hétvégi túra</td>
+                        <td>2026-03-08 08:00:00</td>
+                        <td>Balogh Júlia</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>45</td>
+                        <td><s>Meeting</s></td>
+                        <td>Napi standup</td>
+                        <td>2026-02-05 09:15:00</td>
+                        <td>Papp László</td>
+                        <td>kész</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>46</td>
+                        <td><s>Tanulás</s></td>
+                        <td>Adatbázis optimalizálás</td>
+                        <td>2026-02-11 19:00:00</td>
+                        <td>Papp László</td>
+                        <td>kész</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>47</td>
+                        <td>Határidő</td>
+                        <td>Indexelési terv</td>
+                        <td>2026-02-23 23:59:00</td>
+                        <td>Papp László</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>48</td>
+                        <td>Workshop</td>
+                        <td>Biztonság</td>
+                        <td>2026-02-27 10:00:00</td>
+                        <td>Papp László</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>49</td>
+                        <td>Prezentáció</td>
+                        <td>Záró előadás</td>
+                        <td>2026-03-09 11:00:00</td>
+                        <td>Papp László</td>
+                        <td>nyitott</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

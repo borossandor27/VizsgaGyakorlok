@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f6f7f9;
+}
+
+.start {
+    min-height: 420px;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* Az új szelektorokat innentől helyezze el! */
+
+/* Az aktuális oldal menüpontja */
+.navbar-nav .nav-link.active {
+    color: rgb(29, 150, 80);
+    font-weight: bold;
+}
+
+/* A kezdőlap háttérképe: nem ismétlődik, és kitölti az elemet */
+.start {
+    background-image: url('kepek/hatter.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.start-szoveg {
+    display: inline-block;
+    padding: 24px;
+    border-radius: 8px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.62);
+}
+
+.btn-tema,
+.btn-tema:hover {
+    color: white;
+    background-color: rgb(29, 150, 80);
+}
+
+.btn-tema:hover {
+    filter: brightness(0.85);
+}
+
+.urlap {
+    max-width: 860px;
+}
+
+.table th {
+    white-space: nowrap;
+}

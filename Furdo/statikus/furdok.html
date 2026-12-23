@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fürdők listája</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark furdo-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Öregfürdők</a>
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Kezdőlap</a></li>
+          <li class="nav-item"><a class="nav-link active" href="furdok.html">Fürdők listája</a></li>
+          <li class="nav-item"><a class="nav-link" href="hozzaadas.html">Új fürdő</a></li>
+          <li class="nav-item"><a class="nav-link" href="kepek.html">Képek</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-4">
+    <h2 class="mb-3">Fürdők listája</h2>
+    <p class="text-muted">Rekordok száma: 45</p>
+
+    <div class="table-responsive">
+      <table class="table table-striped table-hover align-middle">
+        <thead class="table-dark">
+          <tr>
+            <th>Azonosító</th>
+            <th>Fürdő neve</th>
+            <th>Típus</th>
+            <th>Belépőjegy</th>
+            <th>Nyitás éve</th>
+            <th>Város</th>
+            <th>Kép</th>
+            <th>Művelet</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Széchenyi Gyógyfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>4 600 Ft</td>
+            <td>1913</td>
+            <td>Budapest</td>
+            <td><a href="kepek/1.jpg" class="btn btn-sm btn-outline-primary">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Gellért Gyógyfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>5 200 Ft</td>
+            <td>1918</td>
+            <td>Budapest</td>
+            <td><a href="kepek/2.jpg" class="btn btn-sm btn-outline-primary">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Rudas Gyógyfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 800 Ft</td>
+            <td>1550</td>
+            <td>Budapest</td>
+            <td><a href="kepek/3.jpg" class="btn btn-sm btn-outline-primary">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Lukács Gyógyfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 600 Ft</td>
+            <td>1884</td>
+            <td>Budapest</td>
+            <td><a href="kepek/4.jpg" class="btn btn-sm btn-outline-primary">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Palatinus Strandfürdő</td>
+            <td><span class="badge bg-secondary">strand</span></td>
+            <td>2 900 Ft</td>
+            <td>1919</td>
+            <td>Budapest</td>
+            <td><a href="kepek/5.jpg" class="btn btn-sm btn-outline-primary">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Dagály Strandfürdő</td>
+            <td><span class="badge bg-secondary">strand</span></td>
+            <td>3 100 Ft</td>
+            <td>1948</td>
+            <td>Budapest</td>
+            <td><a href="kepek/6.jpg" class="btn btn-sm btn-outline-primary">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>Paskál Fürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>2 800 Ft</td>
+            <td>1982</td>
+            <td>Budapest</td>
+            <td><a href="kepek/7.jpg" class="btn btn-sm btn-outline-primary">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>Római Strandfürdő</td>
+            <td><span class="badge bg-secondary">strand</span></td>
+            <td>2 500 Ft</td>
+            <td>1924</td>
+            <td>Budapest</td>
+            <td><a href="kepek/8.jpg" class="btn btn-sm btn-outline-primary">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>Hévízi Tófürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>5 400 Ft</td>
+            <td>1795</td>
+            <td>Hévíz</td>
+            <td><a href="kepek/9.jpg" class="btn btn-sm btn-outline-primary">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td>Aquaticum Debrecen</td>
+            <td><span class="badge bg-secondary">élményfürdő</span></td>
+            <td>4 200 Ft</td>
+            <td>2001</td>
+            <td>Debrecen</td>
+            <td><a href="kepek/10.jpg" class="btn btn-sm btn-outline-primary">Megnyitás</a></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>11</td>
+            <td>Miskolctapolcai Barlangfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 600 Ft</td>
+            <td>1959</td>
+            <td>Miskolc</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>12</td>
+            <td>Élővíz Fürdő Miskolc</td>
+            <td><span class="badge bg-secondary">strand</span></td>
+            <td>2 200 Ft</td>
+            <td>2005</td>
+            <td>Miskolc</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>13</td>
+            <td>Hungarospa Hajdúszoboszló</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>4 800 Ft</td>
+            <td>1925</td>
+            <td>Hajdúszoboszló</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>14</td>
+            <td>Sárvári Gyógyfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 900 Ft</td>
+            <td>1988</td>
+            <td>Sárvár</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>15</td>
+            <td>Bükfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>4 100 Ft</td>
+            <td>1975</td>
+            <td>Bük</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>16</td>
+            <td>Zalakarosi Fürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>4 300 Ft</td>
+            <td>1994</td>
+            <td>Zalakaros</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>17</td>
+            <td>Városi Termálfürdő Gyula</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 200 Ft</td>
+            <td>1961</td>
+            <td>Gyula</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>18</td>
+            <td>Tatai Fürdők</td>
+            <td><span class="badge bg-secondary">strand</span></td>
+            <td>2 800 Ft</td>
+            <td>1954</td>
+            <td>Tata</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>19</td>
+            <td>Soproni Lővérek Fürdő</td>
+            <td><span class="badge bg-secondary">strand</span></td>
+            <td>2 600 Ft</td>
+            <td>1968</td>
+            <td>Sopron</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>20</td>
+            <td>Anna Gyógyfürdő Balatonfüred</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 500 Ft</td>
+            <td>1937</td>
+            <td>Balatonfüred</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>21</td>
+            <td>Zalaegerszegi Termálfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 000 Ft</td>
+            <td>2000</td>
+            <td>Zalaegerszeg</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>22</td>
+            <td>Esztergomi Termálfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>2 900 Ft</td>
+            <td>1997</td>
+            <td>Esztergom</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>23</td>
+            <td>Mosonmagyaróvári Termálfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 300 Ft</td>
+            <td>1986</td>
+            <td>Mosonmagyaróvár</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>24</td>
+            <td>Cserkeszőlői Termálfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 100 Ft</td>
+            <td>1978</td>
+            <td>Cserkeszőlő</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>25</td>
+            <td>Zsóry Fürdő Mezőkövesd</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 400 Ft</td>
+            <td>1930</td>
+            <td>Mezőkövesd</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>26</td>
+            <td>Aquapark Debrecen</td>
+            <td><span class="badge bg-secondary">élményfürdő</span></td>
+            <td>4 500 Ft</td>
+            <td>2015</td>
+            <td>Debrecen</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>27</td>
+            <td>Eger Termálfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 700 Ft</td>
+            <td>1962</td>
+            <td>Eger</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>28</td>
+            <td>Dobogó Gyógy- és Strandfürdő Eger</td>
+            <td><span class="badge bg-secondary">strand</span></td>
+            <td>2 700 Ft</td>
+            <td>1973</td>
+            <td>Eger</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>29</td>
+            <td>Pécs Hőközpont Fürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 200 Ft</td>
+            <td>2003</td>
+            <td>Pécs</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>30</td>
+            <td>Győri Termálfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 000 Ft</td>
+            <td>1985</td>
+            <td>Győr</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>31</td>
+            <td>Nyíregyháza Sóstói Gyógyfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 100 Ft</td>
+            <td>1948</td>
+            <td>Nyíregyháza</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>32</td>
+            <td>Bugaci Termálfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>2 400 Ft</td>
+            <td>2009</td>
+            <td>Kecskemét</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>33</td>
+            <td>Szeged Napfényfürdő Aquapolis</td>
+            <td><span class="badge bg-secondary">élményfürdő</span></td>
+            <td>4 700 Ft</td>
+            <td>2011</td>
+            <td>Szeged</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>34</td>
+            <td>Bogácsi Gyógyfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>2 900 Ft</td>
+            <td>1968</td>
+            <td>Bogács</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>35</td>
+            <td>Kehidakustányi Gyógyfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 600 Ft</td>
+            <td>1998</td>
+            <td>Kehidakustány</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>36</td>
+            <td>Aquasziget Sopron</td>
+            <td><span class="badge bg-secondary">élményfürdő</span></td>
+            <td>4 000 Ft</td>
+            <td>2007</td>
+            <td>Sopron</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>37</td>
+            <td>Velencei-tó Termálfürdő</td>
+            <td><span class="badge bg-secondary">strand</span></td>
+            <td>2 600 Ft</td>
+            <td>2004</td>
+            <td>Tata</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>38</td>
+            <td>Miskolc Aquaworld</td>
+            <td><span class="badge bg-secondary">élményfürdő</span></td>
+            <td>4 400 Ft</td>
+            <td>2019</td>
+            <td>Miskolc</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>39</td>
+            <td>Győr Aquapark</td>
+            <td><span class="badge bg-secondary">élményfürdő</span></td>
+            <td>4 600 Ft</td>
+            <td>2014</td>
+            <td>Győr</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>40</td>
+            <td>Pécs Aquapark</td>
+            <td><span class="badge bg-secondary">élményfürdő</span></td>
+            <td>4 200 Ft</td>
+            <td>2012</td>
+            <td>Pécs</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>41</td>
+            <td>Nyíregyházi Aquarius Fürdő</td>
+            <td><span class="badge bg-secondary">élményfürdő</span></td>
+            <td>3 900 Ft</td>
+            <td>2008</td>
+            <td>Nyíregyháza</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>42</td>
+            <td>Kecskeméti Élményfürdő</td>
+            <td><span class="badge bg-secondary">élményfürdő</span></td>
+            <td>3 800 Ft</td>
+            <td>2016</td>
+            <td>Kecskemét</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>43</td>
+            <td>Szegedi Termálfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>2 800 Ft</td>
+            <td>1958</td>
+            <td>Szeged</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>44</td>
+            <td>Veli Bej Gyógyfürdő</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>4 200 Ft</td>
+            <td>1574</td>
+            <td>Budapest</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+          <tr>
+            <td>45</td>
+            <td>Királyok Fürdője</td>
+            <td><span class="badge bg-secondary">gyógyfürdő</span></td>
+            <td>3 500 Ft</td>
+            <td>1565</td>
+            <td>Budapest</td>
+            <td><span class="text-muted fst-italic">Nincs kép</span></td>
+            <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="mt-3 text-muted small">
+      <strong>Megjegyzés:</strong> statikus oldal, nem kapcsolódik adatbázishoz.
+    </p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

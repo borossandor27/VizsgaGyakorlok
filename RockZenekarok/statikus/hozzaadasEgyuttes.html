@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Együttes feltöltése</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Rock zenekarok</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőoldal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="zenekarok.html">A rock zene nagy csapatai</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="hozzaadasEgyuttes.html">Együttes feltöltése</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center">Egy új együttes rögzítése</h1>
+        <p class="text-center">Töltse ki az összes mezőt, majd kattintson a Feltöltés gombra!</p>
+        <form class="card p-4 shadow-sm" action="zenekarok.html">
+            <div class="mb-3">
+                <label for="nev" class="form-label">Az együttes neve</label>
+                <input type="text" class="form-control" id="nev" name="nev" required>
+            </div>
+            <div class="mb-3">
+                <label for="stilus" class="form-label">A zenekar stílusa</label>
+                <select class="form-select" id="stilus" name="stilus" required>
+                    <option value="">Kérem, válasszon!</option>
+                    <option value="1">Rock</option>
+                    <option value="2">Hard rock</option>
+                    <option value="3">Progresszív rock</option>
+                    <option value="4">Pszichedelikus rock</option>
+                    <option value="5">Alternatív rock</option>
+                    <option value="6">Punk rock</option>
+                    <option value="7">Dzsesszrock</option>
+                    <option value="8">Heavy metal</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label for="orszag" class="form-label">Az együttes országa</label>
+                <input type="text" class="form-control" id="orszag" name="orszag" required>
+            </div>
+            <div class="mb-3">
+                <label for="varos" class="form-label">Az együttes városa</label>
+                <input type="text" class="form-control" id="varos" name="varos" required>
+            </div>
+            <div class="mb-3">
+                <label for="evek" class="form-label">Aktív évek</label>
+                <input type="text" class="form-control" id="evek" name="evek" required>
+            </div>
+            <div class="mb-3">
+                <label for="tagok" class="form-label">Tagok</label>
+                <textarea class="form-control" id="tagok" name="tagok" rows="2" required></textarea>
+            </div>
+            <div class="mb-3">
+                <label for="siker" class="form-label">Legsikeresebb album</label>
+                <input type="text" class="form-control" id="siker" name="siker" required>
+            </div>
+            <div class="mb-3">
+                <label for="kep_url" class="form-label">Az együttes fényképének linkje</label>
+                <input type="url" class="form-control" id="kep_url" name="kep_url" required>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-secondary px-5">Feltöltés</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

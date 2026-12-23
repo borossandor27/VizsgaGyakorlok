@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zeneszámok listája – Zenelejátszó</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Zenelejátszó</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="zeneszamok.html">Zeneszámok</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új zeneszám</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h2 text-center mb-4">Zeneszámok listája</h1>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle bg-white">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Azonosító</th>
+                        <th scope="col">Cím</th>
+                        <th scope="col">Előadó</th>
+                        <th scope="col">Hossz (mp)</th>
+                        <th scope="col">Műfaj</th>
+                        <th scope="col">Kiadás éve</th>
+                        <th scope="col">Művelet</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Blinding Lights</td>
+                        <td>The Weeknd</td>
+                        <td>3:20</td>
+                        <td>Pop</td>
+                        <td>2019</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Believer</td>
+                        <td>Imagine Dragons</td>
+                        <td>3:24</td>
+                        <td>Rock</td>
+                        <td>2017</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Shape of You</td>
+                        <td>Ed Sheeran</td>
+                        <td>3:53</td>
+                        <td>Pop</td>
+                        <td>2017</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Bohemian Rhapsody</td>
+                        <td>Queen</td>
+                        <td>5:54</td>
+                        <td>Rock</td>
+                        <td>1975</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Billie Jean</td>
+                        <td>Michael Jackson</td>
+                        <td>4:54</td>
+                        <td>Pop</td>
+                        <td>1982</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Smells Like Teen Spirit</td>
+                        <td>Nirvana</td>
+                        <td>5:01</td>
+                        <td>Alternatív rock</td>
+                        <td>1991</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Hotel California</td>
+                        <td>Eagles</td>
+                        <td>6:31</td>
+                        <td>Rock</td>
+                        <td>1976</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Rolling in the Deep</td>
+                        <td>Adele</td>
+                        <td>3:48</td>
+                        <td>Pop</td>
+                        <td>2010</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Uptown Funk</td>
+                        <td>Mark Ronson</td>
+                        <td>4:30</td>
+                        <td>Pop</td>
+                        <td>2014</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Radioactive</td>
+                        <td>Imagine Dragons</td>
+                        <td>3:07</td>
+                        <td>Rock</td>
+                        <td>2012</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Yellow</td>
+                        <td>Coldplay</td>
+                        <td>4:29</td>
+                        <td>Alternatív rock</td>
+                        <td>2000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Viva la Vida</td>
+                        <td>Coldplay</td>
+                        <td>4:02</td>
+                        <td>Alternatív rock</td>
+                        <td>2008</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Perfect</td>
+                        <td>Ed Sheeran</td>
+                        <td>4:23</td>
+                        <td>Pop</td>
+                        <td>2017</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Take On Me</td>
+                        <td>a-ha</td>
+                        <td>3:45</td>
+                        <td>Pop</td>
+                        <td>1985</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Numb</td>
+                        <td>Linkin Park</td>
+                        <td>3:07</td>
+                        <td>Alternatív rock</td>
+                        <td>2003</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>In the End</td>
+                        <td>Linkin Park</td>
+                        <td>3:36</td>
+                        <td>Alternatív rock</td>
+                        <td>2000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Wonderwall</td>
+                        <td>Oasis</td>
+                        <td>4:19</td>
+                        <td>Alternatív rock</td>
+                        <td>1995</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>One More Time</td>
+                        <td>Daft Punk</td>
+                        <td>5:20</td>
+                        <td>Elektronikus</td>
+                        <td>2000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Get Lucky</td>
+                        <td>Daft Punk</td>
+                        <td>6:09</td>
+                        <td>Elektronikus</td>
+                        <td>2013</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>Levels</td>
+                        <td>Avicii</td>
+                        <td>3:22</td>
+                        <td>Elektronikus</td>
+                        <td>2011</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td>Another One Bites the Dust</td>
+                        <td>Queen</td>
+                        <td>3:35</td>
+                        <td>Rock</td>
+                        <td>1980</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

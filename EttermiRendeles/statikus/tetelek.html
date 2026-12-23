@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rendelési tételek listája – Éttermi rendelések</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Éttermi rendelések</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="tetelek.html">Rendelési tételek</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új rendelési tétel</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h2 text-center mb-4">Rendelési tételek listája</h1>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle bg-white">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Azonosító</th>
+                        <th scope="col">Asztal</th>
+                        <th scope="col">Étel</th>
+                        <th scope="col">Kategória</th>
+                        <th scope="col">Egységár (Ft)</th>
+                        <th scope="col">Mennyiség</th>
+                        <th scope="col">Állapot</th>
+                        <th scope="col">Időpont</th>
+                        <th scope="col">Érték (Ft)</th>
+                        <th scope="col">Művelet</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>1</td>
+                        <td>Gulyásleves</td>
+                        <td>Előételek</td>
+                        <td>1890</td>
+                        <td>1</td>
+                        <td>folyamatban</td>
+                        <td>2025-06-28 14:22:17</td>
+                        <td>1 890</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>1</td>
+                        <td>Ásványvíz</td>
+                        <td>Italok</td>
+                        <td>490</td>
+                        <td>1</td>
+                        <td>folyamatban</td>
+                        <td>2025-06-28 14:22:17</td>
+                        <td>490</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>2</td>
+                        <td>Somlói galuska</td>
+                        <td>Desszertek</td>
+                        <td>1290</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 14:22:17</td>
+                        <td>1 290</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>2</td>
+                        <td>Rántott sajt</td>
+                        <td>Főételek</td>
+                        <td>2290</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 14:22:17</td>
+                        <td>2 290</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>2</td>
+                        <td>Ásványvíz</td>
+                        <td>Italok</td>
+                        <td>490</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 14:22:17</td>
+                        <td>490</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>3</td>
+                        <td>Rántott sajt</td>
+                        <td>Főételek</td>
+                        <td>2290</td>
+                        <td>1</td>
+                        <td>fizetve</td>
+                        <td>2025-06-28 14:22:17</td>
+                        <td>2 290</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>3</td>
+                        <td>Ásványvíz</td>
+                        <td>Italok</td>
+                        <td>490</td>
+                        <td>1</td>
+                        <td>fizetve</td>
+                        <td>2025-06-28 14:22:17</td>
+                        <td>490</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>1</td>
+                        <td>Gulyásleves extra</td>
+                        <td>Előételek</td>
+                        <td>2090</td>
+                        <td>1</td>
+                        <td>folyamatban</td>
+                        <td>2025-06-28 16:50:36</td>
+                        <td>2 090</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>2</td>
+                        <td>Somlói deluxe</td>
+                        <td>Desszertek</td>
+                        <td>1490</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 16:50:36</td>
+                        <td>1 490</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>2</td>
+                        <td>Rántott sajt dupla</td>
+                        <td>Főételek</td>
+                        <td>2590</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 16:50:36</td>
+                        <td>2 590</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>3</td>
+                        <td>Szódavíz</td>
+                        <td>Italok</td>
+                        <td>390</td>
+                        <td>2</td>
+                        <td>fizetve</td>
+                        <td>2025-06-28 16:50:36</td>
+                        <td>780</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>1</td>
+                        <td>Gulyásleves</td>
+                        <td>Előételek</td>
+                        <td>1890</td>
+                        <td>1</td>
+                        <td>folyamatban</td>
+                        <td>2025-06-28 12:22:17</td>
+                        <td>1 890</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>1</td>
+                        <td>Ásványvíz</td>
+                        <td>Italok</td>
+                        <td>490</td>
+                        <td>1</td>
+                        <td>folyamatban</td>
+                        <td>2025-06-28 12:22:17</td>
+                        <td>490</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>2</td>
+                        <td>Somlói galuska</td>
+                        <td>Desszertek</td>
+                        <td>1290</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 12:22:17</td>
+                        <td>1 290</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>2</td>
+                        <td>Rántott sajt</td>
+                        <td>Főételek</td>
+                        <td>2290</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 12:22:17</td>
+                        <td>2 290</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>2</td>
+                        <td>Ásványvíz</td>
+                        <td>Italok</td>
+                        <td>490</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 12:22:17</td>
+                        <td>490</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>3</td>
+                        <td>Rántott sajt</td>
+                        <td>Főételek</td>
+                        <td>2290</td>
+                        <td>1</td>
+                        <td>fizetve</td>
+                        <td>2025-06-28 12:22:17</td>
+                        <td>2 290</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>3</td>
+                        <td>Ásványvíz</td>
+                        <td>Italok</td>
+                        <td>490</td>
+                        <td>1</td>
+                        <td>fizetve</td>
+                        <td>2025-06-28 12:22:17</td>
+                        <td>490</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>1</td>
+                        <td>Gulyásleves extra</td>
+                        <td>Előételek</td>
+                        <td>2090</td>
+                        <td>1</td>
+                        <td>folyamatban</td>
+                        <td>2025-06-28 14:50:36</td>
+                        <td>2 090</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>2</td>
+                        <td>Somlói deluxe</td>
+                        <td>Desszertek</td>
+                        <td>1490</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 14:50:36</td>
+                        <td>1 490</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td>2</td>
+                        <td>Rántott sajt dupla</td>
+                        <td>Főételek</td>
+                        <td>2590</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 14:50:36</td>
+                        <td>2 590</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td>3</td>
+                        <td>Szódavíz</td>
+                        <td>Italok</td>
+                        <td>390</td>
+                        <td>2</td>
+                        <td>fizetve</td>
+                        <td>2025-06-28 14:50:36</td>
+                        <td>780</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>23</td>
+                        <td>1</td>
+                        <td>Gulyásleves</td>
+                        <td>Előételek</td>
+                        <td>1890</td>
+                        <td>1</td>
+                        <td>folyamatban</td>
+                        <td>2025-06-28 12:22:17</td>
+                        <td>1 890</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>24</td>
+                        <td>1</td>
+                        <td>Ásványvíz</td>
+                        <td>Italok</td>
+                        <td>490</td>
+                        <td>1</td>
+                        <td>folyamatban</td>
+                        <td>2025-06-28 12:22:17</td>
+                        <td>490</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>25</td>
+                        <td>2</td>
+                        <td>Somlói galuska</td>
+                        <td>Desszertek</td>
+                        <td>1290</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 12:22:17</td>
+                        <td>1 290</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>26</td>
+                        <td>2</td>
+                        <td>Rántott sajt</td>
+                        <td>Főételek</td>
+                        <td>2290</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 12:22:17</td>
+                        <td>2 290</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>27</td>
+                        <td>2</td>
+                        <td>Ásványvíz</td>
+                        <td>Italok</td>
+                        <td>490</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 12:22:17</td>
+                        <td>490</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>28</td>
+                        <td>3</td>
+                        <td>Rántott sajt</td>
+                        <td>Főételek</td>
+                        <td>2290</td>
+                        <td>1</td>
+                        <td>fizetve</td>
+                        <td>2025-06-28 12:22:17</td>
+                        <td>2 290</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>29</td>
+                        <td>3</td>
+                        <td>Ásványvíz</td>
+                        <td>Italok</td>
+                        <td>490</td>
+                        <td>1</td>
+                        <td>fizetve</td>
+                        <td>2025-06-28 12:22:17</td>
+                        <td>490</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>30</td>
+                        <td>1</td>
+                        <td>Gulyásleves extra</td>
+                        <td>Előételek</td>
+                        <td>2090</td>
+                        <td>1</td>
+                        <td>folyamatban</td>
+                        <td>2025-06-28 14:50:36</td>
+                        <td>2 090</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>31</td>
+                        <td>2</td>
+                        <td>Somlói deluxe</td>
+                        <td>Desszertek</td>
+                        <td>1490</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 14:50:36</td>
+                        <td>1 490</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>32</td>
+                        <td>2</td>
+                        <td>Rántott sajt dupla</td>
+                        <td>Főételek</td>
+                        <td>2590</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-28 14:50:36</td>
+                        <td>2 590</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>33</td>
+                        <td>3</td>
+                        <td>Szódavíz</td>
+                        <td>Italok</td>
+                        <td>390</td>
+                        <td>2</td>
+                        <td>fizetve</td>
+                        <td>2025-06-28 14:50:36</td>
+                        <td>780</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>34</td>
+                        <td>4</td>
+                        <td>Cola</td>
+                        <td>Italok</td>
+                        <td>690</td>
+                        <td>1</td>
+                        <td>folyamatban</td>
+                        <td>2025-06-29 13:15:00</td>
+                        <td>690</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>35</td>
+                        <td>4</td>
+                        <td>Cézár saláta</td>
+                        <td>Saláták</td>
+                        <td>2190</td>
+                        <td>1</td>
+                        <td>folyamatban</td>
+                        <td>2025-06-29 13:15:00</td>
+                        <td>2 190</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>36</td>
+                        <td>4</td>
+                        <td>Rántott csirke</td>
+                        <td>Frissensült ételek</td>
+                        <td>2390</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-29 13:30:00</td>
+                        <td>2 390</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>37</td>
+                        <td>4</td>
+                        <td>Sült krumpli</td>
+                        <td>Frissensült ételek</td>
+                        <td>1290</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-29 13:30:00</td>
+                        <td>1 290</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>38</td>
+                        <td>5</td>
+                        <td>Narancslé</td>
+                        <td>Italok</td>
+                        <td>790</td>
+                        <td>1</td>
+                        <td>fizetve</td>
+                        <td>2025-06-29 14:00:00</td>
+                        <td>790</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>39</td>
+                        <td>5</td>
+                        <td>Töltött paprika</td>
+                        <td>Vega ételek</td>
+                        <td>1990</td>
+                        <td>1</td>
+                        <td>fizetve</td>
+                        <td>2025-06-29 14:00:00</td>
+                        <td>1 990</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>40</td>
+                        <td>5</td>
+                        <td>Szódavíz</td>
+                        <td>Italok</td>
+                        <td>390</td>
+                        <td>1</td>
+                        <td>folyamatban</td>
+                        <td>2025-06-29 14:20:00</td>
+                        <td>390</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>41</td>
+                        <td>5</td>
+                        <td>Halászlé</td>
+                        <td>Levesek</td>
+                        <td>2490</td>
+                        <td>1</td>
+                        <td>folyamatban</td>
+                        <td>2025-06-29 14:20:00</td>
+                        <td>2 490</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>42</td>
+                        <td>6</td>
+                        <td>Palacsinta</td>
+                        <td>Desszertek</td>
+                        <td>890</td>
+                        <td>2</td>
+                        <td>elkészült</td>
+                        <td>2025-06-29 15:00:00</td>
+                        <td>1 780</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>43</td>
+                        <td>6</td>
+                        <td>Ásványvíz</td>
+                        <td>Italok</td>
+                        <td>490</td>
+                        <td>1</td>
+                        <td>elkészült</td>
+                        <td>2025-06-29 15:00:00</td>
+                        <td>490</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

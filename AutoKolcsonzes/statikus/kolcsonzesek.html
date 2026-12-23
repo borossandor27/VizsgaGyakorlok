@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kölcsönzések listája – Autókölcsönzés</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Autókölcsönzés</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="kolcsonzesek.html">Kölcsönzések</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új kölcsönzés</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h2 text-center mb-4">Kölcsönzések listája</h1>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle bg-white">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Azonosító</th>
+                        <th scope="col">Ügyfél</th>
+                        <th scope="col">Márka</th>
+                        <th scope="col">Modell</th>
+                        <th scope="col">Napi díj (Ft)</th>
+                        <th scope="col">Kezdete</th>
+                        <th scope="col">Vége</th>
+                        <th scope="col">Fizetendő (Ft)</th>
+                        <th scope="col">Művelet</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Kovács János</td>
+                        <td>Volkswagen</td>
+                        <td>Golf 8</td>
+                        <td>18000</td>
+                        <td>2025-01-10</td>
+                        <td>2025-01-15</td>
+                        <td>90 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Nagy Andrea</td>
+                        <td>Toyota</td>
+                        <td>Corolla</td>
+                        <td>22000</td>
+                        <td>2025-01-12</td>
+                        <td>2025-01-20</td>
+                        <td>176 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Tóth Péter</td>
+                        <td>Tesla</td>
+                        <td>Model 3</td>
+                        <td>45000</td>
+                        <td>2025-02-01</td>
+                        <td>2025-02-05</td>
+                        <td>180 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Szabó Zoltán</td>
+                        <td>Ford</td>
+                        <td>Transit</td>
+                        <td>25000</td>
+                        <td>2025-02-10</td>
+                        <td>2025-02-12</td>
+                        <td>50 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Kiss Mária</td>
+                        <td>BMW</td>
+                        <td>X5</td>
+                        <td>55000</td>
+                        <td>2025-03-05</td>
+                        <td>2025-03-10</td>
+                        <td>275 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Nagy Andrea</td>
+                        <td>Fiat</td>
+                        <td>500e</td>
+                        <td>15000</td>
+                        <td>2025-03-15</td>
+                        <td>2025-03-18</td>
+                        <td>45 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Tóth Péter</td>
+                        <td>Skoda</td>
+                        <td>Octavia</td>
+                        <td>19500</td>
+                        <td>2025-04-01</td>
+                        <td>2025-04-07</td>
+                        <td>117 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Szabó Zoltán</td>
+                        <td>Volkswagen</td>
+                        <td>Golf 8</td>
+                        <td>18000</td>
+                        <td>2025-04-10</td>
+                        <td>2025-04-15</td>
+                        <td>90 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Kiss Mária</td>
+                        <td>Toyota</td>
+                        <td>Corolla</td>
+                        <td>22000</td>
+                        <td>2025-05-20</td>
+                        <td>2025-05-25</td>
+                        <td>110 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Kovács János</td>
+                        <td>Tesla</td>
+                        <td>Model 3</td>
+                        <td>45000</td>
+                        <td>2025-06-01</td>
+                        <td>2025-06-10</td>
+                        <td>405 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Nagy Andrea</td>
+                        <td>Ford</td>
+                        <td>Transit</td>
+                        <td>25000</td>
+                        <td>2025-06-12</td>
+                        <td>2025-06-15</td>
+                        <td>75 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Tóth Péter</td>
+                        <td>BMW</td>
+                        <td>X5</td>
+                        <td>55000</td>
+                        <td>2025-07-05</td>
+                        <td>2025-07-12</td>
+                        <td>385 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Szabó Zoltán</td>
+                        <td>Fiat</td>
+                        <td>500e</td>
+                        <td>15000</td>
+                        <td>2025-07-20</td>
+                        <td>2025-07-22</td>
+                        <td>30 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Kiss Mária</td>
+                        <td>Skoda</td>
+                        <td>Octavia</td>
+                        <td>19500</td>
+                        <td>2025-08-01</td>
+                        <td>2025-08-05</td>
+                        <td>78 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Kovács János</td>
+                        <td>Volkswagen</td>
+                        <td>Golf 8</td>
+                        <td>18000</td>
+                        <td>2025-08-10</td>
+                        <td>2025-08-15</td>
+                        <td>90 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>Nagy Andrea</td>
+                        <td>Toyota</td>
+                        <td>Corolla</td>
+                        <td>22000</td>
+                        <td>2025-09-01</td>
+                        <td>2025-09-10</td>
+                        <td>198 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Tóth Péter</td>
+                        <td>Tesla</td>
+                        <td>Model 3</td>
+                        <td>45000</td>
+                        <td>2025-09-15</td>
+                        <td>2025-09-20</td>
+                        <td>225 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Szabó Zoltán</td>
+                        <td>Ford</td>
+                        <td>Transit</td>
+                        <td>25000</td>
+                        <td>2025-10-05</td>
+                        <td>2025-10-08</td>
+                        <td>75 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Kiss Mária</td>
+                        <td>BMW</td>
+                        <td>X5</td>
+                        <td>55000</td>
+                        <td>2025-10-15</td>
+                        <td>2025-10-22</td>
+                        <td>385 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>Kovács János</td>
+                        <td>Fiat</td>
+                        <td>500e</td>
+                        <td>15000</td>
+                        <td>2025-11-01</td>
+                        <td>2025-11-05</td>
+                        <td>60 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td>Nagy Andrea</td>
+                        <td>Skoda</td>
+                        <td>Octavia</td>
+                        <td>19500</td>
+                        <td>2025-11-10</td>
+                        <td>2025-11-15</td>
+                        <td>97 500</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td>Tóth Péter</td>
+                        <td>Volkswagen</td>
+                        <td>Golf 8</td>
+                        <td>18000</td>
+                        <td>2025-12-01</td>
+                        <td>2025-12-08</td>
+                        <td>126 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>23</td>
+                        <td>Szabó Zoltán</td>
+                        <td>Toyota</td>
+                        <td>Corolla</td>
+                        <td>22000</td>
+                        <td>2025-12-15</td>
+                        <td>2025-12-22</td>
+                        <td>154 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>24</td>
+                        <td>Kiss Mária</td>
+                        <td>Tesla</td>
+                        <td>Model 3</td>
+                        <td>45000</td>
+                        <td>2026-01-05</td>
+                        <td>2026-01-10</td>
+                        <td>225 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>25</td>
+                        <td>Kovács János</td>
+                        <td>Ford</td>
+                        <td>Transit</td>
+                        <td>25000</td>
+                        <td>2026-01-15</td>
+                        <td>2026-01-20</td>
+                        <td>125 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>26</td>
+                        <td>Nagy Andrea</td>
+                        <td>BMW</td>
+                        <td>X5</td>
+                        <td>55000</td>
+                        <td>2026-01-25</td>
+                        <td>2026-01-30</td>
+                        <td>275 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>27</td>
+                        <td>Tóth Péter</td>
+                        <td>Fiat</td>
+                        <td>500e</td>
+                        <td>15000</td>
+                        <td>2026-02-01</td>
+                        <td>2026-02-05</td>
+                        <td>60 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>28</td>
+                        <td>Szabó Zoltán</td>
+                        <td>Skoda</td>
+                        <td>Octavia</td>
+                        <td>19500</td>
+                        <td>2026-02-10</td>
+                        <td>2026-02-14</td>
+                        <td>78 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>29</td>
+                        <td>Kiss Mária</td>
+                        <td>Volkswagen</td>
+                        <td>Golf 8</td>
+                        <td>18000</td>
+                        <td>2026-02-15</td>
+                        <td>2026-02-18</td>
+                        <td>54 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                    <tr>
+                        <td>30</td>
+                        <td>Kovács János</td>
+                        <td>Toyota</td>
+                        <td>Corolla</td>
+                        <td>22000</td>
+                        <td>2026-02-16</td>
+                        <td>2026-02-20</td>
+                        <td>88 000</td>
+                        <td><button type="button" class="btn btn-sm btn-danger">Törlés</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

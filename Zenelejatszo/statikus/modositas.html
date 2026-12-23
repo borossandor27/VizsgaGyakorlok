@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zeneszám módosítása – Zenelejátszó</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Zenelejátszó</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="zeneszamok.html">Zeneszámok</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uj.html">Új zeneszám</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="modositas.html">Módosítás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 urlap">
+        <h1 class="h2 text-center mb-4">Zeneszám módosítása</h1>
+        <form class="card p-4 shadow-sm" action="zeneszamok.html">
+            <div class="mb-3">
+                    <label for="azonosito" class="form-label">Zeneszám</label>
+                    <select class="form-select" id="azonosito" name="azonosito" required>
+                        <option value="">Válasszon!</option>
+                        <option value="1">The Weeknd – Blinding Lights</option>
+                        <option value="2">Imagine Dragons – Believer</option>
+                        <option value="3">Ed Sheeran – Shape of You</option>
+                        <option value="4">Queen – Bohemian Rhapsody</option>
+                        <option value="5">Michael Jackson – Billie Jean</option>
+                        <option value="6">Nirvana – Smells Like Teen Spirit</option>
+                        <option value="7">Eagles – Hotel California</option>
+                        <option value="8">Adele – Rolling in the Deep</option>
+                        <option value="9">Mark Ronson – Uptown Funk</option>
+                        <option value="10">Imagine Dragons – Radioactive</option>
+                        <option value="11">Coldplay – Yellow</option>
+                        <option value="12">Coldplay – Viva la Vida</option>
+                        <option value="13">Ed Sheeran – Perfect</option>
+                        <option value="14">a-ha – Take On Me</option>
+                        <option value="15">Linkin Park – Numb</option>
+                        <option value="16">Linkin Park – In the End</option>
+                        <option value="17">Oasis – Wonderwall</option>
+                        <option value="18">Daft Punk – One More Time</option>
+                        <option value="19">Daft Punk – Get Lucky</option>
+                        <option value="20">Avicii – Levels</option>
+                        <option value="21">Queen – Another One Bites the Dust</option>
+                    </select>
+            </div>
+            <div class="mb-3">
+                    <label for="kiadas_ev" class="form-label">Kiadás éve</label>
+                    <input type="number" class="form-control" id="kiadas_ev" name="kiadas_ev" min="0" required>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-tema px-5">Módosítás</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

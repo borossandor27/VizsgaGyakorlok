@@ -35,7 +35,7 @@
   <div class="lap-fejlec">
     <div class="container">
       <h1>Képek kezelése</h1>
-      <p>Válasszon ki egy pincészetet, adjon meg URL-t, majd mentse (PUT /api/pinceszetek/{azon}/kep). Az
+      <p>Válasszon ki egy pincészetet, adjon meg URL-t, majd mentse. Az
         <strong>Automatikus beállítás</strong> gomb a feladat szerinti szabályt állítja be.
       </p>
     </div>
@@ -114,17 +114,7 @@
     </div>
   </footer>
 
-  <script src="bootstrap/bootstrap.bundle.min.js"></script>
   <script>
-    // ── szabály táblázat feltöltése ──────────────────────────────────────
-    (function () {
-      const tbody = document.getElementById('szabaly-tabla');
-      for (let i = 1; i <= 10; i++) {
-        tbody.insertAdjacentHTML('beforeend',
-          `<tr><td>${i}</td><td><code>kepek/${i}.jpg</code></td></tr>`);
-      }
-    })();
-
     // ── kiválasztás változása ────────────────────────────────────────────
     function kivalasztasValtozas() {
       const sel = document.getElementById('valasztott');
