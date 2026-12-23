@@ -1,9 +1,8 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import axios from 'axios';
 
 // Új könyv hozzáadása űrlap. A mezők nevei megegyeznek a backend (konyvek tábla) oszlopaival.
-const URES = { cim: '', szerzo: '', kiado: '', kiadas_ev: '', isbn: '', leiras: '', boritokep: '', ar: '', keszleten: '' };
+const URES = { cim: '', szerzo: '', kiado: '', kiadas_ev: '', isbn: '', leiras: '', boritokep: '', ar: '', keszleten: 'false' };
 
 const NewBook = () => {
     const navigate = useNavigate();
@@ -18,12 +17,17 @@ const NewBook = () => {
         e.preventDefault();
         setHiba('');
         try {
-            await axios.post('http://localhost:3000/books', {
-                ...konyv,
-                kiadas_ev: konyv.kiadas_ev ? Number(konyv.kiadas_ev) : null,
-                ar: Number(konyv.ar),
-                keszleten: konyv.keszleten ? Number(konyv.keszleten) : 0,
+            const response = await fetch('http://localhost:3000/books', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    ...konyv,
+                    kiadas_ev: konyv.kiadas_ev ? Number(konyv.kiadas_ev) : null,
+                    ar: Number(konyv.ar),
+                }),
             });
+            // A fetch 4xx/5xx válasznál nem dob hibát, ezért ellenőrizni kell
+            if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
             navigate('/konyvek');
         } catch (err) {
             console.error('Hiba a könyv mentésekor:', err);
@@ -68,8 +72,11 @@ const NewBook = () => {
                     <input type="number" id="ar" name="ar" value={konyv.ar} onChange={handleChange} required />
                 </div>
                 <div>
-                    <label htmlFor="keszleten">Készleten (db):</label>
-                    <input type="number" id="keszleten" name="keszleten" value={konyv.keszleten} onChange={handleChange} />
+                    <label htmlFor="keszleten">Készleten:</label>
+                    <select id="keszleten" name="keszleten" value={konyv.keszleten} onChange={handleChange}>
+                        <option value="true">Igen</option>
+                        <option value="false">Nem</option>
+                    </select>
                 </div>
                 <button type="submit">Könyv hozzáadása</button>
                 {hiba && <p>{hiba}</p>}

@@ -1,12 +1,13 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
 namespace GUI_WpfApp
 {
-    internal class Konyv
+    public class Konyv
     {
         public int konyv_id;
         public string cim;
@@ -44,7 +45,7 @@ namespace GUI_WpfApp
             isbn = adatok[5].Trim();
             leiras = adatok[6].Trim();
             boritokep = adatok[7].Trim();
-            ar = double.Parse(adatok[8].Trim().Replace('.', ','));
+            ar = double.Parse(adatok[8].Trim().Replace(',', '.'), CultureInfo.InvariantCulture);
             keszleten = bool.Parse(adatok[9].Trim());
         }
 
@@ -58,7 +59,7 @@ namespace GUI_WpfApp
         }
         public string ToCSV()
         {
-            return $"{this.konyv_id};{this.cim};{this.szerzo};{this.kiado};{this.kiadas_ev};{this.isbn};{this.leiras};{this.boritokep};{this.ar};{this.keszleten.ToString().ToLower()}";
+            return $"{this.konyv_id};{this.cim};{this.szerzo};{this.kiado};{this.kiadas_ev};{this.isbn};{this.leiras};{this.boritokep};{this.ar.ToString("0.00", CultureInfo.InvariantCulture)};{this.keszleten.ToString().ToLower()}";
         }
     }
 }

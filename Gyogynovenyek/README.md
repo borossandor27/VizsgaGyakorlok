@@ -65,7 +65,7 @@ A szerver alapértelmezetten a `http://localhost:5000` címen fut, és az alább
 | **POST** | `/api/gyogynovenyek` | Új gyógynövény rögzítése az adatbázisba. Hiányos adatok esetén hibaüzenetet küld. | `201 Created` / `400 Bad Request` |
 | **DELETE** | `/api/gyogynovenyek/{azon}` | Törli a megadott azonosítójú növényt, amennyiben az létezik. | `204 No Content` / `404 Not Found` |
 | **PUT** | `/api/gyogynovenyek/{azon}/kep` | Frissíti vagy hozzáadja a megadott növény fényképének URL linkjét. | `200 OK` |
-| **GET** | `/api/leloehelyek` | Visszaadja az összes elérhető lelőhelyet (`id`, `nev`) az űrlapok legördülő listáihoz. | `200 OK` |
+| **GET** | `/api/lelohelyek` | Visszaadja az összes elérhető lelőhelyet (`id`, `nev`) az űrlapok legördülő listáihoz. | `200 OK` |
 
 ### 4. Frontend (Reszponzív Weboldal)
 

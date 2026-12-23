@@ -20,9 +20,6 @@
  * @property {string} email - The email input value.
  * @property {string} birthday - The birthday input value.
  * 
- * @typedef {Object} AxiosResponse
- * @property {Array<User>} data - The data returned from the API.
- * 
  * @function useEffect
  * Fetches the list of users from the API when the component mounts.
  * 
@@ -46,7 +43,6 @@
  * @param {number} index - The index of the user in the users array.
  */
 import { useState, useEffect } from 'react';
-import axios from 'axios';
 import ButtonUpdate from './ButtonUpdate';
 import ButtonDelete from './ButtonDelete';
 
@@ -58,8 +54,12 @@ const UserList = () => {
 
     // API hívás a felhasználók listájának lekéréséhez
     const fetchUsers = () => {
-        axios.get(baseUrl)
-            .then(response => setUsers(response.data))
+        fetch(baseUrl)
+            .then(response => {
+                if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
+                return response.json();
+            })
+            .then(data => setUsers(data))
             .catch(error => console.error(error));
     };
     
@@ -74,12 +74,16 @@ const UserList = () => {
 
     const handleSubmit = (e) => {
         e.preventDefault();
-        axios.post(baseUrl, form)
-            .then(() => {
+        fetch(baseUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(form)
+        })
+            .then(response => {
+                if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
                 setForm({ name: '', email: '', birthday: '' });
-                return axios.get(baseUrl);
+                fetchUsers();
             })
-            .then(response => setUsers(response.data))
             .catch(error => console.error(error));
     };
 

@@ -26,7 +26,7 @@ Navbar, majd „Osztály módosítása" cím. Két mezős felület: Diák kivál
 
 ## Technikai követelmények
 
-- Offline Bootstrap 5.3 (helyi fájlból hivatkozva, nem CDN)
+- Bootstrap 5.3 (a vizsgán a helyi fájlból hivatkozva; a mintamegoldás CDN-t használ)
 - Saját stílusok külön CSS fájlban (pl. stilus.css)
 - Minden oldalon azonos Bootstrap navbar a négy oldal linkjeivel
 - Reszponzív elrendezés — mobilon is olvasható legyen

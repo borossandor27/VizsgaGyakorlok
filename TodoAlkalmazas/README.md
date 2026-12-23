@@ -86,7 +86,7 @@ Egy React alkalmazás biztosítja a felhasználói felületet, ahol az alábbi f
 
 ## Backend-Frontend Kapcsolat
 
-A React alkalmazás Axios-t használjon az API hívások végrehajtására. A felhasználóbarát működés érdekében biztosítani kell:
+A React alkalmazás a beépített `fetch()` függvényt használja az API hívások végrehajtására. A felhasználóbarát működés érdekében biztosítani kell:
 
 - Hibakezelést az API hívásokra.
 - Betöltési állapotokat (“loading” indikátor).

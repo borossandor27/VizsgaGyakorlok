@@ -8,7 +8,7 @@ using MySql.Data.MySqlClient;
 // ============================================================
 //  NagyFakGUI – WinForms grafikus alkalmazás
 //  2. feladat megoldása
-//  Hivatkozza be a NagyFak projektet, vagy másolja ide a Fa osztályt!
+//  A Fa osztály a Fa.cs fájlban található.
 // ============================================================
 
 namespace NagyFakGUI
@@ -20,8 +20,6 @@ namespace NagyFakGUI
             "Server=localhost;Database=fak_db;Uid=root;Pwd=;CharSet=utf8mb4;";
 
         // ── Tárolók ─────────────────────────────────────────
-        // Fa osztály legyen a NagyFak projektből hivatkozva,
-        // vagy hozza létre újra itt (lásd lent a megjegyzést).
         private List<Fa> fakLista = new List<Fa>();
 
         public Form1()

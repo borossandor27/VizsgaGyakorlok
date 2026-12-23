@@ -71,7 +71,7 @@
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(188, 20);
             this.label2.TabIndex = 5;
-            this.label2.Text = "Szobor helye:";
+            this.label2.Text = "";
             // 
             // label1
             // 

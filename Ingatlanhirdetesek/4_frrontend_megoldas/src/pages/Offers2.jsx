@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import axios from "axios";
 import OfferTable from "../components/OfferTable";
 
 function Offers2() {
@@ -8,9 +7,13 @@ function Offers2() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    axios.get("http://localhost:3000/api/ingatlan")
-      .then(response => {
-        setOffers(response.data);
+    fetch("http://localhost:3000/api/ingatlan")
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
+        return response.json();
+      })
+      .then((data) => {
+        setOffers(data);
         setLoading(false);
       })
       .catch(error => {

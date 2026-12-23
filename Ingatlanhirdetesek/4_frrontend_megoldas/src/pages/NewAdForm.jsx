@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import axios from "axios";
 import "bootstrap/dist/css/bootstrap.min.css";
 
 // A mai dátum ÉÉÉÉ-HH-NN formában (a dátum mező ezt várja)
@@ -17,9 +16,13 @@ export function NewAdForm() {
   const [hibaUzenet, setHibaUzenet] = useState(""); // 🔥 Hibaüzenet tárolása
 
   useEffect(() => {
-    axios.get("http://localhost:3000/api/kategoriak")
+    fetch("http://localhost:3000/api/kategoriak")
       .then((response) => {
-        setCategories(response.data);
+        if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
+        return response.json();
+      })
+      .then((data) => {
+        setCategories(data);
       })
       .catch((error) => {
         console.error("Hiba történt a kategóriák betöltésekor:", error);
@@ -40,11 +43,16 @@ export function NewAdForm() {
     };
 
     try {
-      const response = await axios.post("http://localhost:3000/api/ujingatlan", newAd, {
+      const response = await fetch("http://localhost:3000/api/ujingatlan", {
+        method: "POST",
         headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(newAd),
       });
+      const data = await response.json();
+      // A fetch 4xx/5xx válasznál nem dob hibát, ezért ellenőrizni kell
+      if (!response.ok) throw new Error(data.error);
 
-      console.log("Sikeres feltöltés:", response.data);
+      console.log("Sikeres feltöltés:", data);
       alert("Hirdetés sikeresen elküldve!");
 
       // Mezők törlése sikeres beküldés után
@@ -55,7 +63,7 @@ export function NewAdForm() {
       setAr(1000000);
       setKepUrl("");
     } catch (error) {
-      console.error("Hiba történt:", error.response ? error.response.data : error.message);
+      console.error("Hiba történt:", error.message);
       setHibaUzenet("Nem sikerült elküldeni a hirdetést. Kérjük, próbálja újra!"); // 🔥 Hibaüzenet beállítása
     }
   };

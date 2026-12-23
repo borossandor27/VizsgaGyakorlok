@@ -75,9 +75,7 @@ function KepHozzaadas() {
       if (kepFajl) {
         const fd = new FormData();
         fd.append('kep', kepFajl);
-        res = await api.post(`/szobrok/${szoborid}/kep`, fd, {
-          headers: { 'Content-Type': 'multipart/form-data' }
-        });
+        res = await api.post(`/szobrok/${szoborid}/kep`, fd);
       } else {
         res = await api.patch(`/szobrok/${szoborid}/kep`, { kep_url: kepUrl.trim() });
       }

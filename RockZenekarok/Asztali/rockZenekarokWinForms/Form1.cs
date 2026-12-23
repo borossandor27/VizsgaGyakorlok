@@ -27,7 +27,7 @@ namespace rockZenekarokWinForms
                 UserID = "root", // az adatbázis felhasználója
                 Password = "", // az adatbázis jelszava
                 Port = 3306, // a MySQL alapértelmezett portja
-                SslMode = MySqlSslMode.None // SSL mód beállítása, ha szükséges
+                SslMode = MySqlSslMode.Disabled // SSL mód beállítása, ha szükséges
             };
             string connectionString = builder.ConnectionString;
 

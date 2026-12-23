@@ -1,4 +1,3 @@
-import axios from 'axios';
 import PropTypes from 'prop-types';
 import StyledButton from './StyledButton';
 import { baseUrl } from './UserList';
@@ -6,8 +5,13 @@ import { baseUrl } from './UserList';
 const ButtonUpdate = ({ id, updatedData, onUpdateSuccess }) => {
     const handleUpdate = async () => {
         try {
-            const response = await axios.put(`${baseUrl}/${id}`, updatedData);
-            console.log('Update successful:', response.data);
+            const response = await fetch(`${baseUrl}/${id}`, {
+                method: 'PUT',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(updatedData)
+            });
+            if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
+            console.log('Update successful:', await response.json());
             if (onUpdateSuccess) onUpdateSuccess();
         } catch (error) {
             console.error('Error updating user:', error);

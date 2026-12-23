@@ -11,7 +11,6 @@
  * @example
  * <ButtonDelete id="123" onDeleteSuccess={() => console.log('User deleted')} />
  */
-import axios from 'axios';
 import PropTypes from 'prop-types';
 import StyledButton from './StyledButton';
 import { baseUrl } from './UserList';
@@ -19,7 +18,8 @@ import { baseUrl } from './UserList';
 const ButtonDelete = ({ id, onDeleteSuccess }) => {
     const handleDelete = async () => {
         try {
-            await axios.delete(`${baseUrl}/${id}`);
+            const response = await fetch(`${baseUrl}/${id}`, { method: 'DELETE' });
+            if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
             console.log('Delete successful');
             if (onDeleteSuccess) onDeleteSuccess();
         } catch (error) {

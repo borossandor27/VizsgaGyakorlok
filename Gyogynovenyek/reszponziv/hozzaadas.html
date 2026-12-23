@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Új növény felvétele – Gyógynövény Nyilvántartó</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -81,9 +81,9 @@
           <label class="form-label">Lelőhely *</label>
           <select class="form-select" id="lelohely_id">
             <option value="">Válasszon lelőhelyet...</option>
-            <!-- JS tölti fel: GET /api/leloehelyek -->
+            <!-- JS tölti fel: GET /api/lelohelyek -->
           </select>
-          <div class="form-text">A lista API-n keresztül jön: GET /api/leloehelyek</div>
+          <div class="form-text">A lista API-n keresztül jön: GET /api/lelohelyek</div>
         </div>
 
         <div class="mb-3">
@@ -103,12 +103,12 @@
     <small>Gyógynövény Nyilvántartó Rendszer &copy; 2026</small>
   </footer>
 
-  <script src="bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     // Lelőhelyek betöltése dropdown-ba
     async function leloehelyekBetolt() {
       try {
-        const res = await fetch('/api/leloehelyek');
+        const res = await fetch('http://localhost:5000/api/lelohelyek');
         const adatok = await res.json();
         const sel = document.getElementById('lelohely_id');
         adatok.forEach(l => {
@@ -130,7 +130,7 @@
 
       const uzenet = document.getElementById('uzenet');
 
-      const res = await fetch('/api/gyogynovenyek', {
+      const res = await fetch('http://localhost:5000/api/gyogynovenyek', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ nev, fajta, lelohely_id, gyujtes_eve, hasznositas, URL })

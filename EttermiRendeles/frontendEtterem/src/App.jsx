@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import axios from "axios";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./etterem.css";
 
@@ -33,9 +32,12 @@ const Menu = ({ selectedCategory, addToCart }) => {
   const [hiba, setHiba] = useState("");
 
   useEffect(() => {
-    axios
-      .get(`${baseUrl}/menuitems`)
-      .then((response) => setMenu(response.data))
+    fetch(`${baseUrl}/menuitems`)
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
+        return response.json();
+      })
+      .then((data) => setMenu(data))
       // A hibát kezelni kell, különben kezeletlen Promise-elutasítás keletkezik
       .catch(() => setHiba("Az étlap nem tölthető be, a szerver nem érhető el."));
   }, []);

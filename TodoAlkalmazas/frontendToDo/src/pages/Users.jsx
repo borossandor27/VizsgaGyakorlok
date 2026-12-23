@@ -1,15 +1,15 @@
 import { useEffect, useState } from 'react';
-import axios from 'axios';
 
 export default function Users() {
     const [data, setData] = useState([]);
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        const axiosData = async () => {
+        const fetchData = async () => {
             try {
-                const response = await axios.get('http://localhost:3000/users'); // API endpoint
-                setData(response.data);
+                const response = await fetch('http://localhost:3000/users'); // API endpoint
+                if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
+                setData(await response.json());
                 setLoading(false);
             } catch (error) {
                 console.error('Error fetching data:', error);
@@ -17,7 +17,7 @@ export default function Users() {
             }
             
         }
-        axiosData();
+        fetchData();
     }, []);
 
     return (

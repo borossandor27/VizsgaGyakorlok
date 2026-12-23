@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react';
-import axios from 'axios';
 import '../style.css';
 
 const Zenekarok = () => {
@@ -10,8 +9,9 @@ const Zenekarok = () => {
   useEffect(() => {
     const fetchBands = async () => {
       try {
-        const response = await axios.get('http://localhost:3000/api/zenekar');
-        setBands(response.data);
+        const response = await fetch('http://localhost:3000/api/zenekar');
+        if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
+        setBands(await response.json());
       } catch (err) {
         setError(err.message);
         console.error('API hiba:', err);

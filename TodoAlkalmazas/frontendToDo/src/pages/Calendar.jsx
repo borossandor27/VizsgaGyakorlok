@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react';
-import axios from 'axios';
 import Month from '../components/Month';
 
 const Calendar = () => {
@@ -19,8 +18,9 @@ const Calendar = () => {
     useEffect(() => {
         const fetchEvents = async () => {
             try {
-                const response = await axios.get('http://localhost:3000/events');
-                setAllEvents(response.data);
+                const response = await fetch('http://localhost:3000/events');
+                if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
+                setAllEvents(await response.json());
             } catch (err) {
                 setError(err.message || 'Ismeretlen hiba történt');
             } finally {

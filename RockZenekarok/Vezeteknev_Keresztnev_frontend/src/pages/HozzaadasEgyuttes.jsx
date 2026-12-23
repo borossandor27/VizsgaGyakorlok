@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react';
-import axios from 'axios';
 import { useNavigate } from 'react-router-dom'; // Hozzáadva a useNavigate hook
 
 const HozzaadasEgyuttes = () => {
@@ -19,8 +18,9 @@ const HozzaadasEgyuttes = () => {
   useEffect(() => {
     const fetchStilusok = async () => {
       try {
-        const response = await axios.get('http://localhost:3000/api/stilusok');
-        setStilusok(response.data);
+        const response = await fetch('http://localhost:3000/api/stilusok');
+        if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
+        setStilusok(await response.json());
       } catch (error) {
         console.error('Hiba történt a stílusok lekérésekor:', error);
       }
@@ -47,9 +47,16 @@ const HozzaadasEgyuttes = () => {
       kep_url: kepUrl, // Hozzáadva a kép URL
     };
     try {
-      const response = await axios.post('http://localhost:3000/api/ujzenekar', ujZenekar);
+      const response = await fetch('http://localhost:3000/api/ujzenekar', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(ujZenekar),
+      });
+      // A fetch 4xx/5xx válasznál nem dob hibát, ezért ellenőrizni kell
+      if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
+      const data = await response.json();
       alert('Sikeresen hozzáadva az új zenekar!');
-      console.log('Szerver válasza:', response.data);
+      console.log('Szerver válasza:', data);
       // Sikeres küldés után navigálás
       navigate('/zenekarok'); 
     } catch (error) {

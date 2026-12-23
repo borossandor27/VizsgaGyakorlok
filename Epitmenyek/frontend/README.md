@@ -22,7 +22,7 @@ epitmeny-backend/
 epitmeny-frontend/
 ├── src/
 │   ├── api/
-│   │   └── epitmenyApi.js  ← Axios kliens
+│   │   └── epitmenyApi.js  ← fetch-alapú API kliens
 │   ├── components/
 │   │   ├── Navbar.jsx
 │   │   ├── Footer.jsx
@@ -109,8 +109,8 @@ A Vite proxy automatikusan továbbítja az `/api` kéréseket a backend felé.
 
 | Réteg     | Technológia                    |
 |-----------|-------------------------------|
-| Backend   | Node.js, Express 4, mysql2    |
-| Frontend  | React 18, Vite 5, React Router 6, Axios |
+| Backend   | Node.js, Express 5, mysql2    |
+| Frontend  | React 19, Vite 8, React Router 7, fetch |
 | Stílus    | Bootstrap 5.3, Bootstrap Icons, Cinzel / EB Garamond |
 | Adatbázis | MySQL / MariaDB (`epitmeny_db`) |
 
@@ -119,6 +119,6 @@ A Vite proxy automatikusan továbbítja az `/api` kéréseket a backend felé.
 ## Fejlesztési tippek a diákoknak
 
 - A backend `src/routes/epitmények.js` fájlban találhatók az API végpontok – ezt érdemes először tanulmányozni.
-- A frontend `src/api/epitmenyApi.js` fájl az összes Axios hívást tartalmazza egy helyen.
+- A frontend `src/api/epitmenyApi.js` fájl az összes fetch hívást tartalmazza egy helyen.
 - A Vite proxy (`vite.config.js`) teszi lehetővé, hogy a frontend `/api/...` kéréseit a backend fogadja – éles környezetben ezt az nginx/Apache konfigurálja.
 - A `pool.js` kapcsolatkészletet (`mysql2/promise`) érdemes összehasonlítani a direkt `mysql2` és a Sequelize ORM megközelítésekkel.

@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import axios from 'axios';
 import BookCard from '../components/BookCard';
 
 const url = "http://localhost:3000/books/";
@@ -10,8 +9,12 @@ const Books = () => {
     const [error, setError] = useState(null);
 
     useEffect(() => {
-        axios.get(url)
-            .then((response) => setBooks(response.data))
+        fetch(url)
+            .then((response) => {
+                if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
+                return response.json();
+            })
+            .then((data) => setBooks(data))
             .catch((err) => {
                 console.error('Hiba a könyvek betöltésekor:', err);
                 setError('Nem sikerült betölteni a könyveket.');

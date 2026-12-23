@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import axios from 'axios';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap/dist/js/bootstrap.bundle.min.js';
 
@@ -16,9 +15,11 @@ const Nevnap = () => {
                 alert('Kérjük, adja meg a hónapot és a napot!');
                 return;
             }
-            const response = await axios.get(`http://localhost:3000/api/nevnap/?nap=${month}-${day}`);
-            console.log(response.data);
-            setNevnap(response.data); // Az egész objektumot elmentjük
+            const response = await fetch(`http://localhost:3000/api/nevnap/?nap=${month}-${day}`);
+            if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
+            const data = await response.json();
+            console.log(data);
+            setNevnap(data); // Az egész objektumot elmentjük
         } catch (error) {
             console.error('Hiba a névnapok lekérésekor:', error);
             setNevnap(null);

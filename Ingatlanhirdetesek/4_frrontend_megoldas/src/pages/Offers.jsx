@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import axios from "axios";
 import OfferCard from "../components/OfferCard";
 
 const baseUrl = "http://localhost:3000/api/ingatlan";
@@ -12,9 +11,12 @@ export function Offers() {
   // (Korábban a zárójelen kívül állt – useEffect(() => {...}),[]; –, így az effekt
   // minden renderelés után lefutott, és végtelen lekérés-ciklust okozott.)
   useEffect(() => {
-    axios
-      .get(baseUrl)
-      .then((response) => setIngatlanok(response.data))
+    fetch(baseUrl)
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
+        return response.json();
+      })
+      .then((data) => setIngatlanok(data))
       .catch((error) => {
         console.error("Hiba az ajánlatok betöltésekor:", error);
         setHiba("Nem sikerült betölteni az ajánlatokat.");

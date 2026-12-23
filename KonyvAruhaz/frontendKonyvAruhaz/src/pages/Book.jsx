@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
-import axios from 'axios';
 
 const Book = () => {
     const { id } = useParams();
@@ -9,8 +8,9 @@ const Book = () => {
     useEffect(() => {
         const fetchBook = async () => {
             try {
-                const response = await axios.get(`http://localhost:3000/books/${id}`);
-                setBook(response.data);
+                const response = await fetch(`http://localhost:3000/books/${id}`);
+                if (!response.ok) throw new Error(`HTTP hiba: ${response.status}`);
+                setBook(await response.json());
             } catch (error) {
                 console.error('Hiba a könyv betöltésekor:', error);
             }

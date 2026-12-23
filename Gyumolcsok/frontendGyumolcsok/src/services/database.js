@@ -1,52 +1,49 @@
-import axios from 'axios';
 const baseUrl = 'http://localhost:3000/gyumolcsok';
 
-// Az interceptorok segítségével a hibakezelés egyszerűsíthető és egységesíthető.
-// Az interceptorok segítségével a kérések és a válaszok előtt és után is hibakezelést tudunk végezni
-// A 'request' segítségével módosíthatóak a kérés adatai (pl. autentikációs tokenek, logolás), így csökkenthetjük az ismétlődő kódot és növeljük az alkalmazás karbantarthatóságát.
-axios.interceptors.request.use(
-    request => request,
-    () => {
+// Minden kérés ezen a közös függvényen megy keresztül, így a hibakezelés egy helyen van,
+// nem kell az egyes műveleteknél megismételni.
+// Itt lehet a kérések adatait is módosítani (pl. autentikációs token, logolás).
+const keres = async (url, beallitasok = {}) => {
+    let response;
+    try {
+        response = await fetch(url, beallitasok);
+    } catch {
+        // A fetch csak akkor dob hibát, ha a szerver nem érhető el
         throw new Error('Hiba a szerver elérésekor!');
     }
-);
+    // 4xx és 5xx válasznál a fetch nem dob hibát, ezért a response.ok értékét ellenőrizzük
+    if (response.status === 404) {
+        throw new Error('Nem található a keresett elem!');
+    }
+    if (!response.ok) {
+        throw new Error('Hiba a szerver elérésekor!');
+    }
+    return response.json();
+}
 
-// A 'response' segítségével a válaszokat tudjuk ellenőrizni, és hibakezelést végezni.
-// Az interceptorok segítségével a hibakezelés egyszerűsíthető és egységesíthető.
-axios.interceptors.response.use(
-    response => response,
-    error => {
-        // Ha a szerver nem érhető el, nincs válasz (error.response undefined)
-        if (error.response?.status === 404) {
-            throw new Error('Nem található a keresett elem!');
-        } else {
-            throw new Error('Hiba a szerver elérésekor!');
-        }
-    }
-);
+// Az adatokat JSON formátumban küldjük
+const jsonBeallitasok = (method, adat) => ({
+    method,
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(adat)
+});
+
 export const getAllGyumolcs = async () => {
-    const response = await axios.get(baseUrl);
-    if (response.status !== 200) {
-        throw new Error('Hiba a szerver elérésekor!');
-    }
-    return response.data ? response.data : [];
+    const data = await keres(baseUrl);
+    return data ? data : [];
 }
 export const getOneGyumolcs = async (id) => {
-    const response = await axios.get(`${baseUrl}/${id}`);
-    if (response.status !== 200) {
-        throw new Error('Hiba a szerver elérésekor!');
-    }
-    return response.data? response.data : [];
+    const data = await keres(`${baseUrl}/${id}`);
+    return data ? data : [];
 }
 export const createGyumolcs = async (newObject) => {
-    const response = await axios.post(baseUrl, newObject);
-    return response.data;
+    return keres(baseUrl, jsonBeallitasok('POST', newObject));
 }
 export const updateGyumolcs = async (id, newObject) => {
-    const response = await axios.put(`${baseUrl}/${id}`, newObject);
-    return response.data ? true : false;
+    const data = await keres(`${baseUrl}/${id}`, jsonBeallitasok('PUT', newObject));
+    return data ? true : false;
 }
 export const removeGyumolcs = async (id) => {
-    const response = await axios.delete(`${baseUrl}/${id}`);
-    return response.data ? true : false;
+    const data = await keres(`${baseUrl}/${id}`, { method: 'DELETE' });
+    return data ? true : false;
 }

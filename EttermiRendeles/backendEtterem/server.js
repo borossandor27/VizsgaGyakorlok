@@ -22,7 +22,7 @@ const pool = mysql.createPool({
 // **GET /menu** – Az étlap lekérése
 app.get('/menu', async (req, res) => {
     try {
-        const [rows] = await pool.query('SELECT menuitems.*, categories.name AS categoriName FROM MenuItems JOIN categories ON menuitems.category_id=categories.id ORDER BY category_id;');
+        const [rows] = await pool.query('SELECT menuitems.*, categories.name AS category_name FROM menuitems JOIN categories ON menuitems.category_id=categories.id ORDER BY category_id;');
         res.status(200).json(rows);
     } catch (error) {
         res.status(500).json({ error: error.message });

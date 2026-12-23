@@ -4,7 +4,7 @@ const pool = mysql.createPool({
   host: "localhost",
   user: "root",
   password: "",
-  database: "autokolcsonzes",
+  database: "autokocsonzes",
   waitForConnections: true,
   connectionLimit: 10
 });
